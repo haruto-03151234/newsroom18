@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-11-28T12:00:00+09:00",
-  "lastCompletedEdition": "2026-11-28-12",
+  "lastCompletedEnd": "2026-11-28T18:00:00+09:00",
+  "lastCompletedEdition": "2026-11-28-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -30756,7 +30756,82 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261127de82788"
       ]
+    },
+    {
+      "editionId": "2026-11-28-18",
+      "title": "新潟県気象防災速報竜巻注意",
+      "publishedAt": "2026-11-28T17:12:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261128081258_0_VPHW50_060000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261128081300_0_VPHW50_150000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-11-28-18",
+      "title": "福井県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-11-28T16:40:43+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261128074043_0_VPZJ50_010000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261128074542_0_VPFJ50_160000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261128075637_0_VPFJ50_180000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-11-28-18",
+      "title": "岐阜県気象解説情報大雪・落雷・突風",
+      "publishedAt": "2026-11-28T16:37:08+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261128073709_0_VPFJ50_210000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-11-28-18",
+      "title": "台湾統一地方選挙開票始まる政権基盤を強化できるか注目",
+      "publishedAt": "2026-11-28T17:58:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261128de82879"
+      ]
+    },
+    {
+      "editionId": "2026-11-28-18",
+      "title": "nba八村塁14得点もチームは1点差で敗れ6連敗",
+      "publishedAt": "2026-11-28T17:33:39+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261128de82995"
+      ]
+    },
+    {
+      "editionId": "2026-11-28-18",
+      "title": "通販フェリシモアドレスなど最大166万件余漏えいのおそれ",
+      "publishedAt": "2026-11-28T17:18:13+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261128de82980"
+      ]
+    },
+    {
+      "editionId": "2026-11-28-18",
+      "title": "熊本の子どもにクリスマスプレゼントをnpoがおもちゃや文具募集",
+      "publishedAt": "2026-11-28T16:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCW31SSVCWTIPE01LM.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-28-18",
+      "title": "違法指摘に適切繰り返す斎藤知事再選2年会見で起きた変化",
+      "publishedAt": "2026-11-28T15:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCW3FGTVCWPIHB002M.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-28-18",
+      "title": "ゆがむレール崩れそうな駅九州新幹線地震から復活までの52日",
+      "publishedAt": "2026-11-28T12:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCW0P7CVCWTLVB00FM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-11-28T20:11:28.151778+09:00"
+  "updatedAt": "2026-11-29T02:20:49.730160+09:00"
 }
