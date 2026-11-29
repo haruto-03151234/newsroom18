@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-11-28T18:00:00+09:00",
-  "lastCompletedEdition": "2026-11-28-18",
+  "lastCompletedEnd": "2026-11-29T06:00:00+09:00",
+  "lastCompletedEdition": "2026-11-29-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -30831,7 +30831,91 @@
       "urls": [
         "https://www.asahi.com/articles/ASVCW0P7CVCWTLVB00FM.html"
       ]
+    },
+    {
+      "editionId": "2026-11-29-06",
+      "title": "山形県気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-11-29T05:42:31+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261128204231_0_VPFJ50_060000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-06",
+      "title": "秋田県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-11-29T05:42:10+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261128204211_0_VPFJ50_050000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261128204240_0_VPFJ50_270000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261128204241_0_VPFJ50_280000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261128205924_0_VPFJ50_260000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261128205925_0_VPFJ50_250000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-06",
+      "title": "リニア新幹線のトンネル掘削完了は25のみ開業は40年代か",
+      "publishedAt": "2026-11-29T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCW263DVCWULLI002M.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-06",
+      "title": "スペイン総選挙きょう投開票住宅価格高騰への対応など争点",
+      "publishedAt": "2026-11-29T04:56:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261128de83071"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-06",
+      "title": "宮城山中に2人の遺体女子高校生と容疑者snsで知り合ったか",
+      "publishedAt": "2026-11-29T04:53:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261128de83087"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-06",
+      "title": "ラグビー日本代表最終戦もウェールズに敗れ課題が残る大会に",
+      "publishedAt": "2026-11-29T03:03:27+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83106"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-06",
+      "title": "松尾貴史のちょっと違和感",
+      "publishedAt": "2026-11-29T02:57:14+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261129/ddm/012/070/017000c"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-06",
+      "title": "今週のnhk連続テレビ小説",
+      "publishedAt": "2026-11-29T02:01:37+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261129/ddm/018/200/018000c"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-06",
+      "title": "エラーの後守り切れずラグビー日本代表英国遠征は4戦全敗",
+      "publishedAt": "2026-11-29T01:49:16+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCX5F8TVCXUTQP013M.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-06",
+      "title": "台湾総統選へ複雑な影響小笠原教授が統一地方選の結果を解説",
+      "publishedAt": "2026-11-29T01:02:38+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCX5412VCXUHBI01GM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-11-29T02:20:49.730160+09:00"
+  "updatedAt": "2026-11-29T10:43:19.190699+09:00"
 }
