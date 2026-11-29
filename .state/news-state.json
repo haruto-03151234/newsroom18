@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-11-29T06:00:00+09:00",
-  "lastCompletedEdition": "2026-11-29-06",
+  "lastCompletedEnd": "2026-11-29T12:00:00+09:00",
+  "lastCompletedEdition": "2026-11-29-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -30915,7 +30915,75 @@
       "urls": [
         "https://www.asahi.com/articles/ASVCX5412VCXUHBI01GM.html"
       ]
+    },
+    {
+      "editionId": "2026-11-29-12",
+      "title": "福島県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-11-29T05:30:32+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261128203032_0_VPCJ50_270000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261128203320_0_VPFJ50_300000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261128203321_0_VPFJ50_290000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261128204126_0_VPFJ50_070000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-12",
+      "title": "岐阜県気象解説情報大雪・落雷・突風",
+      "publishedAt": "2026-11-29T05:27:09+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261128202709_0_VPCJ50_040000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261128203031_0_VPFJ50_210000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-12",
+      "title": "イランがスターリンクを米軍基地攻撃に利用米有力紙",
+      "publishedAt": "2026-11-29T11:34:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83175"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-12",
+      "title": "実家を相続した長男に妹たちが反旗地価高騰いつの間にか富裕層",
+      "publishedAt": "2026-11-29T11:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCS1D9YVCSULLI005M.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-12",
+      "title": "地下通路で殴られ会社員死亡立ち去った男を警視庁が捜査三軒茶屋",
+      "publishedAt": "2026-11-29T10:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCY04WRVCYUTIL007M.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-12",
+      "title": "ダイヤモンドバックスが西武高橋光成との1年契約合意を発表",
+      "publishedAt": "2026-11-29T10:08:40+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83161"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-12",
+      "title": "リーマン予想証明は正しい専門家が宣言1700万行どう検証",
+      "publishedAt": "2026-11-29T09:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCV4CHXVCVDIFI02ZM.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-12",
+      "title": "ウクライナ北部ロシアの攻撃で7人死亡応酬続く",
+      "publishedAt": "2026-11-29T08:33:49+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83127"
+      ]
     }
   ],
-  "updatedAt": "2026-11-29T10:43:19.190699+09:00"
+  "updatedAt": "2026-11-29T20:16:24.289694+09:00"
 }
