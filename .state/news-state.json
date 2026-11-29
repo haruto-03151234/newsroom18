@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-11-29T12:00:00+09:00",
-  "lastCompletedEdition": "2026-11-29-12",
+  "lastCompletedEnd": "2026-11-29T18:00:00+09:00",
+  "lastCompletedEdition": "2026-11-29-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -30983,7 +30983,63 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261129de83127"
       ]
+    },
+    {
+      "editionId": "2026-11-29-18",
+      "title": "沖縄本島近海で地震m47最大震度3",
+      "publishedAt": "2026-11-29T13:21:39+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261129042139_0_VXSE53_270000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-18",
+      "title": "台湾の住民投票脱原発撤廃を可決頼政権も再稼働手続き進める",
+      "publishedAt": "2026-11-29T17:50:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCY2JHGVCYUHBI00JM.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-18",
+      "title": "オリックス新入団会見角田楓斗山本由伸投手のように",
+      "publishedAt": "2026-11-29T17:46:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83288"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-18",
+      "title": "スペイン総選挙の投票始まる住宅難や物価高が争点政権交代なるか",
+      "publishedAt": "2026-11-29T17:20:20+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCY2JTJVCYUHBI00GM.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-18",
+      "title": "フィギュア千葉百音がgpファイナルへ自分らしい演技を",
+      "publishedAt": "2026-11-29T16:24:57+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83244"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-18",
+      "title": "核兵器禁止条約30日から初の再検討会議国連本部で開催",
+      "publishedAt": "2026-11-29T16:13:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83222"
+      ]
+    },
+    {
+      "editionId": "2026-11-29-18",
+      "title": "現場監督の約半数うつ・不安障害疑い長時間労働にai革命",
+      "publishedAt": "2026-11-29T12:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCW1PWJVCWULFA010M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-11-29T20:16:24.289694+09:00"
+  "updatedAt": "2026-11-30T02:24:53.439233+09:00"
 }

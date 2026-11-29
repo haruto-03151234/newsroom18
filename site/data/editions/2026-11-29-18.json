@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-11-30T02:24:53.439233+09:00",
+  "summary": "対象時間帯の3配信元のニュースを7本に整理しました。うち重要ニュースは1本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-11-29-18",
+    "date": "2026-11-29",
+    "slot": "18:00",
+    "label": "夕方6時版"
+  },
+  "coverage": {
+    "from": "2026-11-29T12:00:00+09:00",
+    "to": "2026-11-29T18:00:00+09:00",
+    "start": "2026-11-29T12:00:00+09:00",
+    "end": "2026-11-29T18:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "11月29日 12:00〜11月29日 18:00"
+  },
+  "stats": {
+    "articleCount": 7,
+    "categoryCounts": {
+      "国内": 1,
+      "海外": 3,
+      "スポーツ": 2,
+      "経済": 1
+    },
+    "sourceCount": 7,
+    "publisherCount": 3,
+    "publisherCounts": {
+      "asahi": 3,
+      "jma": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 1,
+      "brief": 6
+    },
+    "feedFailureCount": 1
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース"
+  ],
+  "articles": [
+    {
+      "id": "03b7db88d3b5f6a6",
+      "slug": "2026-11-29-18-03b7db88",
+      "publishedAt": "2026-11-29T13:21:39+09:00",
+      "updatedAt": "2026-11-30T02:24:53.439233+09:00",
+      "title": "沖縄本島近海で地震 M4.7 最大震度3",
+      "dek": "11月29日13時17分、沖縄本島近海を震源とするマグニチュード4.7の地震があり、最大震度3を観測しました。津波の心配はありません。",
+      "summary": "11月29日13時17分、沖縄本島近海を震源とするマグニチュード4.7の地震があり、最大震度3を観測しました。津波の心配はありません。沖縄県本島中南部で震度3を観測しました。座間味村で震度3を観測しました。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "earthquake:沖縄本島近海:2026-11-29t13:17:00+09:00"
+      ],
+      "facts": [
+        "発生時刻は11月29日13時17分です。",
+        "震源は沖縄本島近海です。",
+        "地震の規模はマグニチュード4.7です。",
+        "最大震度は3です。",
+        "29日13時17分ころ、地震がありました。"
+      ],
+      "impactPoints": [
+        "この地震による津波の心配はありません。",
+        "沖縄県本島中南部で震度3を観測しました。",
+        "座間味村で震度3を観測しました。"
+      ],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "11月29日13時17分、沖縄本島近海を震源とするマグニチュード4.7の地震があり、最大震度3を観測しました。津波の心配はありません。沖縄県本島中南部で震度3を観測しました。座間味村で震度3を観測しました。",
+        "この地震による津波の心配はありません。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "発生時刻は11月29日13時17分です。",
+            "震源は沖縄本島近海です。",
+            "地震の規模はマグニチュード4.7です。",
+            "最大震度は3です。",
+            "29日13時17分ころ、地震がありました。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "この地震による津波の心配はありません。",
+            "沖縄県本島中南部で震度3を観測しました。",
+            "座間味村で震度3を観測しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-29T13:21:39+09:00",
+          "text": "気象庁 防災情報（地震・津波・火山）の公開情報を確認",
+          "source": "気象庁 防災情報（地震・津波・火山）"
+        },
+        {
+          "at": "2026-11-30T02:24:53.439233+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（地震・津波・火山）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "沖縄本島近海で地震 M4.7 最大震度3",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261129042139_0_VXSE53_270000.xml",
+              "publishedAt": "2026-11-29T13:21:39+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-11-29T13:21:39+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（地震・津波・火山）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "dde2bb1f7e9724e4",
+      "slug": "2026-11-29-18-dde2bb1f",
+      "publishedAt": "2026-11-29T17:50:00+09:00",
+      "updatedAt": "2026-11-30T02:24:53.439233+09:00",
+      "title": "台湾の住民投票、「脱原発」撤廃を可決 頼政権も再稼働手続き進める",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-11-29T17:50:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-11-30T02:24:53.439233+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "台湾の住民投票、「脱原発」撤廃を可決 頼政権も再稼働手続き進める",
+              "url": "https://www.asahi.com/articles/ASVCY2JHGVCYUHBI00JM.html",
+              "publishedAt": "2026-11-29T17:50:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-11-29T17:50:00+09:00",
+          "keyPoints": [
+            "台湾の住民投票、「脱原発」撤廃を可決 頼政権も再稼働手続き進める"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "5ead7b92eb88cf70",
+      "slug": "2026-11-29-18-5ead7b92",
+      "publishedAt": "2026-11-29T17:46:00+09:00",
+      "updatedAt": "2026-11-30T02:24:53.439233+09:00",
+      "title": "オリックス新入団会見 角田楓斗「山本由伸投手のように」",
+      "dek": "プロ野球、オリックスの新入団会見が行われ、ドラフト1位の角田楓斗投手は「山本由伸投手のように誰からも認められる投手を目指したい」と意気込みを話しました。",
+      "summary": "プロ野球、オリックスの新入団会見が行われ、ドラフト1位の角田楓斗投手は「山本由伸投手のように誰からも認められる投手を目指したい」と意気込みを話しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プロ野球、オリックスの新入団会見が行われ、ドラフト1位の角田楓斗投手は「山本由伸投手のように誰からも認められる投手を目指したい」と意気込みを話しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プロ野球、オリックスの新入団会見が行われ、ドラフト1位の角田楓斗投手は「山本由伸投手のように誰からも認められる投手を目指したい」と意気込みを話しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プロ野球、オリックスの新入団会見が行われ、ドラフト1位の角田楓斗投手は「山本由伸投手のように誰からも認められる投手を目指したい」と意気込みを話しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-29T17:46:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-11-30T02:24:53.439233+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "オリックス新入団会見 角田楓斗「山本由伸投手のように」",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261129de83288",
+              "publishedAt": "2026-11-29T17:46:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-11-29T17:46:00+09:00",
+          "keyPoints": [
+            "プロ野球、オリックスの新入団会見が行われ、ドラフト1位の角田楓斗投手は「山本由伸投手のように誰からも認められる投手を目指したい」と意気込みを話しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "796dbf001529bccf",
+      "slug": "2026-11-29-18-796dbf00",
+      "publishedAt": "2026-11-29T17:20:20+09:00",
+      "updatedAt": "2026-11-30T02:24:53.439233+09:00",
+      "title": "スペイン総選挙の投票始まる 住宅難や物価高が争点、政権交代なるか",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-11-29T17:20:20+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-11-30T02:24:53.439233+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "スペイン総選挙の投票始まる 住宅難や物価高が争点、政権交代なるか",
+              "url": "https://www.asahi.com/articles/ASVCY2JTJVCYUHBI00GM.html",
+              "publishedAt": "2026-11-29T17:20:20+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-11-29T17:20:20+09:00",
+          "keyPoints": [
+            "スペイン総選挙の投票始まる 住宅難や物価高が争点、政権交代なるか"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "a74f640eccbf5d95",
+      "slug": "2026-11-29-18-a74f640e",
+      "publishedAt": "2026-11-29T16:24:57+09:00",
+      "updatedAt": "2026-11-30T02:24:53.439233+09:00",
+      "title": "フィギュア 千葉百音がGPファイナルへ「自分らしい演技を」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-11-29T16:24:57+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-11-30T02:24:53.439233+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "フィギュア 千葉百音がGPファイナルへ「自分らしい演技を」",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261129de83244",
+              "publishedAt": "2026-11-29T16:24:57+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-11-29T16:24:57+09:00",
+          "keyPoints": [
+            "フィギュア 千葉百音がGPファイナルへ「自分らしい演技を」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "c1097e8c6508a3f0",
+      "slug": "2026-11-29-18-c1097e8c",
+      "publishedAt": "2026-11-29T16:13:00+09:00",
+      "updatedAt": "2026-11-30T02:24:53.439233+09:00",
+      "title": "核兵器禁止条約 30日から初の再検討会議 国連本部で開催",
+      "dek": "核兵器の開発や保有、使用などを禁止した、核兵器禁止条約の運用状況などを確認する初めての再検討会議が、30日からニューヨークの国連本部で始まります。",
+      "summary": "核兵器の開発や保有、使用などを禁止した、核兵器禁止条約の運用状況などを確認する初めての再検討会議が、30日からニューヨークの国連本部で始まります。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "核兵器の開発や保有、使用などを禁止した、核兵器禁止条約の運用状況などを確認する初めての再検討会議が、30日からニューヨークの国連本部で始まります。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "核兵器の開発や保有、使用などを禁止した、核兵器禁止条約の運用状況などを確認する初めての再検討会議が、30日からニューヨークの国連本部で始まります。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "核兵器の開発や保有、使用などを禁止した、核兵器禁止条約の運用状況などを確認する初めての再検討会議が、30日からニューヨークの国連本部で始まります。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-29T16:13:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-11-30T02:24:53.439233+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "核兵器禁止条約 30日から初の再検討会議 国連本部で開催",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261129de83222",
+              "publishedAt": "2026-11-29T16:13:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-11-29T16:13:00+09:00",
+          "keyPoints": [
+            "核兵器の開発や保有、使用などを禁止した、核兵器禁止条約の運用状況などを確認する初めての再検討会議が、30日からニューヨークの国連本部で始まります。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "209cb32f98bba0ba",
+      "slug": "2026-11-29-18-209cb32f",
+      "publishedAt": "2026-11-29T12:00:00+09:00",
+      "updatedAt": "2026-11-30T02:24:53.439233+09:00",
+      "title": "現場監督の約半数「うつ・不安障害」疑い 長時間労働にAI革命？",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-11-29T12:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-11-30T02:24:53.439233+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "現場監督の約半数「うつ・不安障害」疑い 長時間労働にAI革命？",
+              "url": "https://www.asahi.com/articles/ASVCW1PWJVCWULFA010M.html",
+              "publishedAt": "2026-11-29T12:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-11-29T12:00:00+09:00",
+          "keyPoints": [
+            "現場監督の約半数「うつ・不安障害」疑い 長時間労働にAI革命？"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    }
+  ]
+}
