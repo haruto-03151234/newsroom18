@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-11-29T18:00:00+09:00",
-  "lastCompletedEdition": "2026-11-29-18",
+  "lastCompletedEnd": "2026-11-30T06:00:00+09:00",
+  "lastCompletedEdition": "2026-11-30-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -31039,7 +31039,76 @@
       "urls": [
         "https://www.asahi.com/articles/ASVCW1PWJVCWULFA010M.html"
       ]
+    },
+    {
+      "editionId": "2026-11-30-06",
+      "title": "上川・留萌地方気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-11-30T04:52:49+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261129195249_0_VPFJ50_017000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261129201340_0_VPFJ50_015000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261129202350_0_VPFJ50_020000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261129204036_0_VPFJ50_012000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261129204351_0_VPFJ50_011000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261129204358_0_VPFJ50_016000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-11-30-06",
+      "title": "ミャンマー軍の空爆で市民65人死亡民主派勢力が発表",
+      "publishedAt": "2026-11-30T05:55:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83406"
+      ]
+    },
+    {
+      "editionId": "2026-11-30-06",
+      "title": "関文科相側25年に官僚呼んだと同じ名称パーティー8回開催",
+      "publishedAt": "2026-11-30T05:46:38+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCY42ZWVCYUTIL024M.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-30-06",
+      "title": "バスケット男子カタールに勝ちw杯出場決める3大会連続",
+      "publishedAt": "2026-11-30T05:31:56+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83396"
+      ]
+    },
+    {
+      "editionId": "2026-11-30-06",
+      "title": "終わらぬリニア工事迫るダンプに住民怖い掘削を阻むものは",
+      "publishedAt": "2026-11-30T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCW2QG0VCWULLI00VM.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-30-06",
+      "title": "影山貴彦のテレビ燦第6シリーズでも新機軸の救命病棟24時ベテランと若手が学び合う働き方改革",
+      "publishedAt": "2026-11-30T02:00:57+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261130/ddm/018/200/026000c"
+      ]
+    },
+    {
+      "editionId": "2026-11-30-06",
+      "title": "来年1月以降も原油減産延長生産枠の調整難航opecプラス会合",
+      "publishedAt": "2026-11-30T01:54:33+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCY327YVCYULFA026M.html"
+      ]
+    },
+    {
+      "editionId": "2026-11-30-06",
+      "title": "nhk文化センターで個人情報漏えい121万人分か",
+      "publishedAt": "2026-11-29T22:05:04+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261129de83350"
+      ]
     }
   ],
-  "updatedAt": "2026-11-30T02:24:53.439233+09:00"
+  "updatedAt": "2026-11-30T11:17:43.688509+09:00"
 }
