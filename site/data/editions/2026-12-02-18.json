@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-03T19:57:50.364259+09:00",
+  "summary": "対象時間帯の5配信元のニュースを9本に整理しました。うち重要ニュースは1本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-02-18",
+    "date": "2026-12-02",
+    "slot": "18:00",
+    "label": "夕方6時版"
+  },
+  "coverage": {
+    "from": "2026-12-02T12:00:00+09:00",
+    "to": "2026-12-02T18:00:00+09:00",
+    "start": "2026-12-02T12:00:00+09:00",
+    "end": "2026-12-02T18:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月02日 12:00〜12月02日 18:00"
+  },
+  "stats": {
+    "articleCount": 9,
+    "categoryCounts": {
+      "国内": 2,
+      "スポーツ": 2,
+      "テクノロジー": 3,
+      "海外": 1,
+      "エンタメ": 1
+    },
+    "sourceCount": 10,
+    "publisherCount": 5,
+    "publisherCounts": {
+      "asahi": 1,
+      "itmedia": 3,
+      "jma": 1,
+      "mainichi": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 1,
+      "brief": 8
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "財務省 政策・経済発表"
+  ],
+  "articles": [
+    {
+      "id": "9002b1d2fa182fa4",
+      "slug": "2026-12-02-18-9002b1d2",
+      "publishedAt": "2026-12-02T16:07:11+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "東北地方気象解説情報（大雨・落雷・突風）",
+      "dek": "12月2日 16:07更新。東北日本海側では、3日夕方から夜のはじめ頃にかけて、大雨による土砂災害に十分注意し、3日昼過ぎから夜遅くにかけて、竜巻などの激しい突風や落雷、急な強い雨、降ひょうに注意してください。",
+      "summary": "東北日本海側では、3日夕方から夜のはじめ頃にかけて、大雨による土砂災害に十分注意し、3日昼過ぎから夜遅くにかけて、竜巻などの激しい突風や落雷、急な強い雨、降ひょうに注意してください。[気象概況] 3日は、低気圧が発達しながら日本海を北東へ進み、低気圧からのびる寒冷前線が東北地方を通過する見込みです。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "東北地方気象解説情報大雨落雷突風"
+      ],
+      "facts": [
+        "前線に向かって暖かく湿った空気が流れ込み、東北日本海側を中心に大気の状態が非常に不安定となるでしょう。",
+        "発達した積乱雲の近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に。"
+      ],
+      "impactPoints": [
+        "東北日本海側では、3日夕方から夜のはじめ頃にかけて、大雨による土砂災害に十分注意し、3日昼過ぎから夜遅くにかけて、竜巻などの激しい突風や落雷、急な強い雨、降ひょうに注意してください。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "[気象概況] 3日は、低気圧が発達しながら日本海を北東へ進み、低気圧からのびる寒冷前線が東北地方を通過する見込みです。",
+        "このため、東北日本海側では雷を伴って強い雨の降る所がある見込みです。",
+        "これまでに降った雨により地盤の緩んでいる所があるため、少しの雨でも土砂災害の危険度が高まり、警報級の大雨となる可能性があります。"
+      ],
+      "body": [
+        "東北日本海側では、3日夕方から夜のはじめ頃にかけて、大雨による土砂災害に十分注意し、3日昼過ぎから夜遅くにかけて、竜巻などの激しい突風や落雷、急な強い雨、降ひょうに注意してください。[気象概況] 3日は、低気圧が発達しながら日本海を北東へ進み、低気圧からのびる寒冷前線が東北地方を通過する見込みです。",
+        "このため、東北日本海側では雷を伴って強い雨の降る所がある見込みです。",
+        "これまでに降った雨により地盤の緩んでいる所があるため、少しの雨でも土砂災害の危険度が高まり、警報級の大雨となる可能性があります。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "前線に向かって暖かく湿った空気が流れ込み、東北日本海側を中心に大気の状態が非常に不安定となるでしょう。",
+            "発達した積乱雲の近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "東北日本海側では、3日夕方から夜のはじめ頃にかけて、大雨による土砂災害に十分注意し、3日昼過ぎから夜遅くにかけて、竜巻などの激しい突風や落雷、急な強い雨、降ひょうに注意してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "[気象概況] 3日は、低気圧が発達しながら日本海を北東へ進み、低気圧からのびる寒冷前線が東北地方を通過する見込みです。",
+            "このため、東北日本海側では雷を伴って強い雨の降る所がある見込みです。",
+            "これまでに降った雨により地盤の緩んでいる所があるため、少しの雨でも土砂災害の危険度が高まり、警報級の大雨となる可能性があります。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-02T16:07:11+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "東北地方気象解説情報（大雨・落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261202070711_0_VPCJ50_040000.xml",
+              "publishedAt": "2026-12-02T16:07:11+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T16:07:11+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "59602a9924a61f96",
+      "slug": "2026-12-02-18-59602a99",
+      "publishedAt": "2026-12-02T17:51:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "阪神 沢村賞の高橋遥人 推定年俸1億8000万円で契約更改",
+      "dek": "プロ野球で今シーズンの「沢村賞」に輝いた阪神の高橋遥人投手が、推定で年俸1億8000万円で来シーズンの契約を更改しました。",
+      "summary": "プロ野球で今シーズンの「沢村賞」に輝いた阪神の高橋遥人投手が、推定で年俸1億8000万円で来シーズンの契約を更改しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プロ野球で今シーズンの「沢村賞」に輝いた阪神の高橋遥人投手が、推定で年俸1億8000万円で来シーズンの契約を更改しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プロ野球で今シーズンの「沢村賞」に輝いた阪神の高橋遥人投手が、推定で年俸1億8000万円で来シーズンの契約を更改しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プロ野球で今シーズンの「沢村賞」に輝いた阪神の高橋遥人投手が、推定で年俸1億8000万円で来シーズンの契約を更改しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-02T17:51:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "阪神 沢村賞の高橋遥人 推定年俸1億8000万円で契約更改",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261202de85102",
+              "publishedAt": "2026-12-02T17:51:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T17:51:00+09:00",
+          "keyPoints": [
+            "プロ野球で今シーズンの「沢村賞」に輝いた阪神の高橋遥人投手が、推定で年俸1億8000万円で来シーズンの契約を更改しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "375d6a16746ad1ac",
+      "slug": "2026-12-02-18-375d6a16",
+      "publishedAt": "2026-12-02T17:38:42+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "スマホのロック解除だけ求めデータ抽出は「違法」 電磁的記録提供命令巡り最高裁が初判断",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-02T17:38:42+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "スマホのロック解除だけ求めデータ抽出は「違法」 電磁的記録提供命令巡り最高裁が初判断",
+              "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003647",
+              "publishedAt": "2026-12-02T17:38:42+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T17:38:42+09:00",
+          "keyPoints": [
+            "スマホのロック解除だけ求めデータ抽出は「違法」 電磁的記録提供命令巡り最高裁が初判断"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "acfc9c6adbc582d1",
+      "slug": "2026-12-02-18-acfc9c6a",
+      "publishedAt": "2026-12-02T17:35:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "ロッテ 最多安打の西川史礁 推定年俸1億円で契約更改",
+      "dek": "プロ野球、パ・リーグの最多安打のタイトルを獲得したロッテの西川史礁選手が、いずれも推定で5800万円アップとなる年俸1億円で来シーズンの契約を更改しました。",
+      "summary": "プロ野球、パ・リーグの最多安打のタイトルを獲得したロッテの西川史礁選手が、いずれも推定で5800万円アップとなる年俸1億円で来シーズンの契約を更改しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プロ野球、パ・リーグの最多安打のタイトルを獲得したロッテの西川史礁選手が、いずれも推定で5800万円アップとなる年俸1億円で来シーズンの契約を更改しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プロ野球、パ・リーグの最多安打のタイトルを獲得したロッテの西川史礁選手が、いずれも推定で5800万円アップとなる年俸1億円で来シーズンの契約を更改しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プロ野球、パ・リーグの最多安打のタイトルを獲得したロッテの西川史礁選手が、いずれも推定で5800万円アップとなる年俸1億円で来シーズンの契約を更改しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-02T17:35:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ロッテ 最多安打の西川史礁 推定年俸1億円で契約更改",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261202de85106",
+              "publishedAt": "2026-12-02T17:35:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T17:35:00+09:00",
+          "keyPoints": [
+            "プロ野球、パ・リーグの最多安打のタイトルを獲得したロッテの西川史礁選手が、いずれも推定で5800万円アップとなる年俸1億円で来シーズンの契約を更改しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "8bf1405a63b47eb4",
+      "slug": "2026-12-02-18-8bf1405a",
+      "publishedAt": "2026-12-02T17:25:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "【詳細】ロシア ウクライナに軍事侵攻（12月2日の動き）",
+      "dek": "ロシアによるウクライナに対する軍事侵攻が続いています。",
+      "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ロシアによるウクライナに対する軍事侵攻が続いています。",
+        "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ロシアによるウクライナに対する軍事侵攻が続いています。",
+            "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-02T17:25:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月2日の動き）",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261111de73962",
+              "publishedAt": "2026-12-02T17:25:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T17:25:00+09:00",
+          "keyPoints": [
+            "ロシアによるウクライナに対する軍事侵攻が続いています。ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "9b511a90df058acb",
+      "slug": "2026-12-02-18-9b511a90",
+      "publishedAt": "2026-12-02T17:20:27+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "通信アプリで他人のクレカ情報提供か 容疑で男子高校生逮捕 約475万件無料公開も",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-02T17:20:27+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "通信アプリで他人のクレカ情報提供か 容疑で男子高校生逮捕 約475万件無料公開も",
+              "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003646",
+              "publishedAt": "2026-12-02T17:20:27+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T17:20:27+09:00",
+          "keyPoints": [
+            "通信アプリで他人のクレカ情報提供か 容疑で男子高校生逮捕 約475万件無料公開も"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "5b8647f09465609a",
+      "slug": "2026-12-02-18-5b8647f0",
+      "publishedAt": "2026-12-02T17:00:15+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-02T17:00:15+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ",
+              "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003645",
+              "publishedAt": "2026-12-02T17:00:15+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T17:00:15+09:00",
+          "keyPoints": [
+            "「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "6c46cfadbbdf17d1",
+      "slug": "2026-12-02-18-6c46cfad",
+      "publishedAt": "2026-12-02T16:15:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "加藤諦三さん死去 「テレフォン人生相談」のラジオパーソナリティー",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-02T16:15:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "加藤諦三さん死去 「テレフォン人生相談」のラジオパーソナリティー",
+              "url": "https://www.asahi.com/articles/ASVD226H3VD2UCVL028M.html",
+              "publishedAt": "2026-12-02T16:15:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T16:15:00+09:00",
+          "keyPoints": [
+            "加藤諦三さん死去 「テレフォン人生相談」のラジオパーソナリティー"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "5d3e46d5d3301c27",
+      "slug": "2026-12-02-18-5d3e46d5",
+      "publishedAt": "2026-12-02T13:35:54+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "特薦盤:ロック・ブラック・ジャズ 中川五郎・選",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-02T13:37:13+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "特薦盤:ロック・ブラック・ジャズ 中川ヨウ・選",
+              "url": "https://mainichi.jp/articles/20261202/dde/012/070/005000c",
+              "publishedAt": "2026-12-02T13:35:54+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "特薦盤:ロック・ブラック・ジャズ 中川五郎・選",
+              "url": "https://mainichi.jp/articles/20261202/dde/012/070/003000c",
+              "publishedAt": "2026-12-02T13:37:13+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T13:37:13+09:00",
+          "keyPoints": [
+            "特薦盤:ロック・ブラック・ジャズ 中川ヨウ・選",
+            "特薦盤:ロック・ブラック・ジャズ 中川五郎・選"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 2,
+      "freshSourceCount": 2,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    }
+  ]
+}

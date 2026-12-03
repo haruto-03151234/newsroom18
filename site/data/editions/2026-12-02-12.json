@@ -1,0 +1,519 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-03T19:57:50.364259+09:00",
+  "summary": "対象時間帯の3配信元の主なニュースを7本に整理しました。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-02-12",
+    "date": "2026-12-02",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-02T06:00:00+09:00",
+    "to": "2026-12-02T12:00:00+09:00",
+    "start": "2026-12-02T06:00:00+09:00",
+    "end": "2026-12-02T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月02日 06:00〜12月02日 12:00"
+  },
+  "stats": {
+    "articleCount": 7,
+    "categoryCounts": {
+      "テクノロジー": 1,
+      "海外": 2,
+      "科学": 2,
+      "経済": 1,
+      "スポーツ": 1
+    },
+    "sourceCount": 7,
+    "publisherCount": 3,
+    "publisherCounts": {
+      "asahi": 1,
+      "itmedia": 3,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 7
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "財務省 政策・経済発表"
+  ],
+  "articles": [
+    {
+      "id": "1f0772348699a82d",
+      "slug": "2026-12-02-12-1f077234",
+      "publishedAt": "2026-12-02T11:40:52+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-02T11:40:52+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け",
+              "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003627",
+              "publishedAt": "2026-12-02T11:40:52+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T11:40:52+09:00",
+          "keyPoints": [
+            "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "3b4bebdf429b24ed",
+      "slug": "2026-12-02-12-3b4bebdf",
+      "publishedAt": "2026-12-02T10:40:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "中国が宇宙空間で新兵器の実験行ったか アメリカが懸念を表明",
+      "dek": "宇宙空間での軍事活動をめぐり、ロイター通信は、中国がことし10月、地上から数百キロの地球の周回軌道上で新たな兵器の実験を行ったと報じました。",
+      "summary": "宇宙空間での軍事活動をめぐり、ロイター通信は、中国がことし10月、地上から数百キロの地球の周回軌道上で新たな兵器の実験を行ったと報じました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "宇宙空間での軍事活動をめぐり、ロイター通信は、中国がことし10月、地上から数百キロの地球の周回軌道上で新たな兵器の実験を行ったと報じました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "宇宙空間での軍事活動をめぐり、ロイター通信は、中国がことし10月、地上から数百キロの地球の周回軌道上で新たな兵器の実験を行ったと報じました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "宇宙空間での軍事活動をめぐり、ロイター通信は、中国がことし10月、地上から数百キロの地球の周回軌道上で新たな兵器の実験を行ったと報じました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-02T10:40:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "中国が宇宙空間で新兵器の実験行ったか アメリカが懸念を表明",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261202de84788",
+              "publishedAt": "2026-12-02T10:40:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T10:40:00+09:00",
+          "keyPoints": [
+            "宇宙空間での軍事活動をめぐり、ロイター通信は、中国がことし10月、地上から数百キロの地球の周回軌道上で新たな兵器の実験を行ったと報じました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "8455c8192755903e",
+      "slug": "2026-12-02-12-8455c819",
+      "publishedAt": "2026-12-02T10:23:25+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "NVIDIA、宇宙データセンター向け基盤「Kyber Galaxy」発表 SpaceXと共同設計",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-02T10:23:25+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "NVIDIA、宇宙データセンター向け基盤「Kyber Galaxy」発表 SpaceXと共同設計",
+              "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003621",
+              "publishedAt": "2026-12-02T10:23:25+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T10:23:25+09:00",
+          "keyPoints": [
+            "NVIDIA、宇宙データセンター向け基盤「Kyber Galaxy」発表 SpaceXと共同設計"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "85b8603fe063792f",
+      "slug": "2026-12-02-12-85b8603f",
+      "publishedAt": "2026-12-02T09:42:03+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "「投資の神様」ウォーレン・バフェット氏死去、96歳 米著名投資家",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-02T09:42:03+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "「投資の神様」ウォーレン・バフェット氏死去、96歳 米著名投資家",
+              "url": "https://www.asahi.com/articles/ASVD17SBVVD1UHBI02GM.html",
+              "publishedAt": "2026-12-02T09:42:03+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T09:42:03+09:00",
+          "keyPoints": [
+            "「投資の神様」ウォーレン・バフェット氏死去、96歳 米著名投資家"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "3b3007983e643a5e",
+      "slug": "2026-12-02-12-3b300798",
+      "publishedAt": "2026-12-02T09:37:59+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか 富山赤十字病院など",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-02T09:37:59+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか 富山赤十字病院など",
+              "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003619",
+              "publishedAt": "2026-12-02T09:37:59+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T09:37:59+09:00",
+          "keyPoints": [
+            "病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか 富山赤十字病院など"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "34b4d2768ceb005b",
+      "slug": "2026-12-02-12-34b4d276",
+      "publishedAt": "2026-12-02T07:57:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "トランプ大統領 イスラエルのアイゼンコット氏と「波長合う」",
+      "dek": "アメリカのトランプ大統領は、イスラエルの首相候補、アイゼンコット氏について「彼とは波長が合う」と述べ、首相となった場合、イランへの対応などをめぐり協力を深めていく考えを示しました。",
+      "summary": "アメリカのトランプ大統領は、イスラエルの首相候補、アイゼンコット氏について「彼とは波長が合う」と述べ、首相となった場合、イランへの対応などをめぐり協力を深めていく考えを示しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカのトランプ大統領は、イスラエルの首相候補、アイゼンコット氏について「彼とは波長が合う」と述べ、首相となった場合、イランへの対応などをめぐり協力を深めていく考えを示しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカのトランプ大統領は、イスラエルの首相候補、アイゼンコット氏について「彼とは波長が合う」と述べ、首相となった場合、イランへの対応などをめぐり協力を深めていく考えを示しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカのトランプ大統領は、イスラエルの首相候補、アイゼンコット氏について「彼とは波長が合う」と述べ、首相となった場合、イランへの対応などをめぐり協力を深めていく考えを示しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-02T07:57:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "トランプ大統領 イスラエルのアイゼンコット氏と「波長合う」",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261202de84759",
+              "publishedAt": "2026-12-02T07:57:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T07:57:00+09:00",
+          "keyPoints": [
+            "アメリカのトランプ大統領は、イスラエルの首相候補、アイゼンコット氏について「彼とは波長が合う」と述べ、首相となった場合、イランへの対応などをめぐり協力を深めていく考えを示しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "40887524a29bc252",
+      "slug": "2026-12-02-12-40887524",
+      "publishedAt": "2026-12-02T07:00:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "今永昇太 レンジャーズ入団会見にカウボーイハットで登場",
+      "dek": "大リーグのレンジャーズと3年契約を結んだ今永昇太投手が入団会見し「感動をこの街に持ってくることを約束する」と抱負を話しました。",
+      "summary": "大リーグのレンジャーズと3年契約を結んだ今永昇太投手が入団会見し「感動をこの街に持ってくることを約束する」と抱負を話しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "大リーグのレンジャーズと3年契約を結んだ今永昇太投手が入団会見し「感動をこの街に持ってくることを約束する」と抱負を話しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "大リーグのレンジャーズと3年契約を結んだ今永昇太投手が入団会見し「感動をこの街に持ってくることを約束する」と抱負を話しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "大リーグのレンジャーズと3年契約を結んだ今永昇太投手が入団会見し「感動をこの街に持ってくることを約束する」と抱負を話しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-02T07:00:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "今永昇太 レンジャーズ入団会見にカウボーイハットで登場",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261202de84770",
+              "publishedAt": "2026-12-02T07:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T07:00:00+09:00",
+          "keyPoints": [
+            "大リーグのレンジャーズと3年契約を結んだ今永昇太投手が入団会見し「感動をこの街に持ってくることを約束する」と抱負を話しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    }
+  ]
+}

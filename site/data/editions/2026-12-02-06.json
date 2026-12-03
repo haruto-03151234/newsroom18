@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-03T19:57:50.364259+09:00",
+  "summary": "対象時間帯の2配信元の主なニュースを4本に整理しました。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-02-06",
+    "date": "2026-12-02",
+    "slot": "06:00",
+    "label": "朝6時版"
+  },
+  "coverage": {
+    "from": "2026-12-01T18:00:00+09:00",
+    "to": "2026-12-02T06:00:00+09:00",
+    "start": "2026-12-01T18:00:00+09:00",
+    "end": "2026-12-02T06:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月01日 18:00〜12月02日 06:00"
+  },
+  "stats": {
+    "articleCount": 4,
+    "categoryCounts": {
+      "海外": 1,
+      "科学": 1,
+      "スポーツ": 1,
+      "テクノロジー": 1
+    },
+    "sourceCount": 4,
+    "publisherCount": 2,
+    "publisherCounts": {
+      "itmedia": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 4
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "財務省 政策・経済発表"
+  ],
+  "articles": [
+    {
+      "id": "6adbb319656fbcb4",
+      "slug": "2026-12-02-06-6adbb319",
+      "publishedAt": "2026-12-02T05:59:59+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "ウクライナ首都にロシアが攻撃 5人死亡 中部では橋も被害",
+      "dek": "ウクライナでは首都キーウでロシアの攻撃により5人が死亡したほか、中部でも橋が攻撃されるなどの被害が出ていて、ゼレンスキー大統領は、各国に対して防空体制への支援をあらためて求めました。",
+      "summary": "ウクライナでは首都キーウでロシアの攻撃により5人が死亡したほか、中部でも橋が攻撃されるなどの被害が出ていて、ゼレンスキー大統領は、各国に対して防空体制への支援をあらためて求めました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [
+        "ウクライナでは首都キーウでロシアの攻撃により5人が死亡したほか、中部でも橋が攻撃されるなどの被害が出ていて、ゼレンスキー大統領は、各国に対して防空体制への支援をあらためて求めました。"
+      ],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ウクライナでは首都キーウでロシアの攻撃により5人が死亡したほか、中部でも橋が攻撃されるなどの被害が出ていて、ゼレンスキー大統領は、各国に対して防空体制への支援をあらためて求めました。"
+      ],
+      "sections": [
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "ウクライナでは首都キーウでロシアの攻撃により5人が死亡したほか、中部でも橋が攻撃されるなどの被害が出ていて、ゼレンスキー大統領は、各国に対して防空体制への支援をあらためて求めました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-02T05:59:59+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ウクライナ首都にロシアが攻撃 5人死亡 中部では橋も被害",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261202de84761",
+              "publishedAt": "2026-12-02T05:59:59+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T05:59:59+09:00",
+          "keyPoints": [
+            "ウクライナでは首都キーウでロシアの攻撃により5人が死亡したほか、中部でも橋が攻撃されるなどの被害が出ていて、ゼレンスキー大統領は、各国に対して防空体制への支援をあらためて求めました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "36bc4c0866154dee",
+      "slug": "2026-12-02-06-36bc4c08",
+      "publishedAt": "2026-12-02T04:52:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "へその緒つながったまま胎児の肺手術成功 国内初 大阪大",
+      "dek": "重い肺の病気で出産直後に呼吸不全を起こすおそれがある胎児に対し、自発呼吸が始まる前のへその緒がつながった状態で手術を行い、治療することに国内で初めて成功したと大阪大学のグループが発表しました。",
+      "summary": "重い肺の病気で出産直後に呼吸不全を起こすおそれがある胎児に対し、自発呼吸が始まる前のへその緒がつながった状態で手術を行い、治療することに国内で初めて成功したと大阪大学のグループが発表しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "重い肺の病気で出産直後に呼吸不全を起こすおそれがある胎児に対し、自発呼吸が始まる前のへその緒がつながった状態で手術を行い、治療することに国内で初めて成功したと大阪大学のグループが発表しました。"
+      ],
+      "body": [
+        "重い肺の病気で出産直後に呼吸不全を起こすおそれがある胎児に対し、自発呼吸が始まる前のへその緒がつながった状態で手術を行い、治療することに国内で初めて成功したと大阪大学のグループが発表しました。"
+      ],
+      "sections": [
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "重い肺の病気で出産直後に呼吸不全を起こすおそれがある胎児に対し、自発呼吸が始まる前のへその緒がつながった状態で手術を行い、治療することに国内で初めて成功したと大阪大学のグループが発表しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-02T04:52:00+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "へその緒つながったまま胎児の肺手術成功 国内初 大阪大",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261201de84705",
+              "publishedAt": "2026-12-02T04:52:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-02T04:52:00+09:00",
+          "keyPoints": [
+            "重い肺の病気で出産直後に呼吸不全を起こすおそれがある胎児に対し、自発呼吸が始まる前のへその緒がつながった状態で手術を行い、治療することに国内で初めて成功したと大阪大学のグループが発表しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "4101e2ad8725e0ca",
+      "slug": "2026-12-02-06-4101e2ad",
+      "publishedAt": "2026-12-01T19:50:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "日本ハム 北山亘基 推定年俸2億円で契約更改",
+      "dek": "プロ野球、パ・リーグで最多勝と最高勝率の2つのタイトルを獲得した日本ハムの北山亘基投手が、今シーズンのおよそ2倍となる推定年俸2億円で来シーズンの契約を結びました。",
+      "summary": "プロ野球、パ・リーグで最多勝と最高勝率の2つのタイトルを獲得した日本ハムの北山亘基投手が、今シーズンのおよそ2倍となる推定年俸2億円で来シーズンの契約を結びました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プロ野球、パ・リーグで最多勝と最高勝率の2つのタイトルを獲得した日本ハムの北山亘基投手が、今シーズンのおよそ2倍となる推定年俸2億円で来シーズンの契約を結びました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プロ野球、パ・リーグで最多勝と最高勝率の2つのタイトルを獲得した日本ハムの北山亘基投手が、今シーズンのおよそ2倍となる推定年俸2億円で来シーズンの契約を結びました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プロ野球、パ・リーグで最多勝と最高勝率の2つのタイトルを獲得した日本ハムの北山亘基投手が、今シーズンのおよそ2倍となる推定年俸2億円で来シーズンの契約を結びました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-01T19:50:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "日本ハム 北山亘基 推定年俸2億円で契約更改",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261201de84628",
+              "publishedAt": "2026-12-01T19:50:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-01T19:50:00+09:00",
+          "keyPoints": [
+            "プロ野球、パ・リーグで最多勝と最高勝率の2つのタイトルを獲得した日本ハムの北山亘基投手が、今シーズンのおよそ2倍となる推定年俸2億円で来シーズンの契約を結びました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "4b5a77ecabe29b28",
+      "slug": "2026-12-02-06-4b5a77ec",
+      "publishedAt": "2026-12-01T19:07:15+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-01T19:07:15+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
+              "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003606",
+              "publishedAt": "2026-12-01T19:07:15+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-01T19:07:15+09:00",
+          "keyPoints": [
+            "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    }
+  ]
+}

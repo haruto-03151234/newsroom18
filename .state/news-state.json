@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-11-30T12:00:00+09:00",
-  "lastCompletedEdition": "2026-11-30-12",
+  "lastCompletedEnd": "2026-12-03T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-03-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -31188,7 +31188,658 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261130de83400"
       ]
+    },
+    {
+      "editionId": "2026-12-01-06",
+      "title": "青森県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-12-01T05:38:09+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261130203810_0_VPFJ50_020000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-06",
+      "title": "icc赤根智子所長締約国会議で支援求める",
+      "publishedAt": "2026-12-01T05:21:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84055"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-06",
+      "title": "続・リモコンの片隅から",
+      "publishedAt": "2026-12-01T02:01:51+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261201/ddm/018/200/014000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-06",
+      "title": "視聴室",
+      "publishedAt": "2026-12-01T02:00:50+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261201/ddm/018/200/012000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-06",
+      "title": "iijのメールサービス不正アクセスで最大30万件漏えいの可能性",
+      "publishedAt": "2026-11-30T19:35:49+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83916"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-06",
+      "title": "部活動の地域展開で国枝慎吾氏などアンバサダーに就任",
+      "publishedAt": "2026-11-30T18:35:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261130de83837"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-12",
+      "title": "岩手県気象防災速報竜巻注意",
+      "publishedAt": "2026-12-01T10:23:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261201012308_0_VPHW50_030000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-12",
+      "title": "青森県気象防災速報竜巻目撃",
+      "publishedAt": "2026-12-01T08:56:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261130235654_0_VPHW50_020000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-12",
+      "title": "渡島・檜山地方気象防災速報竜巻注意",
+      "publishedAt": "2026-12-01T08:53:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261130235308_0_VPHW50_017000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-12",
+      "title": "石川県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-12-01T08:30:10+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261130233010_0_VPCJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261130234212_0_VPFJ50_170000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-12",
+      "title": "新潟県における高病原性鳥インフルエンザの疑似患畜の確認国内5例目及び農林水産省鳥インフルエンザ防疫対策本部の持ち回り開催について",
+      "publishedAt": "2026-12-01T08:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261201.html",
+        "https://www.maff.go.jp/j/press/syouan/douei/261201_1.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-12",
+      "title": "夫マイホーム欲しい妻今はいい夫婦の温度差どう埋めるsuumoの打開策は理想の家生成ai",
+      "publishedAt": "2026-12-01T11:51:53+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/01/2000003587"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-12",
+      "title": "北朝鮮キム・ジョンウン総書記きょう午後にも北京に到着へ",
+      "publishedAt": "2026-12-01T11:50:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84122"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-12",
+      "title": "icc裁判官に日本人の山内由光氏が当選",
+      "publishedAt": "2026-12-01T11:34:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84092"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-12",
+      "title": "ロリポップ漏えいなぜパスワードを平文保存gmoペパボに聞いてみたけれど",
+      "publishedAt": "2026-12-01T11:28:54+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/01/2000003585"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-12",
+      "title": "日本版dbsシステム開発し直し改修断念本格稼働は1年程度後ろ倒し脆弱性受け",
+      "publishedAt": "2026-12-01T11:15:38+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/01/2000003586"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-12",
+      "title": "平良海馬ブルージェイズ入団会見でサイ・ヤング賞争いを",
+      "publishedAt": "2026-12-01T07:29:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84047"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-18",
+      "title": "年末年始を利用して海外に渡航される方への注意喚起",
+      "publishedAt": "2026-12-01T16:57:58+09:00",
+      "urls": [
+        "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-18",
+      "title": "ディスカバー農山漁村むらの宝第13回選定の結果を公表しました",
+      "publishedAt": "2026-12-01T14:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/nousin/nousei/261201.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-18",
+      "title": "新潟県気象防災速報竜巻注意",
+      "publishedAt": "2026-12-01T12:33:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261201033307_0_VPHW50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261201035308_0_VPHW50_060000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-18",
+      "title": "レンジャーズが今永昇太と正式契約を発表3年総額約82億円で",
+      "publishedAt": "2026-12-01T16:58:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84448"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-18",
+      "title": "大リーグホワイトソックス西田陸浮事実上の戦力外に",
+      "publishedAt": "2026-12-01T16:58:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84443"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-18",
+      "title": "小型ロケットイプシロンs2月1日打ち上げ鹿児島・内之浦",
+      "publishedAt": "2026-12-01T15:10:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84349"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-18",
+      "title": "フォーカス松たか子連続テレビ小説ブラッサム藤川優子役見守る役がうれしくて",
+      "publishedAt": "2026-12-01T13:37:25+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261201/dde/012/200/005000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-01-18",
+      "title": "sesエンジニアのミカタ自己破産へxで経歴詐称告発後約2カ月で破綻",
+      "publishedAt": "2026-12-01T10:33:34+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/01/2000003584"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-06",
+      "title": "ウクライナ首都にロシアが攻撃5人死亡中部では橋も被害",
+      "publishedAt": "2026-12-02T05:59:59+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84761"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-06",
+      "title": "へその緒つながったまま胎児の肺手術成功国内初大阪大",
+      "publishedAt": "2026-12-02T04:52:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84705"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-06",
+      "title": "日本ハム北山亘基推定年俸2億円で契約更改",
+      "publishedAt": "2026-12-01T19:50:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84628"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-06",
+      "title": "さよならcursorspacexがaiコードエディタgrokbuildとブランド統合",
+      "publishedAt": "2026-12-01T19:07:15+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/01/2000003606"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-12",
+      "title": "amazon11兆パラメータのオープンウェイトモデルergo公開商用利用可コーディングやaiエージェント向け",
+      "publishedAt": "2026-12-02T11:40:52+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/02/2000003627"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-12",
+      "title": "中国が宇宙空間で新兵器の実験行ったかアメリカが懸念を表明",
+      "publishedAt": "2026-12-02T10:40:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84788"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-12",
+      "title": "nvidia宇宙データセンター向け基盤kybergalaxy発表spacexと共同設計",
+      "publishedAt": "2026-12-02T10:23:25+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/02/2000003621"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-12",
+      "title": "投資の神様ウォーレン・バフェット氏死去96歳米著名投資家",
+      "publishedAt": "2026-12-02T09:42:03+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD17SBVVD1UHBI02GM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-12",
+      "title": "病院web予約システムに不正アクセス患者の氏名や予約内容1万2428件漏えいか富山赤十字病院など",
+      "publishedAt": "2026-12-02T09:37:59+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/02/2000003619"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-12",
+      "title": "トランプ大統領イスラエルのアイゼンコット氏と波長合う",
+      "publishedAt": "2026-12-02T07:57:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84759"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-12",
+      "title": "今永昇太レンジャーズ入団会見にカウボーイハットで登場",
+      "publishedAt": "2026-12-02T07:00:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de84770"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-18",
+      "title": "東北地方気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-02T16:07:11+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261202070711_0_VPCJ50_040000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-18",
+      "title": "阪神沢村賞の高橋遥人推定年俸1億8000万円で契約更改",
+      "publishedAt": "2026-12-02T17:51:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85102"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-18",
+      "title": "スマホのロック解除だけ求めデータ抽出は違法電磁的記録提供命令巡り最高裁が初判断",
+      "publishedAt": "2026-12-02T17:38:42+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/02/2000003647"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-18",
+      "title": "ロッテ最多安打の西川史礁推定年俸1億円で契約更改",
+      "publishedAt": "2026-12-02T17:35:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85106"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-18",
+      "title": "詳細ロシアウクライナに軍事侵攻12月2日の動き",
+      "publishedAt": "2026-12-02T17:25:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de73962"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-18",
+      "title": "通信アプリで他人のクレカ情報提供か容疑で男子高校生逮捕約475万件無料公開も",
+      "publishedAt": "2026-12-02T17:20:27+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/02/2000003646"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-18",
+      "title": "出社したら1日5000円henngeが年間25億円をかけてまで雑談できるオフィスにこだわるワケ",
+      "publishedAt": "2026-12-02T17:00:15+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/02/2000003645"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-18",
+      "title": "加藤諦三さん死去テレフォン人生相談のラジオパーソナリティー",
+      "publishedAt": "2026-12-02T16:15:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD226H3VD2UCVL028M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-02-18",
+      "title": "特薦盤",
+      "publishedAt": "2026-12-02T13:35:54+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261202/dde/012/070/003000c",
+        "https://mainichi.jp/articles/20261202/dde/012/070/005000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-06",
+      "title": "青森県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-12-03T05:22:02+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261202202202_0_VPFJ50_060000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261202202706_0_VPFJ50_020000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-06",
+      "title": "東京都気象解説情報落雷・突風",
+      "publishedAt": "2026-12-03T05:02:23+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261202200224_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-06",
+      "title": "秋田県気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-03T05:01:38+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261202200139_0_VPFJ50_320000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261202203141_0_VPFJ50_050000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-06",
+      "title": "アイゼンコット氏ネタニヤフ連立与党の一部取り込みへ協議",
+      "publishedAt": "2026-12-03T05:52:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85374"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-06",
+      "title": "武藤大使がロシア高官と会談懸案解決へ意思疎通継続で一致",
+      "publishedAt": "2026-12-03T05:32:26+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85378"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-06",
+      "title": "ノーベル賞授賞式に向けそ合憲三さんが出発",
+      "publishedAt": "2026-12-03T05:05:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85371"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-06",
+      "title": "sakanaaiのaiチャットがスマホアプリに無料で利用可能有料プランも予定",
+      "publishedAt": "2026-12-03T00:12:20+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003655"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-06",
+      "title": "メルカリai使った新サービスをいち早く公開するmercari0始動第1弾はトレカの価値を調べるツールなど",
+      "publishedAt": "2026-12-02T23:59:13+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/02/2000003654"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-06",
+      "title": "大リーグのロックアウトアマチュア選手の渡米や球場職員にも大打撃",
+      "publishedAt": "2026-12-02T20:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD23FKWVD2UTQP01FM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-06",
+      "title": "性被害訴えた男子生徒への対応不適切両親第三者委設置を要望",
+      "publishedAt": "2026-12-02T19:40:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD22H86VD2TIPE004M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-06",
+      "title": "落語で笑い命守る意識も神戸・喜楽館で防災ウィーク来年1月",
+      "publishedAt": "2026-12-02T18:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD21G8MVD2PIHB002M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-12",
+      "title": "九州南部・奄美地方気象解説情報落雷・突風",
+      "publishedAt": "2026-12-03T04:50:12+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261202195013_0_VPCJ50_460100.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261202195627_0_VPFJ50_460040.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-12",
+      "title": "北朝鮮キム総書記国賓訪中終え帰国へ対米念頭に中朝の思惑は",
+      "publishedAt": "2026-12-03T11:49:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85373"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-12",
+      "title": "不正ログイン対策サービスに不正アクセスaokiのネット通販で個人情報漏えいか",
+      "publishedAt": "2026-12-03T11:46:17+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003677"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-12",
+      "title": "漫画家つのだじろうさん死去90歳空手バカ一代恐怖新聞",
+      "publishedAt": "2026-12-03T11:15:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD30JG0VD3UCVL007M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-12",
+      "title": "子どものネット依存使い方改善すればメンタル不調軽減の可能性",
+      "publishedAt": "2026-12-03T11:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD20P8GVD2UTFL016M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-12",
+      "title": "chatgptの常駐型aiエージェントdots月額20ドルのplusでも利用可能にモバイルアプリも刷新",
+      "publishedAt": "2026-12-03T10:59:29+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003674"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-12",
+      "title": "エプスタイン文書アメリカ連邦議会が追加公開を促す法案可決",
+      "publishedAt": "2026-12-03T10:51:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85426"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-12",
+      "title": "京都銀行ローン申込者情報1万人分漏えい免許証やマイナ画像26人分もnttデータのシステムに不正アクセス",
+      "publishedAt": "2026-12-03T09:10:46+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003658"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-12",
+      "title": "ロックアウトで大リーグ選手会ファンは野球求めている",
+      "publishedAt": "2026-12-03T07:44:59+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85383"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-12",
+      "title": "ai時代音楽家1千人超が無音アルバム発表英国政府案に抗議",
+      "publishedAt": "2026-12-03T06:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCW4QGHVCWPTIL004M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "秋田県気象防災速報竜巻注意",
+      "publishedAt": "2026-12-03T16:52:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261203075257_0_VPHW50_050000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "石川県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-12-03T16:22:44+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261203072244_0_VPFJ50_430000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261203073016_0_VPFJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261203073038_0_VPFJ50_180000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261203073238_0_VPFJ50_170000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261203074653_0_VPFJ50_160000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "ノーベル平和賞委員長事実上の解任か初の再任見送りに懸念も",
+      "publishedAt": "2026-12-03T17:56:47+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261203/k00/00m/030/238000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "イスラエル野党議員アラブ系政党頼らず連立協議に影響も",
+      "publishedAt": "2026-12-03T17:53:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85809"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "基金の国庫返納与党が提言消費減税の財源捻出十分可能",
+      "publishedAt": "2026-12-03T17:48:01+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261203/k00/00m/020/236000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "耐量子暗号へ移行を米政府勧告anthropic・openaiなど米大手8社が強く支持cloudflareのceo軽く見ないで",
+      "publishedAt": "2026-12-03T17:34:37+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003702"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "インフル感染で高齢者施設の2人死亡大阪の流行状況注意報目前",
+      "publishedAt": "2026-12-03T17:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD32DG2VD3OXIE027M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "裸祭りだんじり祭りで続く死亡事故伝統と安全両立するには",
+      "publishedAt": "2026-12-03T17:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD241XBVD2PPZB009M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "北朝鮮にとって屈辱だった元39号室幹部がみた中朝首脳会談",
+      "publishedAt": "2026-12-03T17:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD325WRVD3UHBI015M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "プロ野球広島が太田光と契約合意楽天からfa権を行使",
+      "publishedAt": "2026-12-03T16:23:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85724"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "ミズノ顧客氏名など最大約5万5000件の個人情報漏えいの可能性",
+      "publishedAt": "2026-12-03T16:03:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85571"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "品よく下品な笑いを月亭遊方芸歴40年独演会",
+      "publishedAt": "2026-12-03T13:56:23+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261203/dde/018/200/005000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "韓国で広がるai眼鏡不正受験レンタル業者の正体は高校生1カ月で26万円の収入ソウルからヨボセヨ",
+      "publishedAt": "2026-12-03T13:20:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003680"
+      ]
+    },
+    {
+      "editionId": "2026-12-03-18",
+      "title": "openaispacex傘下のgrokbuild旧cursorへのモデル提供継続終了方針から一転astraも提供へ",
+      "publishedAt": "2026-12-03T13:06:27+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003683"
+      ]
     }
   ],
-  "updatedAt": "2026-11-30T21:42:26.286718+09:00"
+  "updatedAt": "2026-12-03T19:57:50.364259+09:00"
 }

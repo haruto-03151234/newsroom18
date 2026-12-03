@@ -1,0 +1,757 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-03T19:57:50.364259+09:00",
+  "summary": "対象時間帯の4配信元のニュースを10本に整理しました。うち重要ニュースは1本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-03-12",
+    "date": "2026-12-03",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-03T06:00:00+09:00",
+    "to": "2026-12-03T12:00:00+09:00",
+    "start": "2026-12-03T06:00:00+09:00",
+    "end": "2026-12-03T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月03日 06:00〜12月03日 12:00"
+  },
+  "stats": {
+    "articleCount": 10,
+    "categoryCounts": {
+      "国内": 1,
+      "海外": 2,
+      "テクノロジー": 2,
+      "エンタメ": 1,
+      "科学": 1,
+      "経済": 1,
+      "スポーツ": 1,
+      "社会": 1
+    },
+    "sourceCount": 11,
+    "publisherCount": 4,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 3,
+      "jma": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 1,
+      "brief": 9
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "財務省 政策・経済発表"
+  ],
+  "articles": [
+    {
+      "id": "fad473a5cb8f96a1",
+      "slug": "2026-12-03-12-fad473a5",
+      "publishedAt": "2026-12-03T04:50:12+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "九州南部・奄美地方気象解説情報（落雷・突風）",
+      "dek": "12月3日 04:50〜12月3日 04:56更新。鹿児島県(奄美地方を除く)では、3日夕方にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+      "summary": "鹿児島県(奄美地方を除く)では、3日夕方にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 日本海を東進する低気圧からのびる前線が3日夜にかけて九州を通過する見込みです。この前線に向かって暖かく湿った空気が流れ込み、九州南部・奄美地方では、大気の状態が非常に不安定となるでしょう。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "九州南部奄美地方気象解説情報落雷突風"
+      ],
+      "facts": [
+        "この前線に向かって暖かく湿った空気が流れ込み、九州南部・奄美地方では、大気の状態が非常に不安定となるでしょう。",
+        "[補足事項] これで、「九州南部・奄美地方気象解説情報」は終了します。",
+        "この前線に向かって暖かく湿った空気が流れ込み、奄美地方では大気の状態が不安定となるでしょう。"
+      ],
+      "impactPoints": [
+        "鹿児島県(奄美地方を除く)では、3日夕方にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "[防災事項] 注意事項:落雷、竜巻などの激しい突風、急な強い雨 発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど、安全確保に努めてください。",
+        "十島村では、3日夕方にかけて落雷や突風、急な強い雨に注意してください。",
+        "このため、十島村では3日夕方にかけて、落雷や突風、急な強い雨に注意してください。",
+        "[防災事項] 注意事項:落雷、突風、急な強い雨 [補足事項] これで、「奄美地方(鹿児島県)気象解説情報」は終了します。",
+        "[お知らせ] 令和7年7月3日の地震で揺れの大きかった十島村と、令和8年5月20日の地震で揺れの大きかった与論町では、土砂災害に関する警報等の発表基準について通常より引き下げた暫定基準で運用しています。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "[気象概況] 日本海を東進する低気圧からのびる前線が3日夜にかけて九州を通過する見込みです。",
+        "このため、鹿児島県(奄美地方を除く)では、3日夕方にかけて局地的に積乱雲が発達し、落雷や竜巻などの激しい突風のおそれがあります。"
+      ],
+      "body": [
+        "鹿児島県(奄美地方を除く)では、3日夕方にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 日本海を東進する低気圧からのびる前線が3日夜にかけて九州を通過する見込みです。この前線に向かって暖かく湿った空気が流れ込み、九州南部・奄美地方では、大気の状態が非常に不安定となるでしょう。",
+        "[防災事項] 注意事項:落雷、竜巻などの激しい突風、急な強い雨 発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど、安全確保に努めてください。",
+        "十島村では、3日夕方にかけて落雷や突風、急な強い雨に注意してください。",
+        "このため、十島村では3日夕方にかけて、落雷や突風、急な強い雨に注意してください。",
+        "[防災事項] 注意事項:落雷、突風、急な強い雨 [補足事項] これで、「奄美地方(鹿児島県)気象解説情報」は終了します。",
+        "[お知らせ] 令和7年7月3日の地震で揺れの大きかった十島村と、令和8年5月20日の地震で揺れの大きかった与論町では、土砂災害に関する警報等の発表基準について通常より引き下げた暫定基準で運用しています。",
+        "このため、鹿児島県(奄美地方を除く)では、3日夕方にかけて局地的に積乱雲が発達し、落雷や竜巻などの激しい突風のおそれがあります。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "この前線に向かって暖かく湿った空気が流れ込み、九州南部・奄美地方では、大気の状態が非常に不安定となるでしょう。",
+            "[補足事項] これで、「九州南部・奄美地方気象解説情報」は終了します。",
+            "この前線に向かって暖かく湿った空気が流れ込み、奄美地方では大気の状態が不安定となるでしょう。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "鹿児島県(奄美地方を除く)では、3日夕方にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "[防災事項] 注意事項:落雷、竜巻などの激しい突風、急な強い雨 発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど、安全確保に努めてください。",
+            "十島村では、3日夕方にかけて落雷や突風、急な強い雨に注意してください。",
+            "このため、十島村では3日夕方にかけて、落雷や突風、急な強い雨に注意してください。",
+            "[防災事項] 注意事項:落雷、突風、急な強い雨 [補足事項] これで、「奄美地方(鹿児島県)気象解説情報」は終了します。",
+            "[お知らせ] 令和7年7月3日の地震で揺れの大きかった十島村と、令和8年5月20日の地震で揺れの大きかった与論町では、土砂災害に関する警報等の発表基準について通常より引き下げた暫定基準で運用しています。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "[気象概況] 日本海を東進する低気圧からのびる前線が3日夜にかけて九州を通過する見込みです。",
+            "このため、鹿児島県(奄美地方を除く)では、3日夕方にかけて局地的に積乱雲が発達し、落雷や竜巻などの激しい突風のおそれがあります。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-03T04:56:27+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "九州南部・奄美地方気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261202195013_0_VPCJ50_460100.xml",
+              "publishedAt": "2026-12-03T04:50:12+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "奄美地方（鹿児島県）気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261202195627_0_VPFJ50_460040.xml",
+              "publishedAt": "2026-12-03T04:56:27+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T04:56:27+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 2,
+      "freshSourceCount": 2,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "10dbe76ffb140aef",
+      "slug": "2026-12-03-12-10dbe76f",
+      "publishedAt": "2026-12-03T11:49:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "北朝鮮キム総書記 国賓訪中終え帰国へ 対米念頭に中朝の思惑は",
+      "dek": "国賓として中国を訪問していた、北朝鮮のキム・ジョンウン（金正恩）総書記は、一連の日程を終え、3日にも北朝鮮に戻る見通しです。",
+      "summary": "国賓として中国を訪問していた、北朝鮮のキム・ジョンウン（金正恩）総書記は、一連の日程を終え、3日にも北朝鮮に戻る見通しです。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "国賓として中国を訪問していた、北朝鮮のキム・ジョンウン（金正恩）総書記は、一連の日程を終え、3日にも北朝鮮に戻る見通しです。"
+      ],
+      "body": [
+        "国賓として中国を訪問していた、北朝鮮のキム・ジョンウン（金正恩）総書記は、一連の日程を終え、3日にも北朝鮮に戻る見通しです。"
+      ],
+      "sections": [
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "国賓として中国を訪問していた、北朝鮮のキム・ジョンウン（金正恩）総書記は、一連の日程を終え、3日にも北朝鮮に戻る見通しです。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-03T11:49:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "北朝鮮キム総書記 国賓訪中終え帰国へ 対米念頭に中朝の思惑は",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261203de85373",
+              "publishedAt": "2026-12-03T11:49:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T11:49:00+09:00",
+          "keyPoints": [
+            "国賓として中国を訪問していた、北朝鮮のキム・ジョンウン（金正恩）総書記は、一連の日程を終え、3日にも北朝鮮に戻る見通しです。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "90d75973e212529b",
+      "slug": "2026-12-03-12-90d75973",
+      "publishedAt": "2026-12-03T11:46:17+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-03T11:46:17+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか",
+              "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003677",
+              "publishedAt": "2026-12-03T11:46:17+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T11:46:17+09:00",
+          "keyPoints": [
+            "不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "f9fdee44ea2d7d79",
+      "slug": "2026-12-03-12-f9fdee44",
+      "publishedAt": "2026-12-03T11:15:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "漫画家つのだじろうさん死去、90歳 「空手バカ一代」「恐怖新聞」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-03T11:15:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "漫画家つのだじろうさん死去、90歳 「空手バカ一代」「恐怖新聞」",
+              "url": "https://www.asahi.com/articles/ASVD30JG0VD3UCVL007M.html",
+              "publishedAt": "2026-12-03T11:15:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T11:15:00+09:00",
+          "keyPoints": [
+            "漫画家つのだじろうさん死去、90歳 「空手バカ一代」「恐怖新聞」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "febd35167d583710",
+      "slug": "2026-12-03-12-febd3516",
+      "publishedAt": "2026-12-03T11:00:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "子どものネット依存、「使い方」改善すればメンタル不調軽減の可能性",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-03T11:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "子どものネット依存、「使い方」改善すればメンタル不調軽減の可能性",
+              "url": "https://www.asahi.com/articles/ASVD20P8GVD2UTFL016M.html",
+              "publishedAt": "2026-12-03T11:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T11:00:00+09:00",
+          "keyPoints": [
+            "子どものネット依存、「使い方」改善すればメンタル不調軽減の可能性"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "a2dc2adc985f8313",
+      "slug": "2026-12-03-12-a2dc2adc",
+      "publishedAt": "2026-12-03T10:59:29+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-03T10:59:29+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新",
+              "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003674",
+              "publishedAt": "2026-12-03T10:59:29+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T10:59:29+09:00",
+          "keyPoints": [
+            "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "636cca27cdc5fefc",
+      "slug": "2026-12-03-12-636cca27",
+      "publishedAt": "2026-12-03T10:51:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "エプスタイン文書 アメリカ連邦議会が追加公開を促す法案可決",
+      "dek": "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料について、アメリカ連邦議会は司法省に追加の公開を促す法案を可決しました。",
+      "summary": "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料について、アメリカ連邦議会は司法省に追加の公開を促す法案を可決しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料について、アメリカ連邦議会は司法省に追加の公開を促す法案を可決しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料について、アメリカ連邦議会は司法省に追加の公開を促す法案を可決しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料について、アメリカ連邦議会は司法省に追加の公開を促す法案を可決しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-03T10:51:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "エプスタイン文書 アメリカ連邦議会が追加公開を促す法案可決",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261203de85426",
+              "publishedAt": "2026-12-03T10:51:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T10:51:00+09:00",
+          "keyPoints": [
+            "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料について、アメリカ連邦議会は司法省に追加の公開を促す法案を可決しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "68e3a8b9c1c9a276",
+      "slug": "2026-12-03-12-68e3a8b9",
+      "publishedAt": "2026-12-03T09:10:46+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "京都銀行、ローン申込者情報1万人分漏えい 免許証やマイナ画像26人分も NTTデータのシステムに不正アクセス",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-03T09:10:46+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "京都銀行、ローン申込者情報1万人分漏えい 免許証やマイナ画像26人分も NTTデータのシステムに不正アクセス",
+              "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003658",
+              "publishedAt": "2026-12-03T09:10:46+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T09:10:46+09:00",
+          "keyPoints": [
+            "京都銀行、ローン申込者情報1万人分漏えい 免許証やマイナ画像26人分も NTTデータのシステムに不正アクセス"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "64a2b32e15f93cf2",
+      "slug": "2026-12-03-12-64a2b32e",
+      "publishedAt": "2026-12-03T07:44:59+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "「ロックアウト」で大リーグ選手会“ファンは野球求めている”",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-03T07:44:59+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "「ロックアウト」で大リーグ選手会“ファンは野球求めている”",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261203de85383",
+              "publishedAt": "2026-12-03T07:44:59+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T07:44:59+09:00",
+          "keyPoints": [
+            "「ロックアウト」で大リーグ選手会“ファンは野球求めている”"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "5518f4e366c67624",
+      "slug": "2026-12-03-12-5518f4e3",
+      "publishedAt": "2026-12-03T06:00:00+09:00",
+      "updatedAt": "2026-12-03T19:57:50.364259+09:00",
+      "title": "AI時代、音楽家1千人超が「無音アルバム」発表 英国政府案に抗議",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-03T06:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-03T19:57:50.364259+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "AI時代、音楽家1千人超が「無音アルバム」発表 英国政府案に抗議",
+              "url": "https://www.asahi.com/articles/ASVCW4QGHVCWPTIL004M.html",
+              "publishedAt": "2026-12-03T06:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T06:00:00+09:00",
+          "keyPoints": [
+            "AI時代、音楽家1千人超が「無音アルバム」発表 英国政府案に抗議"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    }
+  ]
+}
