@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-04T12:45:25.033510+09:00",
+  "summary": "対象時間帯の3配信元の主なニュースを7本に整理しました。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-04-06",
+    "date": "2026-12-04",
+    "slot": "06:00",
+    "label": "朝6時版"
+  },
+  "coverage": {
+    "from": "2026-12-03T18:00:00+09:00",
+    "to": "2026-12-04T06:00:00+09:00",
+    "start": "2026-12-03T18:00:00+09:00",
+    "end": "2026-12-04T06:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月03日 18:00〜12月04日 06:00"
+  },
+  "stats": {
+    "articleCount": 7,
+    "categoryCounts": {
+      "海外": 1,
+      "経済": 1,
+      "社会": 1,
+      "科学": 1,
+      "スポーツ": 1,
+      "テクノロジー": 1,
+      "エンタメ": 1
+    },
+    "sourceCount": 7,
+    "publisherCount": 3,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 7
+    },
+    "feedFailureCount": 1
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース"
+  ],
+  "articles": [
+    {
+      "id": "3c49ed2122c8e118",
+      "slug": "2026-12-04-06-3c49ed21",
+      "publishedAt": "2026-12-04T05:01:00+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "核兵器禁止条約会議議長「核の傘はリスク」参加働きかけ強化",
+      "dek": "国連で開かれている核兵器禁止条約の初めての再検討会議の議長がNHKなどのインタビューに応じ「核の傘はリスクを生む」と述べ、日本を含む条約に参加していない国々への働きかけを強めていく考えを示しました。",
+      "summary": "国連で開かれている核兵器禁止条約の初めての再検討会議の議長がNHKなどのインタビューに応じ「核の傘はリスクを生む」と述べ、日本を含む条約に参加していない国々への働きかけを強めていく考えを示しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "国連で開かれている核兵器禁止条約の初めての再検討会議の議長がNHKなどのインタビューに応じ「核の傘はリスクを生む」と述べ、日本を含む条約に参加していない国々への働きかけを強めていく考えを示しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "国連で開かれている核兵器禁止条約の初めての再検討会議の議長がNHKなどのインタビューに応じ「核の傘はリスクを生む」と述べ、日本を含む条約に参加していない国々への働きかけを強めていく考えを示しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "国連で開かれている核兵器禁止条約の初めての再検討会議の議長がNHKなどのインタビューに応じ「核の傘はリスクを生む」と述べ、日本を含む条約に参加していない国々への働きかけを強めていく考えを示しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-04T05:01:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "核兵器禁止条約会議議長「核の傘はリスク」参加働きかけ強化",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86030",
+              "publishedAt": "2026-12-04T05:01:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T05:01:00+09:00",
+          "keyPoints": [
+            "国連で開かれている核兵器禁止条約の初めての再検討会議の議長がNHKなどのインタビューに応じ「核の傘はリスクを生む」と述べ、日本を含む条約に参加していない国々への働きかけを強めていく考えを示しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "174846c95a9e1e16",
+      "slug": "2026-12-04-06-174846c9",
+      "publishedAt": "2026-12-04T05:00:00+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "「おこめ券」配布に農水幹部が反発 密かに行われていた千円札の実験",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T05:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "「おこめ券」配布に農水幹部が反発 密かに行われていた千円札の実験",
+              "url": "https://www.asahi.com/articles/ASVD243JGVD2ULFA01DM.html",
+              "publishedAt": "2026-12-04T05:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T05:00:00+09:00",
+          "keyPoints": [
+            "「おこめ券」配布に農水幹部が反発 密かに行われていた千円札の実験"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "efec529df40d36f2",
+      "slug": "2026-12-04-06-efec529d",
+      "publishedAt": "2026-12-03T23:00:00+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "109シネマズ、4～6日の新規チケット販売停止 不正アクセス対応",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-03T23:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "109シネマズ、4～6日の新規チケット販売停止 不正アクセス対応",
+              "url": "https://www.asahi.com/articles/ASVD34HD8VD3UTIL022M.html",
+              "publishedAt": "2026-12-03T23:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T23:00:00+09:00",
+          "keyPoints": [
+            "109シネマズ、4～6日の新規チケット販売停止 不正アクセス対応"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "6f477da41fe0e738",
+      "slug": "2026-12-04-06-6f477da4",
+      "publishedAt": "2026-12-03T20:30:00+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "LINEヤフー、NG投稿削除の最前線 人手とAIで年1300万件",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-03T20:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "LINEヤフー、NG投稿削除の最前線 人手とAIで年1300万件",
+              "url": "https://www.asahi.com/articles/ASVD33HG7VD3ULFA00RM.html",
+              "publishedAt": "2026-12-03T20:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T20:30:00+09:00",
+          "keyPoints": [
+            "LINEヤフー、NG投稿削除の最前線 人手とAIで年1300万件"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "78841be3ab420863",
+      "slug": "2026-12-04-06-78841be3",
+      "publishedAt": "2026-12-03T19:44:00+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "体操 塚原光男さん死去 78歳 五輪で5つの金メダル",
+      "dek": "オリンピックの体操で5つの金メダルを獲得し、「月面宙返り」と呼ばれる新しい技を編み出した塚原光男さんが亡くなりました。",
+      "summary": "オリンピックの体操で5つの金メダルを獲得し、「月面宙返り」と呼ばれる新しい技を編み出した塚原光男さんが亡くなりました。 78歳でした。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "オリンピックの体操で5つの金メダルを獲得し、「月面宙返り」と呼ばれる新しい技を編み出した塚原光男さんが亡くなりました。",
+        "78歳でした。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "オリンピックの体操で5つの金メダルを獲得し、「月面宙返り」と呼ばれる新しい技を編み出した塚原光男さんが亡くなりました。 78歳でした。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "オリンピックの体操で5つの金メダルを獲得し、「月面宙返り」と呼ばれる新しい技を編み出した塚原光男さんが亡くなりました。",
+            "78歳でした。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-03T19:44:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "体操 塚原光男さん死去 78歳 五輪で5つの金メダル",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261203de85840",
+              "publishedAt": "2026-12-03T19:44:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T19:44:00+09:00",
+          "keyPoints": [
+            "オリンピックの体操で5つの金メダルを獲得し、「月面宙返り」と呼ばれる新しい技を編み出した塚原光男さんが亡くなりました。78歳でした。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "b8c7e198e94f18d0",
+      "slug": "2026-12-04-06-b8c7e198",
+      "publishedAt": "2026-12-03T19:00:06+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-03T19:00:06+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
+              "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003704",
+              "publishedAt": "2026-12-03T19:00:06+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T19:00:06+09:00",
+          "keyPoints": [
+            "カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "35562942ec891658",
+      "slug": "2026-12-04-06-35562942",
+      "publishedAt": "2026-12-03T17:44:00+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "チケット転売目的で不正購入容疑の親子 スマホ800台近く押収",
+      "dek": "アイドルグループのコンサートチケットを転売目的で他人になりすまして購入したとして東京の親子2人が逮捕された事件で、押収したスマートフォンの解析などから、親子は148人の名義を使ってチケットを購入してい…。",
+      "summary": "アイドルグループのコンサートチケットを転売目的で他人になりすまして購入したとして東京の親子2人が逮捕された事件で、押収したスマートフォンの解析などから、親子は148人の名義を使ってチケットを購入してい…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アイドルグループのコンサートチケットを転売目的で他人になりすまして購入したとして東京の親子2人が逮捕された事件で、押収したスマートフォンの解析などから、親子は148人の名義を使ってチケットを購入してい…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アイドルグループのコンサートチケットを転売目的で他人になりすまして購入したとして東京の親子2人が逮捕された事件で、押収したスマートフォンの解析などから、親子は148人の名義を使ってチケットを購入してい…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アイドルグループのコンサートチケットを転売目的で他人になりすまして購入したとして東京の親子2人が逮捕された事件で、押収したスマートフォンの解析などから、親子は148人の名義を使ってチケットを購入してい…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-03T17:44:00+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "チケット転売目的で不正購入容疑の親子 スマホ800台近く押収",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261203de85816",
+              "publishedAt": "2026-12-03T17:44:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-03T17:44:00+09:00",
+          "keyPoints": [
+            "アイドルグループのコンサートチケットを転売目的で他人になりすまして購入したとして東京の親子2人が逮捕された事件で、押収したスマートフォンの解析などから、親子は148人の名義を使ってチケットを購入してい…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    }
+  ]
+}

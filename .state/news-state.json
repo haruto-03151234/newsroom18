@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-03T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-03-18",
+  "lastCompletedEnd": "2026-12-04T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-04-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -31839,7 +31839,159 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/03/2000003683"
       ]
+    },
+    {
+      "editionId": "2026-12-04-06",
+      "title": "核兵器禁止条約会議議長核の傘はリスク参加働きかけ強化",
+      "publishedAt": "2026-12-04T05:01:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86030"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-06",
+      "title": "おこめ券配布に農水幹部が反発密かに行われていた千円札の実験",
+      "publishedAt": "2026-12-04T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD243JGVD2ULFA01DM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-06",
+      "title": "109シネマズ46日の新規チケット販売停止不正アクセス対応",
+      "publishedAt": "2026-12-03T23:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD34HD8VD3UTIL022M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-06",
+      "title": "lineヤフーng投稿削除の最前線人手とaiで年1300万件",
+      "publishedAt": "2026-12-03T20:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD33HG7VD3ULFA00RM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-06",
+      "title": "体操塚原光男さん死去78歳五輪で5つの金メダル",
+      "publishedAt": "2026-12-03T19:44:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85840"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-06",
+      "title": "カット割りもカメラワークも自由自在aiアシスタントと壁打ちしながら作れる動画生成aikling40を試す",
+      "publishedAt": "2026-12-03T19:00:06+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003704"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-06",
+      "title": "チケット転売目的で不正購入容疑の親子スマホ800台近く押収",
+      "publishedAt": "2026-12-03T17:44:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261203de85816"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "109シネマズ不正アクセスの影響で劇場でのチケット販売も停止vivant公開の週末に",
+      "publishedAt": "2026-12-04T11:59:47+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003716"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "4人死亡の川崎クレーン解体中事故落下した重りを海中から引き揚げ",
+      "publishedAt": "2026-12-04T11:56:12+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD40SSJVD4ULOB00MM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "飲料缶自力で開けられる加齢に伴う筋力低下の判断目安に",
+      "publishedAt": "2026-12-04T11:53:19+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261204/k00/00m/310/046000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "運転免許証不適正流用神奈川以外の組織犯罪対策部門でも確認",
+      "publishedAt": "2026-12-04T11:52:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86079"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "福岡県議会事務局職員が公文書偽造か前議長らの海外視察巡り",
+      "publishedAt": "2026-12-04T11:49:28+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261204/k00/00m/040/053000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "富岳不正アクセスソフトウェア脆弱性でなく設定の組み合わせ突かれるaiを活用した最先端の対策後に再開へ",
+      "publishedAt": "2026-12-04T11:38:47+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003715"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "ドキュメンタリー映画イヤホンで音声ガイド映画東京上空300メートルバリアフリー版上映",
+      "publishedAt": "2026-12-04T11:36:05+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261204/ddm/041/040/079000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "関文科相のパーティー同じ経産省官僚が2度出席24・25年",
+      "publishedAt": "2026-12-04T11:35:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD40QB1VD4UTIL01ZM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "経営破綻おそれの私立大学学生募集停止の勧告制度導入へ",
+      "publishedAt": "2026-12-04T11:23:16+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86117"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "クールジャパン機構の廃止提案赤沢経産相が同意2年以内に廃止へ",
+      "publishedAt": "2026-12-04T10:59:51+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD40HK9VD4ULFA00GM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "ロッテ小園海斗の入団決定を発表広島を自由契約",
+      "publishedAt": "2026-12-04T10:51:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86026"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-12",
+      "title": "openaiaiのアライメントを測る3つの手法を解説aiがテストを見抜く問題も",
+      "publishedAt": "2026-12-04T10:47:40+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003714"
+      ]
     }
   ],
-  "updatedAt": "2026-12-03T19:57:50.364259+09:00"
+  "updatedAt": "2026-12-04T12:45:25.033510+09:00"
 }

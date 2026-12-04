@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-04T12:45:25.033510+09:00",
+  "summary": "対象時間帯の4配信元の主なニュースを12本に整理しました。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-04-12",
+    "date": "2026-12-04",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-04T06:00:00+09:00",
+    "to": "2026-12-04T12:00:00+09:00",
+    "start": "2026-12-04T06:00:00+09:00",
+    "end": "2026-12-04T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月04日 06:00〜12月04日 12:00"
+  },
+  "stats": {
+    "articleCount": 12,
+    "categoryCounts": {
+      "テクノロジー": 3,
+      "社会": 1,
+      "国内": 3,
+      "海外": 1,
+      "エンタメ": 1,
+      "科学": 1,
+      "経済": 1,
+      "スポーツ": 1
+    },
+    "sourceCount": 12,
+    "publisherCount": 4,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 3,
+      "mainichi": 3,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 12
+    },
+    "feedFailureCount": 1
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース"
+  ],
+  "articles": [
+    {
+      "id": "9b1418ad77208462",
+      "slug": "2026-12-04-12-9b1418ad",
+      "publishedAt": "2026-12-04T11:59:47+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止 「VIVANT」公開の週末に",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T11:59:47+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止 「VIVANT」公開の週末に",
+              "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003716",
+              "publishedAt": "2026-12-04T11:59:47+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T11:59:47+09:00",
+          "keyPoints": [
+            "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止 「VIVANT」公開の週末に"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "95fe5476e5b7e386",
+      "slug": "2026-12-04-12-95fe5476",
+      "publishedAt": "2026-12-04T11:56:12+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "4人死亡の川崎クレーン解体中事故 落下した重りを海中から引き揚げ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T11:56:12+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "4人死亡の川崎クレーン解体中事故 落下した重りを海中から引き揚げ",
+              "url": "https://www.asahi.com/articles/ASVD40SSJVD4ULOB00MM.html",
+              "publishedAt": "2026-12-04T11:56:12+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T11:56:12+09:00",
+          "keyPoints": [
+            "4人死亡の川崎クレーン解体中事故 落下した重りを海中から引き揚げ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "841ece67c3d01205",
+      "slug": "2026-12-04-12-841ece67",
+      "publishedAt": "2026-12-04T11:53:19+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "飲料缶、自力で開けられる？ 加齢に伴う筋力低下の判断目安に",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T11:53:19+09:00",
+          "text": "毎日新聞 ニュース速報の公開情報を確認",
+          "source": "毎日新聞 ニュース速報"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 ニュース速報",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "飲料缶、自力で開けられる？ 加齢に伴う筋力低下の判断目安に",
+              "url": "https://mainichi.jp/articles/20261204/k00/00m/310/046000c",
+              "publishedAt": "2026-12-04T11:53:19+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T11:53:19+09:00",
+          "keyPoints": [
+            "飲料缶、自力で開けられる？ 加齢に伴う筋力低下の判断目安に"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "0a16d49e3e66c61d",
+      "slug": "2026-12-04-12-0a16d49e",
+      "publishedAt": "2026-12-04T11:52:00+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "運転免許証不適正流用 神奈川以外の組織犯罪対策部門でも確認",
+      "dek": "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。",
+      "summary": "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-04T11:52:00+09:00",
+          "text": "NHK ONE 主要ニュースの公開情報を確認",
+          "source": "NHK ONE 主要ニュース"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 主要ニュース",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "運転免許証不適正流用 神奈川以外の組織犯罪対策部門でも確認",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86079",
+              "publishedAt": "2026-12-04T11:52:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T11:52:00+09:00",
+          "keyPoints": [
+            "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "ad3341c771f00b36",
+      "slug": "2026-12-04-12-ad3341c7",
+      "publishedAt": "2026-12-04T11:49:28+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "福岡県議会事務局職員が公文書偽造か 前議長らの海外視察巡り",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T11:49:28+09:00",
+          "text": "毎日新聞 ニュース速報の公開情報を確認",
+          "source": "毎日新聞 ニュース速報"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 ニュース速報",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "福岡県議会事務局職員が公文書偽造か 前議長らの海外視察巡り",
+              "url": "https://mainichi.jp/articles/20261204/k00/00m/040/053000c",
+              "publishedAt": "2026-12-04T11:49:28+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T11:49:28+09:00",
+          "keyPoints": [
+            "福岡県議会事務局職員が公文書偽造か 前議長らの海外視察巡り"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "eaf28937a6b1b9e9",
+      "slug": "2026-12-04-12-eaf28937",
+      "publishedAt": "2026-12-04T11:38:47+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T11:38:47+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ",
+              "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003715",
+              "publishedAt": "2026-12-04T11:38:47+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T11:38:47+09:00",
+          "keyPoints": [
+            "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "464d12eb3a0a8364",
+      "slug": "2026-12-04-12-464d12eb",
+      "publishedAt": "2026-12-04T11:36:05+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "ドキュメンタリー映画:イヤホンで「音声ガイド」 映画「東京上空300メートル」 バリアフリー版上映",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T11:36:05+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "ドキュメンタリー映画:イヤホンで「音声ガイド」 映画「東京上空300メートル」 バリアフリー版上映",
+              "url": "https://mainichi.jp/articles/20261204/ddm/041/040/079000c",
+              "publishedAt": "2026-12-04T11:36:05+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T11:36:05+09:00",
+          "keyPoints": [
+            "ドキュメンタリー映画:イヤホンで「音声ガイド」 映画「東京上空300メートル」 バリアフリー版上映"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "94e5e61c967adc1a",
+      "slug": "2026-12-04-12-94e5e61c",
+      "publishedAt": "2026-12-04T11:35:00+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "関文科相のパーティー、同じ経産省官僚が2度出席 24・25年",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T11:35:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "関文科相のパーティー、同じ経産省官僚が2度出席 24・25年",
+              "url": "https://www.asahi.com/articles/ASVD40QB1VD4UTIL01ZM.html",
+              "publishedAt": "2026-12-04T11:35:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T11:35:00+09:00",
+          "keyPoints": [
+            "関文科相のパーティー、同じ経産省官僚が2度出席 24・25年"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "13d336d94394365a",
+      "slug": "2026-12-04-12-13d336d9",
+      "publishedAt": "2026-12-04T11:23:16+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "経営破綻おそれの私立大学 学生募集停止の勧告制度導入へ",
+      "dek": "経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。",
+      "summary": "文部科学省は、経営破綻のおそれがある私立大学について、学生募集の停止を勧告する制度を早ければ再来年度にも導入する方針を固めました。 経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [
+        "経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "文部科学省は、経営破綻のおそれがある私立大学について、学生募集の停止を勧告する制度を早ければ再来年度にも導入する方針を固めました。"
+      ],
+      "body": [
+        "文部科学省は、経営破綻のおそれがある私立大学について、学生募集の停止を勧告する制度を早ければ再来年度にも導入する方針を固めました。 経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。"
+      ],
+      "sections": [
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "文部科学省は、経営破綻のおそれがある私立大学について、学生募集の停止を勧告する制度を早ければ再来年度にも導入する方針を固めました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-04T11:23:16+09:00",
+          "text": "NHK ONE 主要ニュースの公開情報を確認",
+          "source": "NHK ONE 主要ニュース"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 主要ニュース",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "経営破綻おそれの私立大学 学生募集停止の勧告制度導入へ",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86117",
+              "publishedAt": "2026-12-04T11:23:16+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T11:23:16+09:00",
+          "keyPoints": [
+            "文部科学省は、経営破綻のおそれがある私立大学について、学生募集の停止を勧告する制度を早ければ再来年度にも導入する方針を固めました。経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "f920c7de00351ada",
+      "slug": "2026-12-04-12-f920c7de",
+      "publishedAt": "2026-12-04T10:59:51+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "クールジャパン機構の廃止提案、赤沢経産相が同意 2年以内に廃止へ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T10:59:51+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "クールジャパン機構の廃止提案、赤沢経産相が同意 2年以内に廃止へ",
+              "url": "https://www.asahi.com/articles/ASVD40HK9VD4ULFA00GM.html",
+              "publishedAt": "2026-12-04T10:59:51+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T10:59:51+09:00",
+          "keyPoints": [
+            "クールジャパン機構の廃止提案、赤沢経産相が同意 2年以内に廃止へ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "5d8072eb05f14f33",
+      "slug": "2026-12-04-12-5d8072eb",
+      "publishedAt": "2026-12-04T10:51:00+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "ロッテ 小園海斗の入団決定を発表 広島を自由契約",
+      "dek": "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。",
+      "summary": "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-04T10:51:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ロッテ 小園海斗の入団決定を発表 広島を自由契約",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86026",
+              "publishedAt": "2026-12-04T10:51:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T10:51:00+09:00",
+          "keyPoints": [
+            "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "fcd1b2157d82c121",
+      "slug": "2026-12-04-12-fcd1b215",
+      "publishedAt": "2026-12-04T10:47:40+09:00",
+      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
+      "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T10:47:40+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-04T12:45:25.033510+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も",
+              "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714",
+              "publishedAt": "2026-12-04T10:47:40+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T10:47:40+09:00",
+          "keyPoints": [
+            "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    }
+  ]
+}
