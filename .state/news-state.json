@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-04T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-04-12",
+  "lastCompletedEnd": "2026-12-04T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-04-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -31991,7 +31991,125 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/04/2000003714"
       ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "火山名霧島山新燃岳火山の状況に関する解説情報",
+      "publishedAt": "2026-12-04T16:00:43+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261204070044_0_VFVO51_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261204070130_0_VFVO51_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261204070240_0_VFVO51_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261204070348_0_VFVO51_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261204070439_0_VFVO51_016000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261204070509_0_VFVO51_400000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "令和8年度第2・四半期予算使用の状況の概要",
+      "publishedAt": "2026-12-04T16:00:00+09:00",
+      "urls": [
+        "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2.html",
+        "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "外為法改正に伴う各種資料の公表についてガイドライン・事前届出に係る添付書類",
+      "publishedAt": "2026-12-04T15:00:00+09:00",
+      "urls": [
+        "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261127184342.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "囲碁王座戦福岡本因坊が勝って二冠に一力は一冠に後退",
+      "publishedAt": "2026-12-04T17:57:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86492"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "カンボジアの負の歴史伝える平和博物館が完成日本が協力",
+      "publishedAt": "2026-12-04T17:41:33+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86336"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "塀を越え守った民主主義深まる韓国政治の二重の亀裂非常戒厳2年",
+      "publishedAt": "2026-12-04T17:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD425G6VD4UHBI015M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "ラグビー協会会長個人的には継続してエディーhcの去就巡り",
+      "publishedAt": "2026-12-04T17:19:59+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD42PNLVD4UTQP00XM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "中日新人入団会見ドラフト1位宮原廉開幕ローテ目指す",
+      "publishedAt": "2026-12-04T16:34:38+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86248"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "本紙連載帝国の幻影国連編に銀賞メダルニューヨークで表彰式",
+      "publishedAt": "2026-12-04T16:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD421YJVD4UHBI01FM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "nttデータ漏えいで8金融機関がローン申し込みシステム停止京都銀行はローン申込者情報1万人分漏えい",
+      "publishedAt": "2026-12-04T15:59:52+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003730"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "暗号資産大手coinbaseがコードレッド耐量子暗号移行を最優先に自社も暗号資産も安全とも強調",
+      "publishedAt": "2026-12-04T14:51:49+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003728"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "awsとopenaiが協力してfdeを展開へ",
+      "publishedAt": "2026-12-04T14:08:28+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003712"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "シネマの週末・この1本",
+      "publishedAt": "2026-12-04T13:29:08+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261204/dde/012/070/007000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-04-18",
+      "title": "シネマの週末・トピックス",
+      "publishedAt": "2026-12-04T13:28:51+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261204/dde/012/070/005000c"
+      ]
     }
   ],
-  "updatedAt": "2026-12-04T12:45:25.033510+09:00"
+  "updatedAt": "2026-12-05T02:41:40.393010+09:00"
 }

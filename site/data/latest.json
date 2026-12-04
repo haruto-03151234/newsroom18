@@ -5,45 +5,47 @@
     "tagline": "事実をつなぎ、背景まで伝える。",
     "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
   },
-  "generatedAt": "2026-12-04T12:45:25.033510+09:00",
-  "summary": "対象時間帯の4配信元の主なニュースを12本に整理しました。",
+  "generatedAt": "2026-12-05T02:41:40.393010+09:00",
+  "summary": "対象時間帯の6配信元のニュースを14本に整理しました。うち重要ニュースは3本です。",
   "generationMode": "structured",
   "edition": {
-    "id": "2026-12-04-12",
+    "id": "2026-12-04-18",
     "date": "2026-12-04",
-    "slot": "12:00",
-    "label": "昼12時版"
+    "slot": "18:00",
+    "label": "夕方6時版"
   },
   "coverage": {
-    "from": "2026-12-04T06:00:00+09:00",
-    "to": "2026-12-04T12:00:00+09:00",
-    "start": "2026-12-04T06:00:00+09:00",
-    "end": "2026-12-04T12:00:00+09:00",
+    "from": "2026-12-04T12:00:00+09:00",
+    "to": "2026-12-04T18:00:00+09:00",
+    "start": "2026-12-04T12:00:00+09:00",
+    "end": "2026-12-04T18:00:00+09:00",
     "timezone": "Asia/Tokyo",
-    "label": "12月04日 06:00〜12月04日 12:00"
+    "label": "12月04日 12:00〜12月04日 18:00"
   },
   "stats": {
-    "articleCount": 12,
+    "articleCount": 14,
     "categoryCounts": {
-      "テクノロジー": 3,
-      "社会": 1,
-      "国内": 3,
-      "海外": 1,
-      "エンタメ": 1,
+      "国内": 1,
+      "経済": 3,
       "科学": 1,
-      "経済": 1,
-      "スポーツ": 1
+      "海外": 3,
+      "スポーツ": 2,
+      "テクノロジー": 2,
+      "エンタメ": 2
     },
-    "sourceCount": 12,
-    "publisherCount": 4,
+    "sourceCount": 20,
+    "publisherCount": 6,
     "publisherCounts": {
       "asahi": 3,
       "itmedia": 3,
-      "mainichi": 3,
+      "jma": 1,
+      "mainichi": 2,
+      "mof": 2,
       "nhk": 3
     },
     "articleTypeCounts": {
-      "brief": 12
+      "feature": 3,
+      "brief": 11
     },
     "feedFailureCount": 1
   },
@@ -52,557 +54,355 @@
   ],
   "articles": [
     {
-      "id": "9b1418ad77208462",
-      "slug": "2026-12-04-12-9b1418ad",
-      "publishedAt": "2026-12-04T11:59:47+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止 「VIVANT」公開の週末に",
-      "dek": "",
-      "summary": "",
+      "id": "75aa871813ced0fe",
+      "slug": "2026-12-04-18-75aa8718",
+      "publishedAt": "2026-12-04T16:00:43+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "火山名 霧島山（新燃岳） 火山の状況に関する解説情報",
+      "dek": "12月4日 16:00〜12月4日 16:05更新。 < 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 11月27日から12月4日15時までの新燃岳の活動状況をお知らせします。",
+      "summary": "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 11月27日から12月4日15時までの新燃岳の活動状況をお知らせします。新燃岳火口から概ね2kmの範囲では、噴火に伴う弾道を描いて飛散する大きな噴石などに警戒してください。",
       "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-04T11:59:47+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-04T12:45:25.033510+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "火山名霧島山新燃岳火山の状況に関する解説情報"
       ],
-      "category": "テクノロジー",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
-          "links": [
-            {
-              "title": "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止 「VIVANT」公開の週末に",
-              "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003716",
-              "publishedAt": "2026-12-04T11:59:47+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-04T11:59:47+09:00",
-          "keyPoints": [
-            "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止 「VIVANT」公開の週末に"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "id": "95fe5476e5b7e386",
-      "slug": "2026-12-04-12-95fe5476",
-      "publishedAt": "2026-12-04T11:56:12+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "4人死亡の川崎クレーン解体中事故 落下した重りを海中から引き揚げ",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-04T11:56:12+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
-        },
-        {
-          "at": "2026-12-04T12:45:25.033510+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "社会",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
-          "links": [
-            {
-              "title": "4人死亡の川崎クレーン解体中事故 落下した重りを海中から引き揚げ",
-              "url": "https://www.asahi.com/articles/ASVD40SSJVD4ULOB00MM.html",
-              "publishedAt": "2026-12-04T11:56:12+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-04T11:56:12+09:00",
-          "keyPoints": [
-            "4人死亡の川崎クレーン解体中事故 落下した重りを海中から引き揚げ"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "社会"
-      ]
-    },
-    {
-      "id": "841ece67c3d01205",
-      "slug": "2026-12-04-12-841ece67",
-      "publishedAt": "2026-12-04T11:53:19+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "飲料缶、自力で開けられる？ 加齢に伴う筋力低下の判断目安に",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-04T11:53:19+09:00",
-          "text": "毎日新聞 ニュース速報の公開情報を確認",
-          "source": "毎日新聞 ニュース速報"
-        },
-        {
-          "at": "2026-12-04T12:45:25.033510+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "国内",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 ニュース速報",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "飲料缶、自力で開けられる？ 加齢に伴う筋力低下の判断目安に",
-              "url": "https://mainichi.jp/articles/20261204/k00/00m/310/046000c",
-              "publishedAt": "2026-12-04T11:53:19+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-04T11:53:19+09:00",
-          "keyPoints": [
-            "飲料缶、自力で開けられる？ 加齢に伴う筋力低下の判断目安に"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "国内"
-      ]
-    },
-    {
-      "id": "0a16d49e3e66c61d",
-      "slug": "2026-12-04-12-0a16d49e",
-      "publishedAt": "2026-12-04T11:52:00+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "運転免許証不適正流用 神奈川以外の組織犯罪対策部門でも確認",
-      "dek": "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。",
-      "summary": "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。"
-      ],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [
-        "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-04T11:52:00+09:00",
-          "text": "NHK ONE 主要ニュースの公開情報を確認",
-          "source": "NHK ONE 主要ニュース"
-        },
-        {
-          "at": "2026-12-04T12:45:25.033510+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "国内",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "NHK ONE 主要ニュース",
-          "publisherId": "nhk",
-          "links": [
-            {
-              "title": "運転免許証不適正流用 神奈川以外の組織犯罪対策部門でも確認",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86079",
-              "publishedAt": "2026-12-04T11:52:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-04T11:52:00+09:00",
-          "keyPoints": [
-            "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "国内"
-      ]
-    },
-    {
-      "id": "ad3341c771f00b36",
-      "slug": "2026-12-04-12-ad3341c7",
-      "publishedAt": "2026-12-04T11:49:28+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "福岡県議会事務局職員が公文書偽造か 前議長らの海外視察巡り",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-04T11:49:28+09:00",
-          "text": "毎日新聞 ニュース速報の公開情報を確認",
-          "source": "毎日新聞 ニュース速報"
-        },
-        {
-          "at": "2026-12-04T12:45:25.033510+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "海外",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 ニュース速報",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "福岡県議会事務局職員が公文書偽造か 前議長らの海外視察巡り",
-              "url": "https://mainichi.jp/articles/20261204/k00/00m/040/053000c",
-              "publishedAt": "2026-12-04T11:49:28+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-04T11:49:28+09:00",
-          "keyPoints": [
-            "福岡県議会事務局職員が公文書偽造か 前議長らの海外視察巡り"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "海外"
-      ]
-    },
-    {
-      "id": "eaf28937a6b1b9e9",
-      "slug": "2026-12-04-12-eaf28937",
-      "publishedAt": "2026-12-04T11:38:47+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-04T11:38:47+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-04T12:45:25.033510+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "テクノロジー",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
-          "links": [
-            {
-              "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ",
-              "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003715",
-              "publishedAt": "2026-12-04T11:38:47+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-04T11:38:47+09:00",
-          "keyPoints": [
-            "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "id": "464d12eb3a0a8364",
-      "slug": "2026-12-04-12-464d12eb",
-      "publishedAt": "2026-12-04T11:36:05+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "ドキュメンタリー映画:イヤホンで「音声ガイド」 映画「東京上空300メートル」 バリアフリー版上映",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-04T11:36:05+09:00",
-          "text": "毎日新聞 エンタメの公開情報を確認",
-          "source": "毎日新聞 エンタメ"
-        },
-        {
-          "at": "2026-12-04T12:45:25.033510+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "エンタメ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 エンタメ",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "ドキュメンタリー映画:イヤホンで「音声ガイド」 映画「東京上空300メートル」 バリアフリー版上映",
-              "url": "https://mainichi.jp/articles/20261204/ddm/041/040/079000c",
-              "publishedAt": "2026-12-04T11:36:05+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-04T11:36:05+09:00",
-          "keyPoints": [
-            "ドキュメンタリー映画:イヤホンで「音声ガイド」 映画「東京上空300メートル」 バリアフリー版上映"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "id": "94e5e61c967adc1a",
-      "slug": "2026-12-04-12-94e5e61c",
-      "publishedAt": "2026-12-04T11:35:00+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "関文科相のパーティー、同じ経産省官僚が2度出席 24・25年",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-04T11:35:00+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
-        },
-        {
-          "at": "2026-12-04T12:45:25.033510+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "国内",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
-          "links": [
-            {
-              "title": "関文科相のパーティー、同じ経産省官僚が2度出席 24・25年",
-              "url": "https://www.asahi.com/articles/ASVD40QB1VD4UTIL01ZM.html",
-              "publishedAt": "2026-12-04T11:35:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-04T11:35:00+09:00",
-          "keyPoints": [
-            "関文科相のパーティー、同じ経産省官僚が2度出席 24・25年"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "国内"
-      ]
-    },
-    {
-      "id": "13d336d94394365a",
-      "slug": "2026-12-04-12-13d336d9",
-      "publishedAt": "2026-12-04T11:23:16+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "経営破綻おそれの私立大学 学生募集停止の勧告制度導入へ",
-      "dek": "経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。",
-      "summary": "文部科学省は、経営破綻のおそれがある私立大学について、学生募集の停止を勧告する制度を早ければ再来年度にも導入する方針を固めました。 経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
       "facts": [],
       "impactPoints": [
-        "経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。"
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 11月27日から12月4日15時までの新燃岳の活動状況をお知らせします。",
+        "新燃岳火口から概ね2kmの範囲では、噴火に伴う弾道を描いて飛散する大きな噴石などに警戒してください。",
+        "レベル2(火口周辺規制): 霧島山(新燃岳)。",
+        "< 火口周辺警報(噴火警戒レベル3、入山規制)が継続> 11月30日から12月4日15時までの桜島の活動状況をお知らせします。",
+        "レベル3(入山規制): 桜島。",
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 11月27日から12月4日15時までの諏訪之瀬島の活動状況をお知らせします。",
+        "レベル2(火口周辺規制): 諏訪之瀬島。",
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 11月27日から12月4日15時までの薩摩硫黄島の活動状況をお知らせします。"
       ],
       "background": "",
       "watchPoints": [
-        "文部科学省は、経営破綻のおそれがある私立大学について、学生募集の停止を勧告する制度を早ければ再来年度にも導入する方針を固めました。"
+        "南岳山頂火口及び昭和火口から1kmを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。",
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 北海道駒ヶ岳では、引き続き小噴火が発生する可能性があります。"
       ],
       "body": [
-        "文部科学省は、経営破綻のおそれがある私立大学について、学生募集の停止を勧告する制度を早ければ再来年度にも導入する方針を固めました。 経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。"
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 11月27日から12月4日15時までの新燃岳の活動状況をお知らせします。新燃岳火口から概ね2kmの範囲では、噴火に伴う弾道を描いて飛散する大きな噴石などに警戒してください。",
+        "レベル2(火口周辺規制): 霧島山(新燃岳)。",
+        "< 火口周辺警報(噴火警戒レベル3、入山規制)が継続> 11月30日から12月4日15時までの桜島の活動状況をお知らせします。",
+        "レベル3(入山規制): 桜島。",
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 11月27日から12月4日15時までの諏訪之瀬島の活動状況をお知らせします。",
+        "レベル2(火口周辺規制): 諏訪之瀬島。",
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 11月27日から12月4日15時までの薩摩硫黄島の活動状況をお知らせします。",
+        "南岳山頂火口及び昭和火口から1kmを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。",
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 北海道駒ヶ岳では、引き続き小噴火が発生する可能性があります。"
       ],
       "sections": [
         {
           "heading": "影響・対象地域",
           "paragraphs": [
-            "経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。"
+            "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 11月27日から12月4日15時までの新燃岳の活動状況をお知らせします。",
+            "新燃岳火口から概ね2kmの範囲では、噴火に伴う弾道を描いて飛散する大きな噴石などに警戒してください。",
+            "レベル2(火口周辺規制): 霧島山(新燃岳)。",
+            "< 火口周辺警報(噴火警戒レベル3、入山規制)が継続> 11月30日から12月4日15時までの桜島の活動状況をお知らせします。",
+            "レベル3(入山規制): 桜島。",
+            "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 11月27日から12月4日15時までの諏訪之瀬島の活動状況をお知らせします。",
+            "レベル2(火口周辺規制): 諏訪之瀬島。",
+            "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 11月27日から12月4日15時までの薩摩硫黄島の活動状況をお知らせします。"
           ]
         },
         {
           "heading": "次に注目",
           "paragraphs": [
-            "文部科学省は、経営破綻のおそれがある私立大学について、学生募集の停止を勧告する制度を早ければ再来年度にも導入する方針を固めました。"
+            "南岳山頂火口及び昭和火口から1kmを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。",
+            "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 北海道駒ヶ岳では、引き続き小噴火が発生する可能性があります。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-04T11:23:16+09:00",
-          "text": "NHK ONE 主要ニュースの公開情報を確認",
-          "source": "NHK ONE 主要ニュース"
+          "at": "2026-12-04T16:05:09+09:00",
+          "text": "気象庁 防災情報（地震・津波・火山）の公開情報を確認",
+          "source": "気象庁 防災情報（地震・津波・火山）"
         },
         {
-          "at": "2026-12-04T12:45:25.033510+09:00",
+          "at": "2026-12-05T02:41:40.393010+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（地震・津波・火山）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "火山名 桜島 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261204070044_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-04T16:00:43+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "火山名 霧島山（新燃岳） 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261204070130_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-04T16:01:30+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "火山名 薩摩硫黄島 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261204070240_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-04T16:02:40+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "火山名 諏訪之瀬島 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261204070348_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-04T16:03:48+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "火山名 北海道駒ヶ岳 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261204070439_0_VFVO51_016000.xml",
+              "publishedAt": "2026-12-04T16:04:39+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "火山名 阿蘇山 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261204070509_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-04T16:05:09+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T16:05:09+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（地震・津波・火山）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 6,
+      "freshSourceCount": 6,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "cebeebb1f79b94a6",
+      "slug": "2026-12-04-18-cebeebb1",
+      "publishedAt": "2026-12-04T16:00:00+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "令和8年度第2・四半期予算使用の状況の概要",
+      "dek": "12月4日 16:00更新。「予算使用の状況」は、財政法第46条第2項の規定に基づく国会及び国民に対する報告として、一般会計の税目別の租税等の収納状況及び所管・組織・項別の支出状況並びに特別会計等の収支状況について、各省庁等からの毎月の報告により財務省において四半期毎に集計したものである。",
+      "summary": "「予算使用の状況」は、財政法第46条第2項の規定に基づく国会及び国民に対する報告として、一般会計の税目別の租税等の収納状況及び所管・組織・項別の支出状況並びに特別会計等の収支状況について、各省庁等からの毎月の報告により財務省において四半期毎に集計したものである。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "令和8年度第2四半期予算使用の状況の概要"
+      ],
+      "facts": [
+        "「予算使用の状況」は、財政法第46条第2項の規定に基づく国会及び国民に対する報告として、一般会計の税目別の租税等の収納状況及び所管・組織・項別の支出状況並びに特別会計等の収支状況について、各省庁等からの毎月の報告により財務省において四半期毎に集計したものである。",
+        "なお、一般会計及び特別会計の概要は次のとおりである。",
+        "令和8年度第2・四半期予算使用の状況(財務省調査)(PDF:526KB) 1. 一般会計 2. 特別会計 別表第1 (1) 令和8年度第2・四半期一般会計歳入収納状況調 (参考) 令和8年度第2・四半期の国税収納金整理資金の受払状況 (2) 令和8年度第2・四半期一般会計所管別、組織別、項別歳出支出状況調 別表第2 (参考) 令和8年度特別会計第2・四半期予算使用状況調 令和8年度沖縄振興開発金融公庫等第2・四半期予算使用状況調。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "「予算使用の状況」は、財政法第46条第2項の規定に基づく国会及び国民に対する報告として、一般会計の税目別の租税等の収納状況及び所管・組織・項別の支出状況並びに特別会計等の収支状況について、各省庁等からの毎月の報告により財務省において四半期毎に集計したものである。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "「予算使用の状況」は、財政法第46条第2項の規定に基づく国会及び国民に対する報告として、一般会計の税目別の租税等の収納状況及び所管・組織・項別の支出状況並びに特別会計等の収支状況について、各省庁等からの毎月の報告により財務省において四半期毎に集計したものである。",
+            "なお、一般会計及び特別会計の概要は次のとおりである。",
+            "令和8年度第2・四半期予算使用の状況(財務省調査)(PDF:526KB) 1. 一般会計 2. 特別会計 別表第1 (1) 令和8年度第2・四半期一般会計歳入収納状況調 (参考) 令和8年度第2・四半期の国税収納金整理資金の受払状況 (2) 令和8年度第2・四半期一般会計所管別、組織別、項別歳出支出状況調 別表第2 (参考) 令和8年度特別会計第2・四半期予算使用状況調 令和8年度沖縄振興開発金融公庫等第2・四半期予算使用状況調。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-04T16:00:00+09:00",
+          "text": "財務省 政策・経済発表の公開情報を確認",
+          "source": "財務省 政策・経済発表"
+        },
+        {
+          "at": "2026-12-05T02:41:40.393010+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "財務省 政策・経済発表",
+          "publisherId": "mof",
+          "links": [
+            {
+              "title": "令和8年度第2・四半期予算使用の状況の概要",
+              "url": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html",
+              "publishedAt": "2026-12-04T16:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "令和8年度第2・四半期予算使用の状況(財務省調査)",
+              "url": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2.html",
+              "publishedAt": "2026-12-04T16:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T16:00:00+09:00",
+          "keyPoints": [
+            "財務省 政策・経済発表の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 2,
+      "freshSourceCount": 2,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "51ac351b4dca203a",
+      "slug": "2026-12-04-18-51ac351b",
+      "publishedAt": "2026-12-04T15:00:00+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類）",
+      "dek": "12月4日 15:00更新。は、令和9年1月4日の全面施行を予定しております。",
+      "summary": "は、令和9年1月4日の全面施行を予定しております。外為法の改正に伴い、制度の明確化・透明性向上を通じた外国投資家の予見可能性確保等の観点から、以下のとおり関係資料を公表します。リスク軽減措置に関するガイドライン(PDF:120KB) 事前届出対象でない投資に対する報告徴収等に関するガイドライン (PDF:161KB) 対内直接投資等及び特定取得の事前届出に係る添付書類の提出について(通知)(PDF:182KB) 対内直接投資等に関する命令第3条第10項及び第4条第5項の規定に基づく添付書類 (ひな形)。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "外為法改正に伴う各種資料の公表についてガイドライン事前届出に係る添付書類"
+      ],
+      "facts": [
+        "リスク軽減措置に関するガイドライン(PDF:120KB) 事前届出対象でない投資に対する報告徴収等に関するガイドライン (PDF:161KB) 対内直接投資等及び特定取得の事前届出に係る添付書類の提出について(通知)(PDF:182KB) 対内直接投資等に関する命令第3条第10項及び第4条第5項の規定に基づく添付書類 (ひな形)。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "は、令和9年1月4日の全面施行を予定しております。",
+        "外為法の改正に伴い、制度の明確化・透明性向上を通じた外国投資家の予見可能性確保等の観点から、以下のとおり関係資料を公表します。"
+      ],
+      "body": [
+        "は、令和9年1月4日の全面施行を予定しております。外為法の改正に伴い、制度の明確化・透明性向上を通じた外国投資家の予見可能性確保等の観点から、以下のとおり関係資料を公表します。リスク軽減措置に関するガイドライン(PDF:120KB) 事前届出対象でない投資に対する報告徴収等に関するガイドライン (PDF:161KB) 対内直接投資等及び特定取得の事前届出に係る添付書類の提出について(通知)(PDF:182KB) 対内直接投資等に関する命令第3条第10項及び第4条第5項の規定に基づく添付書類 (ひな形)。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "リスク軽減措置に関するガイドライン(PDF:120KB) 事前届出対象でない投資に対する報告徴収等に関するガイドライン (PDF:161KB) 対内直接投資等及び特定取得の事前届出に係る添付書類の提出について(通知)(PDF:182KB) 対内直接投資等に関する命令第3条第10項及び第4条第5項の規定に基づく添付書類 (ひな形)。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "は、令和9年1月4日の全面施行を予定しております。",
+            "外為法の改正に伴い、制度の明確化・透明性向上を通じた外国投資家の予見可能性確保等の観点から、以下のとおり関係資料を公表します。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-04T15:00:00+09:00",
+          "text": "財務省 政策・経済発表の公開情報を確認",
+          "source": "財務省 政策・経済発表"
+        },
+        {
+          "at": "2026-12-05T02:41:40.393010+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "財務省 政策・経済発表",
+          "publisherId": "mof",
+          "links": [
+            {
+              "title": "外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類）",
+              "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261127184342.html",
+              "publishedAt": "2026-12-04T15:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T15:00:00+09:00",
+          "keyPoints": [
+            "財務省 政策・経済発表の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "5449999b2944ff99",
+      "slug": "2026-12-04-18-5449999b",
+      "publishedAt": "2026-12-04T17:57:00+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "囲碁王座戦 福岡本因坊が勝って二冠に 一力は一冠に後退",
+      "dek": "囲碁の七大タイトルのひとつ、「王座戦」の五番勝負の第4局が神戸市で行われ、挑戦者の福岡航太朗本因坊（20）がタイトルを持つ一力遼二冠（29）に勝って「王座」のタイトルを獲得し、自身初の二冠を達成しまし…。",
+      "summary": "囲碁の七大タイトルのひとつ、「王座戦」の五番勝負の第4局が神戸市で行われ、挑戦者の福岡航太朗本因坊（20）がタイトルを持つ一力遼二冠（29）に勝って「王座」のタイトルを獲得し、自身初の二冠を達成しまし…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "囲碁の七大タイトルのひとつ、「王座戦」の五番勝負の第4局が神戸市で行われ、挑戦者の福岡航太朗本因坊（20）がタイトルを持つ一力遼二冠（29）に勝って「王座」のタイトルを獲得し、自身初の二冠を達成しまし…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "囲碁の七大タイトルのひとつ、「王座戦」の五番勝負の第4局が神戸市で行われ、挑戦者の福岡航太朗本因坊（20）がタイトルを持つ一力遼二冠（29）に勝って「王座」のタイトルを獲得し、自身初の二冠を達成しまし…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "囲碁の七大タイトルのひとつ、「王座戦」の五番勝負の第4局が神戸市で行われ、挑戦者の福岡航太朗本因坊（20）がタイトルを持つ一力遼二冠（29）に勝って「王座」のタイトルを獲得し、自身初の二冠を達成しまし…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-04T17:57:00+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-05T02:41:40.393010+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -611,20 +411,20 @@
       "importance": 3,
       "sources": [
         {
-          "name": "NHK ONE 主要ニュース",
+          "name": "NHK ONE 科学・文化",
           "publisherId": "nhk",
           "links": [
             {
-              "title": "経営破綻おそれの私立大学 学生募集停止の勧告制度導入へ",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86117",
-              "publishedAt": "2026-12-04T11:23:16+09:00",
+              "title": "囲碁王座戦 福岡本因坊が勝って二冠に 一力は一冠に後退",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86492",
+              "publishedAt": "2026-12-04T17:57:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-04T11:23:16+09:00",
+          "publishedAt": "2026-12-04T17:57:00+09:00",
           "keyPoints": [
-            "文部科学省は、経営破綻のおそれがある私立大学について、学生募集の停止を勧告する制度を早ければ再来年度にも導入する方針を固めました。経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。"
+            "囲碁の七大タイトルのひとつ、「王座戦」の五番勝負の第4局が神戸市で行われ、挑戦者の福岡航太朗本因坊（20）がタイトルを持つ一力遼二冠（29）に勝って「王座」のタイトルを獲得し、自身初の二冠を達成しまし…。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -640,11 +440,84 @@
       ]
     },
     {
-      "id": "f920c7de00351ada",
-      "slug": "2026-12-04-12-f920c7de",
-      "publishedAt": "2026-12-04T10:59:51+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "クールジャパン機構の廃止提案、赤沢経産相が同意 2年以内に廃止へ",
+      "id": "21e3b75ca055fa04",
+      "slug": "2026-12-04-18-21e3b75c",
+      "publishedAt": "2026-12-04T17:41:33+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "カンボジアの負の歴史伝える平和博物館が完成 日本が協力",
+      "dek": "カンボジアで1970年代に起きた大量虐殺や内戦などの負の歴史を後世に伝えようと、新たな平和博物館が日本の支援を受けて完成しました。",
+      "summary": "カンボジアで1970年代に起きた大量虐殺や内戦などの負の歴史を後世に伝えようと、新たな平和博物館が日本の支援を受けて完成しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "カンボジアで1970年代に起きた大量虐殺や内戦などの負の歴史を後世に伝えようと、新たな平和博物館が日本の支援を受けて完成しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "カンボジアで1970年代に起きた大量虐殺や内戦などの負の歴史を後世に伝えようと、新たな平和博物館が日本の支援を受けて完成しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "カンボジアで1970年代に起きた大量虐殺や内戦などの負の歴史を後世に伝えようと、新たな平和博物館が日本の支援を受けて完成しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-04T17:41:33+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-05T02:41:40.393010+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "カンボジアの負の歴史伝える平和博物館が完成 日本が協力",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86336",
+              "publishedAt": "2026-12-04T17:41:33+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T17:41:33+09:00",
+          "keyPoints": [
+            "カンボジアで1970年代に起きた大量虐殺や内戦などの負の歴史を後世に伝えようと、新たな平和博物館が日本の支援を受けて完成しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "9ce954a3439164b1",
+      "slug": "2026-12-04-18-9ce954a3",
+      "publishedAt": "2026-12-04T17:30:00+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "塀を越え守った民主主義 深まる韓国政治の二重の亀裂、非常戒厳2年",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -659,17 +532,17 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-04T10:59:51+09:00",
+          "at": "2026-12-04T17:30:00+09:00",
           "text": "朝日新聞 最新ニュースの公開情報を確認",
           "source": "朝日新聞 最新ニュース"
         },
         {
-          "at": "2026-12-04T12:45:25.033510+09:00",
+          "at": "2026-12-05T02:41:40.393010+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
-      "category": "経済",
+      "category": "海外",
       "importance": 3,
       "sources": [
         {
@@ -677,16 +550,16 @@
           "publisherId": "asahi",
           "links": [
             {
-              "title": "クールジャパン機構の廃止提案、赤沢経産相が同意 2年以内に廃止へ",
-              "url": "https://www.asahi.com/articles/ASVD40HK9VD4ULFA00GM.html",
-              "publishedAt": "2026-12-04T10:59:51+09:00",
+              "title": "塀を越え守った民主主義 深まる韓国政治の二重の亀裂、非常戒厳2年",
+              "url": "https://www.asahi.com/articles/ASVD425G6VD4UHBI015M.html",
+              "publishedAt": "2026-12-04T17:30:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-04T10:59:51+09:00",
+          "publishedAt": "2026-12-04T17:30:00+09:00",
           "keyPoints": [
-            "クールジャパン機構の廃止提案、赤沢経産相が同意 2年以内に廃止へ"
+            "塀を越え守った民主主義 深まる韓国政治の二重の亀裂、非常戒厳2年"
           ],
           "type": "報道",
           "isPrimary": false
@@ -698,46 +571,35 @@
       "continuationOrigins": [],
       "publisherCount": 1,
       "tags": [
-        "経済"
+        "海外"
       ]
     },
     {
-      "id": "5d8072eb05f14f33",
-      "slug": "2026-12-04-12-5d8072eb",
-      "publishedAt": "2026-12-04T10:51:00+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "ロッテ 小園海斗の入団決定を発表 広島を自由契約",
-      "dek": "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。",
-      "summary": "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。",
+      "id": "9aff64bac2ae60bb",
+      "slug": "2026-12-04-18-9aff64ba",
+      "publishedAt": "2026-12-04T17:19:59+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "ラグビー協会会長「個人的には継続して」 エディーHCの去就巡り",
+      "dek": "",
+      "summary": "",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
       "eventKeys": [],
-      "facts": [
-        "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。"
-      ],
+      "facts": [],
       "impactPoints": [],
       "background": "",
       "watchPoints": [],
-      "body": [
-        "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。"
-          ]
-        }
-      ],
+      "body": [],
+      "sections": [],
       "updates": [
         {
-          "at": "2026-12-04T10:51:00+09:00",
-          "text": "NHK ONE スポーツの公開情報を確認",
-          "source": "NHK ONE スポーツ"
+          "at": "2026-12-04T17:19:59+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
         },
         {
-          "at": "2026-12-04T12:45:25.033510+09:00",
+          "at": "2026-12-05T02:41:40.393010+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -746,20 +608,20 @@
       "importance": 3,
       "sources": [
         {
-          "name": "NHK ONE スポーツ",
-          "publisherId": "nhk",
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
           "links": [
             {
-              "title": "ロッテ 小園海斗の入団決定を発表 広島を自由契約",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86026",
-              "publishedAt": "2026-12-04T10:51:00+09:00",
+              "title": "ラグビー協会会長「個人的には継続して」 エディーHCの去就巡り",
+              "url": "https://www.asahi.com/articles/ASVD42PNLVD4UTQP00XM.html",
+              "publishedAt": "2026-12-04T17:19:59+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-04T10:51:00+09:00",
+          "publishedAt": "2026-12-04T17:19:59+09:00",
           "keyPoints": [
-            "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。"
+            "ラグビー協会会長「個人的には継続して」 エディーHCの去就巡り"
           ],
           "type": "報道",
           "isPrimary": false
@@ -775,11 +637,84 @@
       ]
     },
     {
-      "id": "fcd1b2157d82c121",
-      "slug": "2026-12-04-12-fcd1b215",
-      "publishedAt": "2026-12-04T10:47:40+09:00",
-      "updatedAt": "2026-12-04T12:45:25.033510+09:00",
-      "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も",
+      "id": "2c7ef44b7b71d7ea",
+      "slug": "2026-12-04-18-2c7ef44b",
+      "publishedAt": "2026-12-04T16:34:38+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "中日 新人入団会見 ドラフト1位 宮原廉“開幕ローテ目指す”",
+      "dek": "プロ野球、中日の新人選手の入団会見が行われ、ドラフト1位で指名された近畿大の宮原廉投手は「先発にこだわり、開幕ローテーションを目指したい」と抱負を述べました。",
+      "summary": "プロ野球、中日の新人選手の入団会見が行われ、ドラフト1位で指名された近畿大の宮原廉投手は「先発にこだわり、開幕ローテーションを目指したい」と抱負を述べました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プロ野球、中日の新人選手の入団会見が行われ、ドラフト1位で指名された近畿大の宮原廉投手は「先発にこだわり、開幕ローテーションを目指したい」と抱負を述べました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プロ野球、中日の新人選手の入団会見が行われ、ドラフト1位で指名された近畿大の宮原廉投手は「先発にこだわり、開幕ローテーションを目指したい」と抱負を述べました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プロ野球、中日の新人選手の入団会見が行われ、ドラフト1位で指名された近畿大の宮原廉投手は「先発にこだわり、開幕ローテーションを目指したい」と抱負を述べました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-04T16:34:38+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-05T02:41:40.393010+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "中日 新人入団会見 ドラフト1位 宮原廉“開幕ローテ目指す”",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86248",
+              "publishedAt": "2026-12-04T16:34:38+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T16:34:38+09:00",
+          "keyPoints": [
+            "プロ野球、中日の新人選手の入団会見が行われ、ドラフト1位で指名された近畿大の宮原廉投手は「先発にこだわり、開幕ローテーションを目指したい」と抱負を述べました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "a7867ea09e1ebea3",
+      "slug": "2026-12-04-18-a7867ea0",
+      "publishedAt": "2026-12-04T16:30:00+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "本紙連載「帝国の幻影」国連編に銀賞メダル ニューヨークで表彰式",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -794,12 +729,136 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-04T10:47:40+09:00",
+          "at": "2026-12-04T16:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-05T02:41:40.393010+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "本紙連載「帝国の幻影」国連編に銀賞メダル ニューヨークで表彰式",
+              "url": "https://www.asahi.com/articles/ASVD421YJVD4UHBI01FM.html",
+              "publishedAt": "2026-12-04T16:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T16:30:00+09:00",
+          "keyPoints": [
+            "本紙連載「帝国の幻影」国連編に銀賞メダル ニューヨークで表彰式"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "9e56527ad6f448f1",
+      "slug": "2026-12-04-18-9e56527a",
+      "publishedAt": "2026-12-04T15:59:52+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T15:59:52+09:00",
           "text": "ITmedia NEWSの公開情報を確認",
           "source": "ITmedia NEWS"
         },
         {
-          "at": "2026-12-04T12:45:25.033510+09:00",
+          "at": "2026-12-05T02:41:40.393010+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい",
+              "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730",
+              "publishedAt": "2026-12-04T15:59:52+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T15:59:52+09:00",
+          "keyPoints": [
+            "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "3c675a95dd4ed0db",
+      "slug": "2026-12-04-18-3c675a95",
+      "publishedAt": "2026-12-04T14:51:49+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "暗号資産大手Coinbaseが「コードレッド」 耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T14:51:49+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-05T02:41:40.393010+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -812,16 +871,16 @@
           "publisherId": "itmedia",
           "links": [
             {
-              "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も",
-              "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714",
-              "publishedAt": "2026-12-04T10:47:40+09:00",
+              "title": "暗号資産大手Coinbaseが「コードレッド」 耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
+              "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003728",
+              "publishedAt": "2026-12-04T14:51:49+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-04T10:47:40+09:00",
+          "publishedAt": "2026-12-04T14:51:49+09:00",
           "keyPoints": [
-            "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も"
+            "暗号資産大手Coinbaseが「コードレッド」 耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調"
           ],
           "type": "報道",
           "isPrimary": false
@@ -834,6 +893,192 @@
       "publisherCount": 1,
       "tags": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "06103e5405b87e55",
+      "slug": "2026-12-04-18-06103e54",
+      "publishedAt": "2026-12-04T14:08:28+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "AWSとOpenAIが協力してFDEを展開へ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T14:08:28+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-05T02:41:40.393010+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "AWSとOpenAIが協力してFDEを展開へ",
+              "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712",
+              "publishedAt": "2026-12-04T14:08:28+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T14:08:28+09:00",
+          "keyPoints": [
+            "AWSとOpenAIが協力してFDEを展開へ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "dfe3fd45bd7eb6a1",
+      "slug": "2026-12-04-18-dfe3fd45",
+      "publishedAt": "2026-12-04T13:29:08+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "シネマの週末・この１本:静かな友人 人も木も等しくある命",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T13:29:08+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-05T02:41:40.393010+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "シネマの週末・この１本:静かな友人 人も木も等しくある命",
+              "url": "https://mainichi.jp/articles/20261204/dde/012/070/007000c",
+              "publishedAt": "2026-12-04T13:29:08+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T13:29:08+09:00",
+          "keyPoints": [
+            "シネマの週末・この１本:静かな友人 人も木も等しくある命"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "d5831fe4fe997aa4",
+      "slug": "2026-12-04-18-d5831fe4",
+      "publishedAt": "2026-12-04T13:28:51+09:00",
+      "updatedAt": "2026-12-05T02:41:40.393010+09:00",
+      "title": "シネマの週末・トピックス:ピリオン",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-04T13:28:51+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-05T02:41:40.393010+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "シネマの週末・トピックス:ピリオン",
+              "url": "https://mainichi.jp/articles/20261204/dde/012/070/005000c",
+              "publishedAt": "2026-12-04T13:28:51+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-04T13:28:51+09:00",
+          "keyPoints": [
+            "シネマの週末・トピックス:ピリオン"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
       ]
     }
   ]
