@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-04T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-04-18",
+  "lastCompletedEnd": "2026-12-05T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-05-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -32109,7 +32109,92 @@
       "urls": [
         "https://mainichi.jp/articles/20261204/dde/012/070/005000c"
       ]
+    },
+    {
+      "editionId": "2026-12-05-06",
+      "title": "島根県気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-05T05:00:43+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261204200043_0_VPCJ50_340000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261204200248_0_VPFJ50_430000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261204200249_0_VPZJ50_010000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261204200250_0_VPFJ50_440000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261204201929_0_VPFJ50_340000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261204202126_0_VPFJ50_320000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-06",
+      "title": "武藤駐ロシア大使離任を前に会見対話続けることが重要",
+      "publishedAt": "2026-12-05T05:39:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86657"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-06",
+      "title": "ふるさと住民全国の自治体の8割が参加意向地域の担い手に期待",
+      "publishedAt": "2026-12-05T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD43HC9VD4ULFA011M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-06",
+      "title": "菊池寛賞北大路欣也さんや山岸凉子さんなど5人に贈られる",
+      "publishedAt": "2026-12-04T23:36:29+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86635"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-06",
+      "title": "かの国は朝から晩まで抗日映画小池都知事突き落とし事件で言及",
+      "publishedAt": "2026-12-04T23:17:35+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD44Q83VD4OXIE061M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-06",
+      "title": "日銀が今月利上げしても円安進行日米財務相の会談後も161円台",
+      "publishedAt": "2026-12-04T21:29:27+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD441YPVD4ULFA012M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-06",
+      "title": "インフルエンザ患者数緩やかな増加続く",
+      "publishedAt": "2026-12-04T20:18:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261204de86590"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-06",
+      "title": "zozo取引先1506社の振込口座情報も漏えい開発環境顧客データはマスキングも他は対象外",
+      "publishedAt": "2026-12-04T20:17:16+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003745"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-06",
+      "title": "楽天証券情報漏えいの被害に補償へ一律の見舞金は未定",
+      "publishedAt": "2026-12-04T18:48:16+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003742"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-06",
+      "title": "109シネマズ不正アクセスで休館7日月曜一部除く全劇場で",
+      "publishedAt": "2026-12-04T18:41:36+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003741"
+      ]
     }
   ],
-  "updatedAt": "2026-12-05T02:41:40.393010+09:00"
+  "updatedAt": "2026-12-05T11:42:20.657864+09:00"
 }
