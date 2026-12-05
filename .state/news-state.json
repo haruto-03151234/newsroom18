@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-05T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-05-06",
+  "lastCompletedEnd": "2026-12-05T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-05-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -32194,7 +32194,84 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/04/2000003741"
       ]
+    },
+    {
+      "editionId": "2026-12-05-12",
+      "title": "佐賀県気象解説情報落雷・突風",
+      "publishedAt": "2026-12-05T11:10:24+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261205021024_0_VPFJ50_270000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205021047_0_VPFJ50_410000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205021048_0_VPFJ50_300000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205021110_0_VPFJ50_260000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205021117_0_VPFJ50_250000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205021525_0_VPFJ50_280000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-12",
+      "title": "宮崎県における高病原性鳥インフルエンザの疑似患畜の確認国内7例目及び農林水産省鳥インフルエンザ防疫対策本部の持ち回り開催について",
+      "publishedAt": "2026-12-05T07:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261205.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-12",
+      "title": "分割発注や仕様書送付なぜ不適切な事務京都・寛永行幸四百年祭",
+      "publishedAt": "2026-12-05T11:45:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD43436VD4BNET003M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-12",
+      "title": "プロ野球選手への誹謗中傷一線越えれば法的措置訴える選手会",
+      "publishedAt": "2026-12-05T11:32:48+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVCS0PNSVCSUTQP011M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-12",
+      "title": "トランプ大統領の政敵ボルトン元補佐官に禁錮6か月の実刑",
+      "publishedAt": "2026-12-05T09:57:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86686"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-12",
+      "title": "imo船舶の排出削減ルール合意見送り発効時期遅れる見通し",
+      "publishedAt": "2026-12-05T09:52:52+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86685"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-12",
+      "title": "youtube完全ai生成楽曲をサブスク収益の分配対象から除外へ歌声のai模倣を検出するツールも",
+      "publishedAt": "2026-12-05T09:29:59+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/05/2000003748"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-12",
+      "title": "奈良で70年前に発掘された骨蔵器国内最古級の藤原宮期の可能性",
+      "publishedAt": "2026-12-05T08:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD425RVVD4POMB009M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-12",
+      "title": "ヨーロッパ各国などがロシアの影の船団制裁対象拡大で一致",
+      "publishedAt": "2026-12-05T06:46:51+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86677"
+      ]
     }
   ],
-  "updatedAt": "2026-12-05T11:42:20.657864+09:00"
+  "updatedAt": "2026-12-05T20:22:08.304845+09:00"
 }
