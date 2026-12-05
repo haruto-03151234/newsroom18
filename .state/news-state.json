@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-05T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-05-12",
+  "lastCompletedEnd": "2026-12-05T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-05-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -32271,7 +32271,75 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261205de86677"
       ]
+    },
+    {
+      "editionId": "2026-12-05-18",
+      "title": "全般気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-05T16:33:15+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261205073315_0_VPFJ50_130000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205074336_0_VPFJ50_430000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205075214_0_VPFJ50_420000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205075309_0_VPFJ50_410000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205075837_0_VPZJ50_010000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-18",
+      "title": "鹿児島県奄美地方を除く気象解説情報落雷・突風",
+      "publishedAt": "2026-12-05T16:30:52+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261205073052_0_VPFJ50_460100.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-18",
+      "title": "ホワイトハウス新報道官にウォルツ国連大使トランプ氏が発表",
+      "publishedAt": "2026-12-05T17:47:05+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD525VNVD5UHBI00VM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-18",
+      "title": "アメリカ女子プロ野球で優勝記念イベント日本選手も参加",
+      "publishedAt": "2026-12-05T17:32:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86823"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-18",
+      "title": "政府エッセンシャルサービスai導入加速へ中小企業支援も",
+      "publishedAt": "2026-12-05T16:55:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86700"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-18",
+      "title": "ウクライナの公共放送にも被害ロシアによるキーウ攻撃続く",
+      "publishedAt": "2026-12-05T16:28:58+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86793"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-18",
+      "title": "伊勢志摩地域でライバルが異例の連携観光客の分散に一役",
+      "publishedAt": "2026-12-05T16:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD23TRJVD2PLFA00GM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-05-18",
+      "title": "特殊詐欺広報コンテストまずは疑え佐賀県立高など10作品入賞",
+      "publishedAt": "2026-12-05T15:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD42QBGVD4UTIL00ZM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-05T20:22:08.304845+09:00"
+  "updatedAt": "2026-12-06T02:43:48.257594+09:00"
 }
