@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-06T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-06-12",
+  "lastCompletedEnd": "2026-12-06T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-06-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -32515,7 +32515,106 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/06/2000003749"
       ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "熊本県気象防災速報竜巻注意",
+      "publishedAt": "2026-12-06T17:33:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261206083316_0_VPHW50_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261206083317_0_VPHW50_440000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261206083700_0_VPHW50_430000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "佐賀県レベル4土砂災害危険警報",
+      "publishedAt": "2026-12-06T17:11:12+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261206081114_0_VXWW50_410000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "大分県気象解説情報大雨・氾濫・突風",
+      "publishedAt": "2026-12-06T16:54:19+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261206075420_0_VPFJ50_440000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261206083713_0_VPFJ50_400000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "400年ぶりの寛永行幸冬の京都で華やかによみがえる",
+      "publishedAt": "2026-12-06T17:48:41+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261206/k00/00m/040/116000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "千葉路線バスと乗用車が正面衝突5人搬送いずれも軽いけが",
+      "publishedAt": "2026-12-06T17:48:08+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87190"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "クマ出没2人けが銃で1頭駆除わなから逃走前橋市長おわび",
+      "publishedAt": "2026-12-06T17:41:51+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD57J3BVD5UHNB006M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "メジャー移籍の高橋光成群馬県初に喜びもっと高みを",
+      "publishedAt": "2026-12-06T17:33:12+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261206/k00/00m/310/113000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "クマによる被害で前橋市長がおわび排水路から脱出か2人けが",
+      "publishedAt": "2026-12-06T17:06:47+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD62PCHVD6UTNB003M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "英mi6長官aiの再帰的自己改善が目前に迫っていると警告開発企業に3つの要請",
+      "publishedAt": "2026-12-06T15:38:32+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/06/2000003754"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "随時更新ロシアウクライナに軍事侵攻12月6日の動き",
+      "publishedAt": "2026-12-06T15:26:55+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de73967"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "米軍が13人殺害の元軍医に銃殺刑執行死刑制度議論にも影響",
+      "publishedAt": "2026-12-06T14:01:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87060"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-18",
+      "title": "福岡国際マラソンが大雨で中止日本代表選考レースでは異例",
+      "publishedAt": "2026-12-06T13:51:44+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD61DK5VD6UTQP00GM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-06T20:13:43.326015+09:00"
+  "updatedAt": "2026-12-07T02:38:09.188893+09:00"
 }
