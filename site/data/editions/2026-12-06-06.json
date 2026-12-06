@@ -1,0 +1,987 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-06T10:57:04.566910+09:00",
+  "summary": "対象時間帯の5配信元のニュースを12本に整理しました。うち重要ニュースは3本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-06-06",
+    "date": "2026-12-06",
+    "slot": "06:00",
+    "label": "朝6時版"
+  },
+  "coverage": {
+    "from": "2026-12-05T18:00:00+09:00",
+    "to": "2026-12-06T06:00:00+09:00",
+    "start": "2026-12-05T18:00:00+09:00",
+    "end": "2026-12-06T06:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月05日 18:00〜12月06日 06:00"
+  },
+  "stats": {
+    "articleCount": 12,
+    "categoryCounts": {
+      "国内": 3,
+      "海外": 5,
+      "エンタメ": 3,
+      "スポーツ": 1
+    },
+    "sourceCount": 16,
+    "publisherCount": 5,
+    "publisherCounts": {
+      "asahi": 3,
+      "jma": 2,
+      "mainichi": 3,
+      "mofa": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 2,
+      "brief": 10
+    },
+    "feedFailureCount": 1
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース"
+  ],
+  "articles": [
+    {
+      "id": "5a4f148a594557aa",
+      "slug": "2026-12-06-06-5a4f148a",
+      "publishedAt": "2026-12-06T05:44:31+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "山口県気象解説情報（大雨・落雷・突風）",
+      "dek": "12月6日 05:44〜12月6日 05:52更新。山口県では、6日昼前にかけて、低い土地の浸水、河川の増水や氾濫に警戒、6日夜遅くから7日夜遅くにかけて土砂災害に注意・警戒してください。",
+      "summary": "山口県では、6日昼前にかけて、低い土地の浸水、河川の増水や氾濫に警戒、6日夜遅くから7日夜遅くにかけて土砂災害に注意・警戒してください。また、7日夜遅くにかけて落雷や竜巻などの激しい突風に注意してください。[気象概況] 日本海西部にある低気圧から、前線が朝鮮半島をとおり華中にのびています。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "山口県気象解説情報大雨落雷突風"
+      ],
+      "facts": [
+        "[気象概況] 日本海西部にある低気圧から、前線が朝鮮半島をとおり華中にのびています。",
+        "[気象概況] 日本海西部の低気圧からのびる前線が、6日夜にかけて西日本をゆっくり南下した後、8日にかけて西日本太平洋側の沿岸付近にほとんど停滞するでしょう。",
+        "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど、安全確保に努めてください。",
+        "[気象概況] 日本海西部の低気圧からのびる前線が、6日夜にかけて西日本をゆっくり南下するでしょう。"
+      ],
+      "impactPoints": [
+        "山口県では、6日昼前にかけて、低い土地の浸水、河川の増水や氾濫に警戒、6日夜遅くから7日夜遅くにかけて土砂災害に注意・警戒してください。",
+        "また、7日夜遅くにかけて落雷や竜巻などの激しい突風に注意してください。",
+        "福岡県では、6日夜遅くにかけて、低い土地の浸水、河川の増水に注意・警戒してください。",
+        "また、6日昼過ぎから7日夜遅くにかけて土砂災害に注意・警戒してください。",
+        "和歌山県では、8日午前中にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "[防災事項] 落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "奈良県では、6日夕方にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "これで、「奈良県気象解説情報(落雷・突風)」は終了します。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "前線は南下し、7日にかけて九州北部地方に停滞する見込みです。",
+        "前線や低気圧に向かって暖かく湿った空気が流れ込み、引き続き大気の状態が非常に不安定となる見込みです。",
+        "このため、山口県では、7日夜遅くにかけて局地的に雷を伴った非常に激しい雨や激しい雨が断続的に降り総雨量が多くなるおそれがあります。",
+        "また、7日夜遅くにかけて落雷や竜巻などの激しい突風のおそれがあります。",
+        "このため、福岡県では、8日にかけて前線の影響が続くため、雷を伴った激しい雨が断続的に降り総雨量が多くなるおそれがあり、前線の活動が予想より活発になった場合、警報級の大雨となるおそれがあります。",
+        "この低気圧や前線に向かって暖かく湿った空気が流れ込むため、和歌山県では8日午前中にかけて、大気の状態が非常に不安定となり、局地的に雷雲が発達する見込みです。"
+      ],
+      "body": [
+        "山口県では、6日昼前にかけて、低い土地の浸水、河川の増水や氾濫に警戒、6日夜遅くから7日夜遅くにかけて土砂災害に注意・警戒してください。また、7日夜遅くにかけて落雷や竜巻などの激しい突風に注意してください。[気象概況] 日本海西部にある低気圧から、前線が朝鮮半島をとおり華中にのびています。",
+        "福岡県では、6日夜遅くにかけて、低い土地の浸水、河川の増水に注意・警戒してください。",
+        "また、6日昼過ぎから7日夜遅くにかけて土砂災害に注意・警戒してください。",
+        "和歌山県では、8日午前中にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "[防災事項] 落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "奈良県では、6日夕方にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "これで、「奈良県気象解説情報(落雷・突風)」は終了します。",
+        "前線は南下し、7日にかけて九州北部地方に停滞する見込みです。",
+        "前線や低気圧に向かって暖かく湿った空気が流れ込み、引き続き大気の状態が非常に不安定となる見込みです。",
+        "このため、山口県では、7日夜遅くにかけて局地的に雷を伴った非常に激しい雨や激しい雨が断続的に降り総雨量が多くなるおそれがあります。",
+        "また、7日夜遅くにかけて落雷や竜巻などの激しい突風のおそれがあります。",
+        "このため、福岡県では、8日にかけて前線の影響が続くため、雷を伴った激しい雨が断続的に降り総雨量が多くなるおそれがあり、前線の活動が予想より活発になった場合、警報級の大雨となるおそれがあります。",
+        "この低気圧や前線に向かって暖かく湿った空気が流れ込むため、和歌山県では8日午前中にかけて、大気の状態が非常に不安定となり、局地的に雷雲が発達する見込みです。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "[気象概況] 日本海西部にある低気圧から、前線が朝鮮半島をとおり華中にのびています。",
+            "[気象概況] 日本海西部の低気圧からのびる前線が、6日夜にかけて西日本をゆっくり南下した後、8日にかけて西日本太平洋側の沿岸付近にほとんど停滞するでしょう。",
+            "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど、安全確保に努めてください。",
+            "[気象概況] 日本海西部の低気圧からのびる前線が、6日夜にかけて西日本をゆっくり南下するでしょう。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "山口県では、6日昼前にかけて、低い土地の浸水、河川の増水や氾濫に警戒、6日夜遅くから7日夜遅くにかけて土砂災害に注意・警戒してください。",
+            "また、7日夜遅くにかけて落雷や竜巻などの激しい突風に注意してください。",
+            "福岡県では、6日夜遅くにかけて、低い土地の浸水、河川の増水に注意・警戒してください。",
+            "また、6日昼過ぎから7日夜遅くにかけて土砂災害に注意・警戒してください。",
+            "和歌山県では、8日午前中にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "[防災事項] 落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "奈良県では、6日夕方にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "これで、「奈良県気象解説情報(落雷・突風)」は終了します。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "前線は南下し、7日にかけて九州北部地方に停滞する見込みです。",
+            "前線や低気圧に向かって暖かく湿った空気が流れ込み、引き続き大気の状態が非常に不安定となる見込みです。",
+            "このため、山口県では、7日夜遅くにかけて局地的に雷を伴った非常に激しい雨や激しい雨が断続的に降り総雨量が多くなるおそれがあります。",
+            "また、7日夜遅くにかけて落雷や竜巻などの激しい突風のおそれがあります。",
+            "このため、福岡県では、8日にかけて前線の影響が続くため、雷を伴った激しい雨が断続的に降り総雨量が多くなるおそれがあり、前線の活動が予想より活発になった場合、警報級の大雨となるおそれがあります。",
+            "この低気圧や前線に向かって暖かく湿った空気が流れ込むため、和歌山県では8日午前中にかけて、大気の状態が非常に不安定となり、局地的に雷雲が発達する見込みです。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-06T05:52:28+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "和歌山県気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261205204432_0_VPFJ50_300000.xml",
+              "publishedAt": "2026-12-06T05:44:31+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "奈良県気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261205204433_0_VPFJ50_290000.xml",
+              "publishedAt": "2026-12-06T05:44:32+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "山口県気象解説情報（大雨・落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261205205152_0_VPFJ50_350000.xml",
+              "publishedAt": "2026-12-06T05:51:51+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "福岡県気象解説情報（大雨・落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261205205229_0_VPFJ50_400000.xml",
+              "publishedAt": "2026-12-06T05:52:28+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-06T05:52:28+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 4,
+      "freshSourceCount": 4,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "a481f71d5e265c38",
+      "slug": "2026-12-06-06-a481f71d",
+      "publishedAt": "2026-12-06T05:43:00+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "広島県気象防災速報（竜巻注意）",
+      "dek": "12月6日 05:43更新。広島県南部、北部は、竜巻などの激しい突風が発生しやすい気象状況になっています。",
+      "summary": "広島県南部、北部は、竜巻などの激しい突風が発生しやすい気象状況になっています。空の様子に注意してください。雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "広島県気象防災速報竜巻注意"
+      ],
+      "facts": [
+        "雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。",
+        "竜巻注意情報: 広島県。",
+        "竜巻注意情報: 南部。",
+        "竜巻注意情報: 北部。",
+        "竜巻注意情報: 広島・呉。",
+        "竜巻注意情報: 福山・尾三。",
+        "竜巻注意情報: 東広島・竹原。",
+        "竜巻注意情報: 備北。",
+        "竜巻注意情報: 芸北。",
+        "竜巻注意情報: 島根県。"
+      ],
+      "impactPoints": [
+        "広島県南部、北部は、竜巻などの激しい突風が発生しやすい気象状況になっています。",
+        "空の様子に注意してください。",
+        "落雷、ひょう、急な強い雨にも注意してください。",
+        "島根県西部は、竜巻などの激しい突風が発生しやすい気象状況になっています。"
+      ],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "広島県南部、北部は、竜巻などの激しい突風が発生しやすい気象状況になっています。空の様子に注意してください。雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。",
+        "落雷、ひょう、急な強い雨にも注意してください。",
+        "島根県西部は、竜巻などの激しい突風が発生しやすい気象状況になっています。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。",
+            "竜巻注意情報: 広島県。",
+            "竜巻注意情報: 南部。",
+            "竜巻注意情報: 北部。",
+            "竜巻注意情報: 広島・呉。",
+            "竜巻注意情報: 福山・尾三。",
+            "竜巻注意情報: 東広島・竹原。",
+            "竜巻注意情報: 備北。",
+            "竜巻注意情報: 芸北。",
+            "竜巻注意情報: 島根県。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "広島県南部、北部は、竜巻などの激しい突風が発生しやすい気象状況になっています。",
+            "空の様子に注意してください。",
+            "落雷、ひょう、急な強い雨にも注意してください。",
+            "島根県西部は、竜巻などの激しい突風が発生しやすい気象状況になっています。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-06T05:43:00+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "広島県気象防災速報（竜巻注意）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261205204307_0_VPHW50_340000.xml",
+              "publishedAt": "2026-12-06T05:43:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "島根県気象防災速報（竜巻注意）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261205204305_0_VPHW50_320000.xml",
+              "publishedAt": "2026-12-06T05:43:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-06T05:43:00+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 2,
+      "freshSourceCount": 2,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "45281805344f0abc",
+      "slug": "2026-12-06-06-45281805",
+      "publishedAt": "2026-12-05T19:37:20+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "イランからバーレーンやクウェートへの攻撃に関する注意喚起（12月5日）",
+      "dek": "イランからバーレーンやクウェートへの攻撃に関する注意喚起（12月5日）。",
+      "summary": "イランからバーレーンやクウェートへの攻撃に関する注意喚起（12月5日）。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "イランからバーレーンやクウェートへの攻撃に関する注意喚起（12月5日）。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "イランからバーレーンやクウェートへの攻撃に関する注意喚起（12月5日）。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "イランからバーレーンやクウェートへの攻撃に関する注意喚起（12月5日）。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-05T19:37:20+09:00",
+          "text": "外務省 海外安全情報の公開情報を確認",
+          "source": "外務省 海外安全情報"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "外務省 海外安全情報",
+          "publisherId": "mofa",
+          "links": [
+            {
+              "title": "イランからバーレーンやクウェートへの攻撃に関する注意喚起（12月5日）",
+              "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C055.html",
+              "publishedAt": "2026-12-05T19:37:20+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-05T19:37:20+09:00",
+          "keyPoints": [
+            "外務省 海外安全情報の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "17c5185d664e7c85",
+      "slug": "2026-12-06-06-17c5185d",
+      "publishedAt": "2026-12-06T05:03:00+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "フアンCEO 疑惑の女性と一緒の部屋にパソコン放置 議事録公開",
+      "dek": "アメリカ連邦議会下院の委員会は、半導体大手 エヌビディアのジェンスン・フアンCEOに対し1日に行った非公開の聞き取りの議事録を公開しました。",
+      "summary": "アメリカ連邦議会下院の委員会は、半導体大手 エヌビディアのジェンスン・フアンCEOに対し1日に行った非公開の聞き取りの議事録を公開しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカ連邦議会下院の委員会は、半導体大手 エヌビディアのジェンスン・フアンCEOに対し1日に行った非公開の聞き取りの議事録を公開しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカ連邦議会下院の委員会は、半導体大手 エヌビディアのジェンスン・フアンCEOに対し1日に行った非公開の聞き取りの議事録を公開しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカ連邦議会下院の委員会は、半導体大手 エヌビディアのジェンスン・フアンCEOに対し1日に行った非公開の聞き取りの議事録を公開しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-06T05:03:00+09:00",
+          "text": "NHK ONE 主要ニュースの公開情報を確認",
+          "source": "NHK ONE 主要ニュース"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 主要ニュース",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "フアンCEO 疑惑の女性と一緒の部屋にパソコン放置 議事録公開",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261206de86910",
+              "publishedAt": "2026-12-06T05:03:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-06T05:03:00+09:00",
+          "keyPoints": [
+            "アメリカ連邦議会下院の委員会は、半導体大手 エヌビディアのジェンスン・フアンCEOに対し1日に行った非公開の聞き取りの議事録を公開しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "94fe79f98f475389",
+      "slug": "2026-12-06-06-94fe79f9",
+      "publishedAt": "2026-12-06T05:01:00+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "ノーベル賞 授賞式に向けそ※合さんがえんび服を試着",
+      "dek": "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、現地時間の5日、市内にある老舗の紳士服店で授賞式で着るえんび服を試…。",
+      "summary": "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、現地時間の5日、市内にある老舗の紳士服店で授賞式で着るえんび服を試…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、現地時間の5日、市内にある老舗の紳士服店で授賞式で着るえんび服を試…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、現地時間の5日、市内にある老舗の紳士服店で授賞式で着るえんび服を試…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、現地時間の5日、市内にある老舗の紳士服店で授賞式で着るえんび服を試…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-06T05:01:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ノーベル賞 授賞式に向けそ※合さんがえんび服を試着",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261206de86915",
+              "publishedAt": "2026-12-06T05:01:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-06T05:01:00+09:00",
+          "keyPoints": [
+            "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、現地時間の5日、市内にある老舗の紳士服店で授賞式で着るえんび服を試…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "3495b855ba84e41c",
+      "slug": "2026-12-06-06-3495b855",
+      "publishedAt": "2026-12-06T02:41:46+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "松尾貴史のちょっと違和感:健康維持 肉を食べる高齢者ほど元気かも",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-06T02:41:46+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "松尾貴史のちょっと違和感:健康維持 肉を食べる高齢者ほど元気かも",
+              "url": "https://mainichi.jp/articles/20261206/ddm/012/070/012000c",
+              "publishedAt": "2026-12-06T02:41:46+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-06T02:41:46+09:00",
+          "keyPoints": [
+            "松尾貴史のちょっと違和感:健康維持 肉を食べる高齢者ほど元気かも"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "5c0d8c18c470ec27",
+      "slug": "2026-12-06-06-5c0d8c18",
+      "publishedAt": "2026-12-06T02:02:13+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "視聴室:古代エジプト二大ミステリー ツタンカーメンとピラミッド",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-06T02:02:13+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "視聴室:古代エジプト二大ミステリー ツタンカーメンとピラミッド",
+              "url": "https://mainichi.jp/articles/20261206/ddm/018/200/019000c",
+              "publishedAt": "2026-12-06T02:02:13+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-06T02:02:13+09:00",
+          "keyPoints": [
+            "視聴室:古代エジプト二大ミステリー ツタンカーメンとピラミッド"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "23c72370fdc4448c",
+      "slug": "2026-12-06-06-23c72370",
+      "publishedAt": "2026-12-06T02:00:44+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "今週のＮＨＫ連続テレビ小説:ブラッサム",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-06T02:00:44+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "今週のＮＨＫ連続テレビ小説:ブラッサム",
+              "url": "https://mainichi.jp/articles/20261206/ddm/018/200/016000c",
+              "publishedAt": "2026-12-06T02:00:44+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-06T02:00:44+09:00",
+          "keyPoints": [
+            "今週のＮＨＫ連続テレビ小説:ブラッサム"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "5693cfe3b84910fe",
+      "slug": "2026-12-06-06-5693cfe3",
+      "publishedAt": "2026-12-06T01:01:57+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "なでしこジャパン 第2戦はブラジルに勝利 点の取り合い制し",
+      "dek": "サッカー女子の日本代表「なでしこジャパン」は5日、岡山市でブラジルとの強化試合の第2戦に臨み、点の取り合いを制して4対3で勝ちました。",
+      "summary": "サッカー女子の日本代表「なでしこジャパン」は5日、岡山市でブラジルとの強化試合の第2戦に臨み、点の取り合いを制して4対3で勝ちました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "サッカー女子の日本代表「なでしこジャパン」は5日、岡山市でブラジルとの強化試合の第2戦に臨み、点の取り合いを制して4対3で勝ちました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "サッカー女子の日本代表「なでしこジャパン」は5日、岡山市でブラジルとの強化試合の第2戦に臨み、点の取り合いを制して4対3で勝ちました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "サッカー女子の日本代表「なでしこジャパン」は5日、岡山市でブラジルとの強化試合の第2戦に臨み、点の取り合いを制して4対3で勝ちました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-06T01:01:57+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "なでしこジャパン 第2戦はブラジルに勝利 点の取り合い制し",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261205de86816",
+              "publishedAt": "2026-12-06T01:01:57+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-06T01:01:57+09:00",
+          "keyPoints": [
+            "サッカー女子の日本代表「なでしこジャパン」は5日、岡山市でブラジルとの強化試合の第2戦に臨み、点の取り合いを制して4対3で勝ちました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "074c21075a81693e",
+      "slug": "2026-12-06-06-074c2107",
+      "publishedAt": "2026-12-05T19:30:00+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "米制裁下のICC、複数国が分担金を前払い 日本は検察局改革も提案",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-05T19:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "米制裁下のICC、複数国が分担金を前払い 日本は検察局改革も提案",
+              "url": "https://www.asahi.com/articles/ASVD52Q3ZVD5UHBI00YM.html",
+              "publishedAt": "2026-12-05T19:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-05T19:30:00+09:00",
+          "keyPoints": [
+            "米制裁下のICC、複数国が分担金を前払い 日本は検察局改革も提案"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "9e54b5d6e783b320",
+      "slug": "2026-12-06-06-9e54b5d6",
+      "publishedAt": "2026-12-05T19:29:57+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "パキスタンの鉱山施設を襲撃 外国人ら人質に、分離独立派が声明",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-05T19:29:57+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "パキスタンの鉱山施設を襲撃 外国人ら人質に、分離独立派が声明",
+              "url": "https://www.asahi.com/articles/ASVD53CX2VD5PEFT008M.html",
+              "publishedAt": "2026-12-05T19:29:57+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-05T19:29:57+09:00",
+          "keyPoints": [
+            "パキスタンの鉱山施設を襲撃 外国人ら人質に、分離独立派が声明"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "2e7aa1d82a397419",
+      "slug": "2026-12-06-06-2e7aa1d8",
+      "publishedAt": "2026-12-05T19:00:00+09:00",
+      "updatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "title": "新庁舎整備への考えは？ 三島市長選、立候補予定者4人が公開討論会",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-05T19:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-06T10:57:04.566910+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "新庁舎整備への考えは？ 三島市長選、立候補予定者4人が公開討論会",
+              "url": "https://www.asahi.com/articles/ASVD52RWXVD5UTPB00FM.html",
+              "publishedAt": "2026-12-05T19:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-05T19:00:00+09:00",
+          "keyPoints": [
+            "新庁舎整備への考えは？ 三島市長選、立候補予定者4人が公開討論会"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    }
+  ]
+}

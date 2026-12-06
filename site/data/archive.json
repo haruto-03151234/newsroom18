@@ -1,7 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T02:43:48.257594+09:00",
+  "updatedAt": "2026-12-06T10:57:04.566910+09:00",
   "editions": [
+    {
+      "id": "2026-12-06-06",
+      "path": "data/editions/2026-12-06-06.json",
+      "dataUrl": "data/editions/2026-12-06-06.json",
+      "generatedAt": "2026-12-06T10:57:04.566910+09:00",
+      "date": "2026-12-06",
+      "time": "06:00",
+      "label": "朝6時版",
+      "coverageLabel": "12月05日 18:00〜12月06日 06:00",
+      "headline": "山口県気象解説情報（大雨・落雷・突風）",
+      "articleCount": 12,
+      "categories": {
+        "国内": 3,
+        "海外": 5,
+        "エンタメ": 3,
+        "スポーツ": 1
+      }
+    },
     {
       "id": "2026-12-05-18",
       "path": "data/editions/2026-12-05-18.json",

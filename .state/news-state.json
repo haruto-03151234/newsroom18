@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-05T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-05-18",
+  "lastCompletedEnd": "2026-12-06T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-06-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -32339,7 +32339,107 @@
       "urls": [
         "https://www.asahi.com/articles/ASVD42QBGVD4UTIL00ZM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "山口県気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-06T05:44:31+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261205204432_0_VPFJ50_300000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205204433_0_VPFJ50_290000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205205152_0_VPFJ50_350000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205205229_0_VPFJ50_400000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "広島県気象防災速報竜巻注意",
+      "publishedAt": "2026-12-06T05:43:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261205204305_0_VPHW50_320000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261205204307_0_VPHW50_340000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "イランからバーレーンやクウェートへの攻撃に関する注意喚起12月5日",
+      "publishedAt": "2026-12-05T19:37:20+09:00",
+      "urls": [
+        "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C055.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "フアンceo疑惑の女性と一緒の部屋にパソコン放置議事録公開",
+      "publishedAt": "2026-12-06T05:03:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de86910"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "ノーベル賞授賞式に向けそ合さんがえんび服を試着",
+      "publishedAt": "2026-12-06T05:01:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de86915"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "松尾貴史のちょっと違和感",
+      "publishedAt": "2026-12-06T02:41:46+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261206/ddm/012/070/012000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "視聴室",
+      "publishedAt": "2026-12-06T02:02:13+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261206/ddm/018/200/019000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "今週のnhk連続テレビ小説",
+      "publishedAt": "2026-12-06T02:00:44+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261206/ddm/018/200/016000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "なでしこジャパン第2戦はブラジルに勝利点の取り合い制し",
+      "publishedAt": "2026-12-06T01:01:57+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261205de86816"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "米制裁下のicc複数国が分担金を前払い日本は検察局改革も提案",
+      "publishedAt": "2026-12-05T19:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD52Q3ZVD5UHBI00YM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "パキスタンの鉱山施設を襲撃外国人ら人質に分離独立派が声明",
+      "publishedAt": "2026-12-05T19:29:57+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD53CX2VD5PEFT008M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-06-06",
+      "title": "新庁舎整備への考えは三島市長選立候補予定者4人が公開討論会",
+      "publishedAt": "2026-12-05T19:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD52RWXVD5UTPB00FM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-06T02:43:48.257594+09:00"
+  "updatedAt": "2026-12-06T10:57:04.566910+09:00"
 }
