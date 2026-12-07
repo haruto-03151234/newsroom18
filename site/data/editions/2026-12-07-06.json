@@ -1,0 +1,1016 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-07T11:09:01.434916+09:00",
+  "summary": "対象時間帯の5配信元のニュースを13本に整理しました。うち重要ニュースは1本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-07-06",
+    "date": "2026-12-07",
+    "slot": "06:00",
+    "label": "朝6時版"
+  },
+  "coverage": {
+    "from": "2026-12-06T18:00:00+09:00",
+    "to": "2026-12-07T06:00:00+09:00",
+    "start": "2026-12-06T18:00:00+09:00",
+    "end": "2026-12-07T06:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月06日 18:00〜12月07日 06:00"
+  },
+  "stats": {
+    "articleCount": 13,
+    "categoryCounts": {
+      "国内": 1,
+      "海外": 2,
+      "テクノロジー": 2,
+      "社会": 2,
+      "経済": 1,
+      "エンタメ": 3,
+      "スポーツ": 2
+    },
+    "sourceCount": 18,
+    "publisherCount": 5,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 3,
+      "jma": 1,
+      "mainichi": 3,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 1,
+      "brief": 12
+    },
+    "feedFailureCount": 1
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース"
+  ],
+  "articles": [
+    {
+      "id": "268e613d17ca3d9f",
+      "slug": "2026-12-07-06-268e613d",
+      "publishedAt": "2026-12-07T05:40:55+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "大阪府気象解説情報（落雷・突風）",
+      "dek": "12月7日 05:40〜12月7日 05:46更新。大阪府では、7日夜のはじめ頃から8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+      "summary": "大阪府では、7日夜のはじめ頃から8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 前線が、華中から西日本や東日本太平洋岸を通って、日本の東へのびています。前線は、8日にかけて西日本太平洋岸付近にほとんど停滞するでしょう。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "大阪府気象解説情報落雷突風"
+      ],
+      "facts": [
+        "[気象概況] 前線が、華中から西日本や東日本太平洋岸を通って、日本の東へのびています。",
+        "前線は、8日にかけて西日本太平洋岸付近にほとんど停滞するでしょう。",
+        "この低気圧や前線に向かって暖かく湿った空気が流れ込むため、大阪府では7日夜のはじめ頃から8日朝にかけて、大気の状態が非常に不安定となり、局地的に雷雲が発達するでしょう。",
+        "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど、安全確保に努めてください。",
+        "この低気圧や前線に向かって暖かく湿った空気が流れ込むため、南部では7日夜のはじめ頃から8日朝にかけて、大気の状態が非常に不安定となり、局地的に雷雲が発達するでしょう。",
+        "この低気圧や前線に向かって暖かく湿った空気が流れ込むため、奈良県では7日夜遅くから8日朝にかけて、大気の状態が非常に不安定となり、局地的に雷雲が発達するでしょう。",
+        "この低気圧や前線に向かって暖かく湿った空気が流れ込むため、和歌山県では引き続き8日朝にかけて、大気の状態が非常に不安定となり、局地的に雷雲が発達するでしょう。",
+        "[気象概況] 前線が華中から西日本を通って日本の東にのびています。",
+        "前線や低気圧に向かって暖かく湿った空気が流れ込むため、香川県では、引き続き8日明け方にかけて、大気の状態が非常に不安定となるでしょう。",
+        "これで、「香川県気象解説情報」は終了します。"
+      ],
+      "impactPoints": [
+        "大阪府では、7日夜のはじめ頃から8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "[防災事項] 落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "南部では、7日夜のはじめ頃から8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "奈良県では、7日夜遅くから8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "和歌山県では、引き続き8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "香川県では、引き続き8日明け方にかけて、落雷、竜巻などの激しい突風、急な強い雨に注意してください。",
+        "[防災事項] 落雷、竜巻などの激しい突風、急な強い雨に注意してください。",
+        "また、屋外活動に注意してください。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "また、7日は前線上の東シナ海で低気圧が発生して、東へ進む見込みです。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "次の「大阪府気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。",
+        "次の「兵庫県気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。",
+        "次の「奈良県気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。",
+        "次の「和歌山県気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。"
+      ],
+      "body": [
+        "大阪府では、7日夜のはじめ頃から8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 前線が、華中から西日本や東日本太平洋岸を通って、日本の東へのびています。前線は、8日にかけて西日本太平洋岸付近にほとんど停滞するでしょう。",
+        "[防災事項] 落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "南部では、7日夜のはじめ頃から8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "奈良県では、7日夜遅くから8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "和歌山県では、引き続き8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "香川県では、引き続き8日明け方にかけて、落雷、竜巻などの激しい突風、急な強い雨に注意してください。",
+        "[防災事項] 落雷、竜巻などの激しい突風、急な強い雨に注意してください。",
+        "また、屋外活動に注意してください。",
+        "また、7日は前線上の東シナ海で低気圧が発生して、東へ進む見込みです。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "次の「大阪府気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。",
+        "次の「兵庫県気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。",
+        "次の「奈良県気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。",
+        "次の「和歌山県気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "[気象概況] 前線が、華中から西日本や東日本太平洋岸を通って、日本の東へのびています。",
+            "前線は、8日にかけて西日本太平洋岸付近にほとんど停滞するでしょう。",
+            "この低気圧や前線に向かって暖かく湿った空気が流れ込むため、大阪府では7日夜のはじめ頃から8日朝にかけて、大気の状態が非常に不安定となり、局地的に雷雲が発達するでしょう。",
+            "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど、安全確保に努めてください。",
+            "この低気圧や前線に向かって暖かく湿った空気が流れ込むため、南部では7日夜のはじめ頃から8日朝にかけて、大気の状態が非常に不安定となり、局地的に雷雲が発達するでしょう。",
+            "この低気圧や前線に向かって暖かく湿った空気が流れ込むため、奈良県では7日夜遅くから8日朝にかけて、大気の状態が非常に不安定となり、局地的に雷雲が発達するでしょう。",
+            "この低気圧や前線に向かって暖かく湿った空気が流れ込むため、和歌山県では引き続き8日朝にかけて、大気の状態が非常に不安定となり、局地的に雷雲が発達するでしょう。",
+            "[気象概況] 前線が華中から西日本を通って日本の東にのびています。",
+            "前線や低気圧に向かって暖かく湿った空気が流れ込むため、香川県では、引き続き8日明け方にかけて、大気の状態が非常に不安定となるでしょう。",
+            "これで、「香川県気象解説情報」は終了します。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "大阪府では、7日夜のはじめ頃から8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "[防災事項] 落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "南部では、7日夜のはじめ頃から8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "奈良県では、7日夜遅くから8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "和歌山県では、引き続き8日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "香川県では、引き続き8日明け方にかけて、落雷、竜巻などの激しい突風、急な強い雨に注意してください。",
+            "[防災事項] 落雷、竜巻などの激しい突風、急な強い雨に注意してください。",
+            "また、屋外活動に注意してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "また、7日は前線上の東シナ海で低気圧が発生して、東へ進む見込みです。",
+            "[補足事項] 今後発表する防災気象情報に留意してください。",
+            "次の「大阪府気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。",
+            "次の「兵庫県気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。",
+            "次の「奈良県気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。",
+            "次の「和歌山県気象解説情報(落雷・突風)」は、7日16時頃に発表する予定です。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-07T05:46:39+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "徳島県気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261206204055_0_VPFJ50_360000.xml",
+              "publishedAt": "2026-12-07T05:40:55+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "香川県気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261206204447_0_VPFJ50_370000.xml",
+              "publishedAt": "2026-12-07T05:44:46+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "和歌山県気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261206204522_0_VPFJ50_300000.xml",
+              "publishedAt": "2026-12-07T05:45:22+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "奈良県気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261206204543_0_VPFJ50_290000.xml",
+              "publishedAt": "2026-12-07T05:45:42+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "兵庫県気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261206204630_0_VPFJ50_280000.xml",
+              "publishedAt": "2026-12-07T05:46:29+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "大阪府気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261206204640_0_VPFJ50_270000.xml",
+              "publishedAt": "2026-12-07T05:46:39+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-07T05:46:39+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 6,
+      "freshSourceCount": 6,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "fb77dcccd21f254b",
+      "slug": "2026-12-07-06-fb77dccc",
+      "publishedAt": "2026-12-07T05:54:00+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "オーストラリア15人死亡の銃撃事件から1年 犠牲者を追悼",
+      "dek": "オーストラリアでユダヤ系住民が狙われ15人が死亡した銃撃事件から1年となるなか、現地でユダヤ教の祭りに合わせて大勢の人たちが犠牲者を追悼しました。",
+      "summary": "オーストラリアでユダヤ系住民が狙われ15人が死亡した銃撃事件から1年となるなか、現地でユダヤ教の祭りに合わせて大勢の人たちが犠牲者を追悼しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "オーストラリアでユダヤ系住民が狙われ15人が死亡した銃撃事件から1年となるなか、現地でユダヤ教の祭りに合わせて大勢の人たちが犠牲者を追悼しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "オーストラリアでユダヤ系住民が狙われ15人が死亡した銃撃事件から1年となるなか、現地でユダヤ教の祭りに合わせて大勢の人たちが犠牲者を追悼しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "オーストラリアでユダヤ系住民が狙われ15人が死亡した銃撃事件から1年となるなか、現地でユダヤ教の祭りに合わせて大勢の人たちが犠牲者を追悼しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-07T05:54:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "オーストラリア15人死亡の銃撃事件から1年 犠牲者を追悼",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261206de87388",
+              "publishedAt": "2026-12-07T05:54:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-07T05:54:00+09:00",
+          "keyPoints": [
+            "オーストラリアでユダヤ系住民が狙われ15人が死亡した銃撃事件から1年となるなか、現地でユダヤ教の祭りに合わせて大勢の人たちが犠牲者を追悼しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "3def96a35ee6979c",
+      "slug": "2026-12-07-06-3def96a3",
+      "publishedAt": "2026-12-07T05:43:46+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目",
+      "dek": "アメリカのFRB＝連邦準備制度理事会は、金融政策を決める会合を今週8日から開きます。",
+      "summary": "アメリカのFRB＝連邦準備制度理事会は、金融政策を決める会合を今週8日から開きます。 金融市場では、インフレの再加速を抑えるため利上げを決めるとの見方が大勢を占めていて、会合の参加者が示す来年の政策金利…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカのFRB＝連邦準備制度理事会は、金融政策を決める会合を今週8日から開きます。",
+        "金融市場では、インフレの再加速を抑えるため利上げを決めるとの見方が大勢を占めていて、会合の参加者が示す来年の政策金利…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカのFRB＝連邦準備制度理事会は、金融政策を決める会合を今週8日から開きます。 金融市場では、インフレの再加速を抑えるため利上げを決めるとの見方が大勢を占めていて、会合の参加者が示す来年の政策金利…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカのFRB＝連邦準備制度理事会は、金融政策を決める会合を今週8日から開きます。",
+            "金融市場では、インフレの再加速を抑えるため利上げを決めるとの見方が大勢を占めていて、会合の参加者が示す来年の政策金利…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-07T05:43:46+09:00",
+          "text": "NHK ONE 主要ニュースの公開情報を確認",
+          "source": "NHK ONE 主要ニュース"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 主要ニュース",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261206de87168",
+              "publishedAt": "2026-12-07T05:43:46+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-07T05:43:46+09:00",
+          "keyPoints": [
+            "アメリカのFRB＝連邦準備制度理事会は、金融政策を決める会合を今週8日から開きます。金融市場では、インフレの再加速を抑えるため利上げを決めるとの見方が大勢を占めていて、会合の参加者が示す来年の政策金利…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "abc96e7c48d3da0e",
+      "slug": "2026-12-07-06-abc96e7c",
+      "publishedAt": "2026-12-07T05:00:00+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "「Yahoo! メール」件名など誤って外部送信 「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-07T05:00:00+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "「Yahoo!メール」件名など誤って外部送信 「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信",
+              "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003750",
+              "publishedAt": "2026-12-07T05:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-07T05:00:00+09:00",
+          "keyPoints": [
+            "「Yahoo! メール」件名など誤って外部送信 「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "1c96ad8fbdedcdc1",
+      "slug": "2026-12-07-06-1c96ad8f",
+      "publishedAt": "2026-12-07T05:00:00+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "リニア工事、静岡以外も大きな遅れ 専門家がJR東海に迫る「覚悟」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-07T05:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "リニア工事、静岡以外も大きな遅れ 専門家がJR東海に迫る「覚悟」",
+              "url": "https://www.asahi.com/articles/ASVD33GLTVD3ULLI007M.html",
+              "publishedAt": "2026-12-07T05:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-07T05:00:00+09:00",
+          "keyPoints": [
+            "リニア工事、静岡以外も大きな遅れ 専門家がJR東海に迫る「覚悟」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "d9dd1b650cda547d",
+      "slug": "2026-12-07-06-d9dd1b65",
+      "publishedAt": "2026-12-07T05:00:00+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-07T05:00:00+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半",
+              "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751",
+              "publishedAt": "2026-12-07T05:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-07T05:00:00+09:00",
+          "keyPoints": [
+            "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "f9a33e57ce030e2b",
+      "slug": "2026-12-07-06-f9a33e57",
+      "publishedAt": "2026-12-07T05:00:00+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "ダイソー、26万件超の顧客情報漏えい 別注申込データ約6年分 システムの管理者権限を不正取得される",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-07T05:00:00+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "ダイソー、26万件超の顧客情報漏えい 別注申込データ約6年分 システムの管理者権限を不正取得される",
+              "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003752",
+              "publishedAt": "2026-12-07T05:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-07T05:00:00+09:00",
+          "keyPoints": [
+            "ダイソー、26万件超の顧客情報漏えい 別注申込データ約6年分 システムの管理者権限を不正取得される"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "5eacc484ac270b80",
+      "slug": "2026-12-07-06-5eacc484",
+      "publishedAt": "2026-12-07T05:00:00+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "凶器は駐輪場のはさみか、刺し傷50カ所 強殺容疑で再逮捕へ 福岡",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-07T05:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "凶器は駐輪場のはさみか、刺し傷50カ所 強殺容疑で再逮捕へ 福岡",
+              "url": "https://www.asahi.com/articles/ASVD43SQCVD4TIPE00FM.html",
+              "publishedAt": "2026-12-07T05:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-07T05:00:00+09:00",
+          "keyPoints": [
+            "凶器は駐輪場のはさみか、刺し傷50カ所 強殺容疑で再逮捕へ 福岡"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "ffe262fb2575dc28",
+      "slug": "2026-12-07-06-ffe262fb",
+      "publishedAt": "2026-12-07T03:33:08+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "袴田巌さん:90歳袴田さん 話す力もう… 消えぬ恐怖心 そして老い",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-07T03:33:08+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "袴田巌さん:90歳袴田さん 話す力もう… 消えぬ恐怖心 そして老い",
+              "url": "https://mainichi.jp/articles/20261207/ddm/041/040/065000c",
+              "publishedAt": "2026-12-07T03:33:08+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-07T03:33:08+09:00",
+          "keyPoints": [
+            "袴田巌さん:90歳袴田さん 話す力もう… 消えぬ恐怖心 そして老い"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "24b4d9f90ddff8ab",
+      "slug": "2026-12-07-06-24b4d9f9",
+      "publishedAt": "2026-12-07T02:02:29+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "ユーチューブ:AI生成楽曲 収益対象外 ユーチューブ 声検出ツール提供",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-07T02:02:29+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "ユーチューブ:AI生成楽曲 収益対象外 ユーチューブ 声検出ツール提供",
+              "url": "https://mainichi.jp/articles/20261207/ddm/001/020/117000c",
+              "publishedAt": "2026-12-07T02:02:29+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-07T02:02:29+09:00",
+          "keyPoints": [
+            "ユーチューブ:AI生成楽曲 収益対象外 ユーチューブ 声検出ツール提供"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "cd4bbb802a1466ab",
+      "slug": "2026-12-07-06-cd4bbb80",
+      "publishedAt": "2026-12-07T02:01:03+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "影山貴彦のテレビ燦々:原作の魅力存分に 「赤灯えれじい」 ヘタレとヤンキー 応援したくなる純愛",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-07T02:01:03+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "影山貴彦のテレビ燦々:原作の魅力存分に 「赤灯えれじい」 ヘタレとヤンキー 応援したくなる純愛",
+              "url": "https://mainichi.jp/articles/20261207/ddm/018/200/023000c",
+              "publishedAt": "2026-12-07T02:01:03+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-07T02:01:03+09:00",
+          "keyPoints": [
+            "影山貴彦のテレビ燦々:原作の魅力存分に 「赤灯えれじい」 ヘタレとヤンキー 応援したくなる純愛"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "5b235624a47bca74",
+      "slug": "2026-12-07-06-5b235624",
+      "publishedAt": "2026-12-06T22:03:28+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "柔道グランドスラム東京 武岡が優勝 阿部は棄権 男子66キロ級",
+      "dek": "柔道の国際大会、グランドスラム東京は最終日の6日、男子66キロ級で、去年の世界選手権王者の武岡毅選手が優勝し、オリンピック2連覇中の阿部一二三選手は、2回戦に勝ったあと、左手の小指のけがで棄権しました…。",
+      "summary": "柔道の国際大会、グランドスラム東京は最終日の6日、男子66キロ級で、去年の世界選手権王者の武岡毅選手が優勝し、オリンピック2連覇中の阿部一二三選手は、2回戦に勝ったあと、左手の小指のけがで棄権しました…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "柔道の国際大会、グランドスラム東京は最終日の6日、男子66キロ級で、去年の世界選手権王者の武岡毅選手が優勝し、オリンピック2連覇中の阿部一二三選手は、2回戦に勝ったあと、左手の小指のけがで棄権しました…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "柔道の国際大会、グランドスラム東京は最終日の6日、男子66キロ級で、去年の世界選手権王者の武岡毅選手が優勝し、オリンピック2連覇中の阿部一二三選手は、2回戦に勝ったあと、左手の小指のけがで棄権しました…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "柔道の国際大会、グランドスラム東京は最終日の6日、男子66キロ級で、去年の世界選手権王者の武岡毅選手が優勝し、オリンピック2連覇中の阿部一二三選手は、2回戦に勝ったあと、左手の小指のけがで棄権しました…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-06T22:03:28+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "柔道グランドスラム東京 武岡が優勝 阿部は棄権 男子66キロ級",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261206de87343",
+              "publishedAt": "2026-12-06T22:03:28+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-06T22:03:28+09:00",
+          "keyPoints": [
+            "柔道の国際大会、グランドスラム東京は最終日の6日、男子66キロ級で、去年の世界選手権王者の武岡毅選手が優勝し、オリンピック2連覇中の阿部一二三選手は、2回戦に勝ったあと、左手の小指のけがで棄権しました…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "303dad471420274e",
+      "slug": "2026-12-07-06-303dad47",
+      "publishedAt": "2026-12-06T20:54:39+09:00",
+      "updatedAt": "2026-12-07T11:09:01.434916+09:00",
+      "title": "神戸の大迫がJ1史上18人目の通算100得点 広島戦で決勝ゴール",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-06T20:54:39+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-07T11:09:01.434916+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "神戸の大迫がJ1史上18人目の通算100得点 広島戦で決勝ゴール",
+              "url": "https://www.asahi.com/articles/ASVD63RRNVD6PTQP003M.html",
+              "publishedAt": "2026-12-06T20:54:39+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-06T20:54:39+09:00",
+          "keyPoints": [
+            "神戸の大迫がJ1史上18人目の通算100得点 広島戦で決勝ゴール"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    }
+  ]
+}
