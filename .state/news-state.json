@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-07T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-07-12",
+  "lastCompletedEnd": "2026-12-07T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-07-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -32813,7 +32813,122 @@
       "urls": [
         "https://www.asahi.com/articles/ASVD63HPLVD6UTQP001M.html"
       ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "愛媛県気象防災速報竜巻注意",
+      "publishedAt": "2026-12-07T17:33:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261207083305_0_VPHW50_380000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207085308_0_VPHW50_390000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "南海トラフ地震関連解説情報",
+      "publishedAt": "2026-12-07T17:00:08+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261207080009_0_VYSE52_010000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "全般気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-07T16:50:42+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261207075042_0_VPFJ50_130000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207075548_0_VPZJ50_010000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207082336_0_VPFJ50_450000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "みんなでつくろうハラスメントのないあかるい職場",
+      "publishedAt": "2026-12-07T11:00:00+09:00",
+      "urls": [
+        "https://www.gov-online.go.jp/article/202612/radio-3869.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "戦艦アリゾナの乗組員とみられる遺骨dna鑑定を開始へ",
+      "publishedAt": "2026-12-07T17:19:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87838"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "太平洋横断へヨット新造88歳堀江謙一さん大船に乗ったつもり",
+      "publishedAt": "2026-12-07T17:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD720VKVD7PQIP00LM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "兵庫・園田のナイター競馬週1日から3日に増やす案来年69月",
+      "publishedAt": "2026-12-07T17:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD710K4VD7PIHB009M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "オーストラリア子どものsns利用禁止から1年成果と課題は",
+      "publishedAt": "2026-12-07T16:20:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87599"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "男子ゴルフ国内ツアー最優秀選手賞に細野勇策左打ちは初",
+      "publishedAt": "2026-12-07T16:14:48+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87771"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "福岡・筑豊の労働運動を追う幻のかくめい各地で上映会",
+      "publishedAt": "2026-12-07T13:43:36+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261207/dde/018/040/006000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "土田英生作・演出トラックが着かない劇場風景をユーモラスに",
+      "publishedAt": "2026-12-07T13:34:32+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261207/dde/012/200/005000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "レコ大最優秀歌唱賞アイナ・ジ・エンドに",
+      "publishedAt": "2026-12-07T13:32:30+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261207/dde/012/200/002000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "カゴヤの電源障害一部顧客のデータ消失復旧は困難今後の対応を検討",
+      "publishedAt": "2026-12-07T13:27:10+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/07/2000003780"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-18",
+      "title": "aiで時短しても成果が増えない韓国16万人調査が示したai効率化の不都合な真実",
+      "publishedAt": "2026-12-07T12:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/07/2000003717"
+      ]
     }
   ],
-  "updatedAt": "2026-12-07T21:26:16.101792+09:00"
+  "updatedAt": "2026-12-08T07:27:45.367691+09:00"
 }
