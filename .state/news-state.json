@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-07T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-07-06",
+  "lastCompletedEnd": "2026-12-07T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-07-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -32723,7 +32723,97 @@
       "urls": [
         "https://www.asahi.com/articles/ASVD63RRNVD6PTQP003M.html"
       ]
+    },
+    {
+      "editionId": "2026-12-07-12",
+      "title": "宮崎県気象防災速報竜巻注意",
+      "publishedAt": "2026-12-07T11:42:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261207024257_0_VPHW50_450000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-12",
+      "title": "鹿児島県奄美地方を除く気象防災速報竜巻注意",
+      "publishedAt": "2026-12-07T11:36:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261207023650_0_VPHW50_460100.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-12",
+      "title": "鹿児島県奄美地方を除く気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-07T11:10:10+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261207021011_0_VPFJ50_460100.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-12",
+      "title": "熊本県気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-07T11:04:42+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261207020443_0_VPFJ50_410000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207020608_0_VPFJ50_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207023319_0_VPFJ50_430000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-12",
+      "title": "松井証券楽天証券からの月間国内株移管額が6倍近くに8割弱が漏えい発表以降に集中",
+      "publishedAt": "2026-12-07T11:05:05+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/07/2000003763"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-12",
+      "title": "ダークウェブ上に楽天会員情報流出かメアドや氏名トクリュウや詐欺に悪用の懸念",
+      "publishedAt": "2026-12-07T10:56:04+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/07/2000003764"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-12",
+      "title": "家事代行のベアーズ基幹システムに不正アクセス18万人超の個人情報漏えい口座や鍵管理情報も",
+      "publishedAt": "2026-12-07T10:26:54+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/07/2000003761"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-12",
+      "title": "f16墜落の原因別の米軍機が誤って攻撃目標とし捕捉か米軍",
+      "publishedAt": "2026-12-07T10:12:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87496"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-12",
+      "title": "テニス殿堂入りの国枝さん現役引退の錦織さんがプレー披露",
+      "publishedAt": "2026-12-07T09:57:29+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261206de87352"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-12",
+      "title": "卓球混合団体w杯日本は決勝で中国に完敗し準優勝",
+      "publishedAt": "2026-12-07T09:54:29+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87401"
+      ]
+    },
+    {
+      "editionId": "2026-12-07-12",
+      "title": "攻めるボギー減らす国内メジャー優勝につなげた意識の転換",
+      "publishedAt": "2026-12-07T06:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD63HPLVD6UTQP001M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-07T11:09:01.434916+09:00"
+  "updatedAt": "2026-12-07T21:26:16.101792+09:00"
 }
