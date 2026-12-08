@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-08T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-08-12",
+  "lastCompletedEnd": "2026-12-08T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-08-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -33161,7 +33161,103 @@
       "urls": [
         "https://www.asahi.com/articles/ASVD74CPWVD7UTQP01CM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "東京都気象解説情報落雷・突風",
+      "publishedAt": "2026-12-08T16:37:42+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261208073742_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "鹿児島県奄美地方を除く気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-08T16:00:16+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261208070016_0_VPFJ50_460100.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "火山名全国の活火山火山の状況に関する解説情報",
+      "publishedAt": "2026-12-08T16:00:06+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261208070007_0_VFVO51_010000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "nasa次世代宇宙望遠鏡の初画像公開広い宇宙を高精細に撮影",
+      "publishedAt": "2026-12-08T17:26:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88408"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "東北沖過去の大地震震源域周辺でスロースリップ増加か",
+      "publishedAt": "2026-12-08T17:24:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88373"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "aiにクレカ番号渡せますか日本初aiの買い物専用カード家計簿アプリのスマートバンクが開発",
+      "publishedAt": "2026-12-08T16:40:08+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/08/2000003827"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "sbi証券他社からの乗り換え急増国内株の月間移管額が65倍に楽天証券の漏えい影響か",
+      "publishedAt": "2026-12-08T16:35:05+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/08/2000003832"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "随時更新ロシアウクライナに軍事侵攻12月8日の動き",
+      "publishedAt": "2026-12-08T16:11:10+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de73969"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "北大路欣也が菊池寛賞受賞デビューから70年",
+      "publishedAt": "2026-12-08T13:22:17+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261208/dde/012/200/002000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "フォーカス中村麗乃ドラマワンフォーオール・オールフォーマーダー秘書役自分じゃない人に挑戦",
+      "publishedAt": "2026-12-08T13:21:06+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261208/dde/012/200/005000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "3coinsなどの公式通販palclosetに不正アクセス退会者含む会員情報約960万件漏えい",
+      "publishedAt": "2026-12-08T13:20:46+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/08/2000003823"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-18",
+      "title": "nhk連続テレビ小説ブラッサム珠応援したい見たい創作シーン",
+      "publishedAt": "2026-12-08T13:19:05+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261208/dde/012/200/004000c"
+      ]
     }
   ],
-  "updatedAt": "2026-12-08T22:49:52.587911+09:00"
+  "updatedAt": "2026-12-09T06:07:18.588166+09:00"
 }

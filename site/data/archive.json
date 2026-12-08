@@ -1,7 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T22:49:52.587911+09:00",
+  "updatedAt": "2026-12-09T06:07:18.588166+09:00",
   "editions": [
+    {
+      "id": "2026-12-08-18",
+      "path": "data/editions/2026-12-08-18.json",
+      "dataUrl": "data/editions/2026-12-08-18.json",
+      "generatedAt": "2026-12-09T06:07:18.588166+09:00",
+      "date": "2026-12-08",
+      "time": "18:00",
+      "label": "夕方6時版",
+      "coverageLabel": "12月08日 12:00〜12月08日 18:00",
+      "headline": "東京都気象解説情報（落雷・突風）",
+      "articleCount": 12,
+      "categories": {
+        "国内": 3,
+        "海外": 2,
+        "社会": 1,
+        "テクノロジー": 3,
+        "エンタメ": 3
+      }
+    },
     {
       "id": "2026-12-08-12",
       "path": "data/editions/2026-12-08-12.json",
