@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-07T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-07-18",
+  "lastCompletedEnd": "2026-12-08T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-08-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -32928,7 +32928,124 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/07/2000003717"
       ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "東京都気象防災速報竜巻注意",
+      "publishedAt": "2026-12-08T05:26:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261207202700_0_VPHW50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "島根県気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-08T05:06:06+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261207200607_0_VPFJ50_300000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207200607_0_VPFJ50_340000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207200611_0_VPFJ50_290000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207200819_0_VPFJ50_450000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207200826_0_VPFJ50_320000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "愛知県で確認された高病原性鳥インフルエンザ国内4例目の遺伝子解析結果並びに患畜及びna亜型の確定について",
+      "publishedAt": "2026-12-07T18:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261207.html",
+        "https://www.maff.go.jp/j/press/syouan/douei/261207_1.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "スペースxとテスラが経営統合の協議打ち切り条件合意できず",
+      "publishedAt": "2026-12-08T03:50:44+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88069"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "vivant",
+      "publishedAt": "2026-12-08T02:01:52+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261208/ddm/041/200/029000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "耳寄りな話・tbsラジオ",
+      "publishedAt": "2026-12-08T02:01:36+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261208/ddm/018/200/008000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "ゴールデングローブ賞候補急に具合が悪くなるが5部門ゴジラも",
+      "publishedAt": "2026-12-08T01:11:21+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD7572CVD7UHBI022M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "花王パーム油の海外調達先めぐり第三者機関調査受け見解公表",
+      "publishedAt": "2026-12-07T23:42:14+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de88041"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "プロ野球新コミッショナー飯島氏野球くじに前向き一つの選択肢",
+      "publishedAt": "2026-12-07T21:31:34+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD73Q30VD7UTQP00NM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "西山朋佳女流四冠が白玲タイトル就位環境変わっても真摯に",
+      "publishedAt": "2026-12-07T21:13:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de88009"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "首相支援金の全容説明満額を受けられるのは年収280万円まで",
+      "publishedAt": "2026-12-07T20:19:12+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD71PH6VD7UQIP00DM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "saas管理applogに不正アクセス連携サービスのid・パスやapiキーなど漏えい",
+      "publishedAt": "2026-12-07T19:06:06+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/07/2000003798"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "生成aiで効率化の実感は7割超ただ売上・利益増は1割未満稼ぐ1割に近づくには",
+      "publishedAt": "2026-12-07T18:46:33+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/07/2000003797"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-06",
+      "title": "未成年の犯罪被害入口snsx上回りインスタグラムが最多に性犯罪低年齢化深刻",
+      "publishedAt": "2026-12-07T18:21:20+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/07/2000003794"
+      ]
     }
   ],
-  "updatedAt": "2026-12-08T07:27:45.367691+09:00"
+  "updatedAt": "2026-12-08T15:55:31.488221+09:00"
 }
