@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-08T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-08-06",
+  "lastCompletedEnd": "2026-12-08T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-08-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -33045,7 +33045,123 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/07/2000003794"
       ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "埼玉県で確認された高病原性鳥インフルエンザ国内6例目の遺伝子解析結果並びに患畜及びna亜型の確定について",
+      "publishedAt": "2026-12-08T11:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261208.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "飲食店と連携したgreenexpo2027応援店参加店舗一覧を特設サイトで公開",
+      "publishedAt": "2026-12-08T11:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/nousan/kaki/261208.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "家庭系廃食用油の回収キャンペーンfrytoblueを開始します",
+      "publishedAt": "2026-12-08T10:30:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/kanbo/bio_g/261208.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "ラオスの危険情報危険レベル継続内容の更新",
+      "publishedAt": "2026-12-08T10:18:52+09:00",
+      "urls": [
+        "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T100.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "鹿児島県奄美地方を除く気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-08T05:04:34+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261207200435_0_VPFJ50_460100.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "兵庫県気象解説情報落雷・突風",
+      "publishedAt": "2026-12-08T05:00:56+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261207200057_0_VPCJ50_270000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207200331_0_VPFJ50_280000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207200341_0_VPFJ50_270000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207200420_0_VPFJ50_260000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261207200429_0_VPFJ50_250000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "カゴヤの電源障害原因は安全装置の設定不備落雷がきっかけ",
+      "publishedAt": "2026-12-08T11:48:23+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/08/2000003815"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "神戸市で書かない窓口今月から順次区役所で導入待ち時間短縮に期待",
+      "publishedAt": "2026-12-08T11:19:42+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/08/2000003812"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "ノーベル賞化学は非常に興味深い学問若い世代にエール",
+      "publishedAt": "2026-12-08T11:05:44+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de88026"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "米誌フォーブス世界で最も影響力ある女性1位に高市総理",
+      "publishedAt": "2026-12-08T11:04:42+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88107"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "aiに使われた分だけ払うはなぜ難しい許諾済み漫画データセットは権利者還元の答えになるか",
+      "publishedAt": "2026-12-08T11:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/08/2000003743"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "真珠湾攻撃85年で追悼式典海上幕僚長が米海軍の招待で初出席",
+      "publishedAt": "2026-12-08T09:27:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88082"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "日本映画のふるさとは難波国内初興行からの歴史地元が発信へ",
+      "publishedAt": "2026-12-08T06:45:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD7312HVD7PTIL00KM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-08-12",
+      "title": "朝日スポーツ賞にりくりゅうペア高木美帆さん冬季五輪で偉業達成",
+      "publishedAt": "2026-12-08T06:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD74CPWVD7UTQP01CM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-08T15:55:31.488221+09:00"
+  "updatedAt": "2026-12-08T22:49:52.587911+09:00"
 }
