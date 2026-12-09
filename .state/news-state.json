@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-09T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-09-06",
+  "lastCompletedEnd": "2026-12-09T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-09-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -33345,7 +33345,80 @@
       "urls": [
         "https://www.asahi.com/articles/ASVD832CFVD8TIPE00PM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-09-12",
+      "title": "関税・外国為替等審議会関税分科会令和8年11月6日開催議事録",
+      "publishedAt": "2026-12-09T11:30:00+09:00",
+      "urls": [
+        "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-09-12",
+      "title": "京都府亀岡市で発生した高病原性鳥インフルエンザ国内1例目に係る移動制限の解除について",
+      "publishedAt": "2026-12-09T10:11:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261209.html",
+        "https://www.maff.go.jp/j/press/syouan/douei/261209_1.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-09-12",
+      "title": "北海道へのミサイル配備にロシア外務省断じて容認できない",
+      "publishedAt": "2026-12-09T11:57:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88816"
+      ]
+    },
+    {
+      "editionId": "2026-12-09-12",
+      "title": "北海道新聞記者の拘束不服申し立てモスクワの裁判所が却下",
+      "publishedAt": "2026-12-09T11:41:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88725"
+      ]
+    },
+    {
+      "editionId": "2026-12-09-12",
+      "title": "ハンコヤドットコム約18年分の顧客情報最大291万件漏えいか退会者やゲスト購入者も",
+      "publishedAt": "2026-12-09T10:12:46+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/09/2000003853"
+      ]
+    },
+    {
+      "editionId": "2026-12-09-12",
+      "title": "数学の難問abc予想をaiで証明と主張ai企業の研究者ら",
+      "publishedAt": "2026-12-09T10:07:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261209de88753"
+      ]
+    },
+    {
+      "editionId": "2026-12-09-12",
+      "title": "モンベルの顧客情報のべ439万件漏えいicloudストレージ容量不足を装う不審なメールが届いた申告も",
+      "publishedAt": "2026-12-09T09:15:26+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/09/2000003852"
+      ]
+    },
+    {
+      "editionId": "2026-12-09-12",
+      "title": "メンテ3日目のウマ娘グラブル再開見通せずサーバ管理会社に新たな不正アクセス",
+      "publishedAt": "2026-12-09T07:43:43+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/09/2000003850"
+      ]
+    },
+    {
+      "editionId": "2026-12-09-12",
+      "title": "建築史家の宮本長二郎さん死去佐賀・吉野ケ里遺跡の復元を手がける",
+      "publishedAt": "2026-12-09T07:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD8443KVD8UCVL032M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-09T14:11:13.740317+09:00"
+  "updatedAt": "2026-12-10T00:46:45.677986+09:00"
 }
