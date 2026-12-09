@@ -5,43 +5,43 @@
     "tagline": "事実をつなぎ、背景まで伝える。",
     "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
   },
-  "generatedAt": "2026-12-09T06:07:18.588166+09:00",
-  "summary": "対象時間帯の4配信元のニュースを12本に整理しました。うち重要ニュースは3本です。",
+  "generatedAt": "2026-12-09T14:11:13.740317+09:00",
+  "summary": "対象時間帯の4配信元の主なニュースを11本に整理しました。",
   "generationMode": "structured",
   "edition": {
-    "id": "2026-12-08-18",
-    "date": "2026-12-08",
-    "slot": "18:00",
-    "label": "夕方6時版"
+    "id": "2026-12-09-06",
+    "date": "2026-12-09",
+    "slot": "06:00",
+    "label": "朝6時版"
   },
   "coverage": {
-    "from": "2026-12-08T12:00:00+09:00",
-    "to": "2026-12-08T18:00:00+09:00",
-    "start": "2026-12-08T12:00:00+09:00",
-    "end": "2026-12-08T18:00:00+09:00",
+    "from": "2026-12-08T18:00:00+09:00",
+    "to": "2026-12-09T06:00:00+09:00",
+    "start": "2026-12-08T18:00:00+09:00",
+    "end": "2026-12-09T06:00:00+09:00",
     "timezone": "Asia/Tokyo",
-    "label": "12月08日 12:00〜12月08日 18:00"
+    "label": "12月08日 18:00〜12月09日 06:00"
   },
   "stats": {
-    "articleCount": 12,
+    "articleCount": 11,
     "categoryCounts": {
-      "国内": 3,
+      "国内": 2,
+      "エンタメ": 2,
       "海外": 2,
-      "社会": 1,
+      "スポーツ": 1,
       "テクノロジー": 3,
-      "エンタメ": 3
+      "社会": 1
     },
-    "sourceCount": 12,
+    "sourceCount": 11,
     "publisherCount": 4,
     "publisherCounts": {
+      "asahi": 3,
       "itmedia": 3,
-      "jma": 3,
-      "mainichi": 3,
+      "mainichi": 2,
       "nhk": 3
     },
     "articleTypeCounts": {
-      "feature": 3,
-      "brief": 9
+      "brief": 11
     },
     "feedFailureCount": 1
   },
@@ -50,189 +50,56 @@
   ],
   "articles": [
     {
-      "id": "4567d3b2a4454ef9",
-      "slug": "2026-12-08-18-4567d3b2",
-      "publishedAt": "2026-12-08T16:37:42+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "東京都気象解説情報（落雷・突風）",
-      "dek": "12月8日 16:37更新。伊豆諸島南部では、9日未明から朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
-      "summary": "伊豆諸島南部では、9日未明から朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 三陸沖の低気圧から前線が伊豆諸島付近を通り、東シナ海にのびています。前線は伊豆諸島の南に停滞し、9日朝までに前線上の伊豆諸島付近に低気圧が発生する見込みです。",
+      "id": "bccc4eb4e357710f",
+      "slug": "2026-12-09-06-bccc4eb4",
+      "publishedAt": "2026-12-09T05:30:00+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉",
+      "dek": "",
+      "summary": "",
       "whyItMatters": "",
-      "articleType": "feature",
-      "deskLens": "event",
-      "eventKeys": [
-        "東京都気象解説情報落雷突風"
-      ],
-      "facts": [
-        "[気象概況] 三陸沖の低気圧から前線が伊豆諸島付近を通り、東シナ海にのびています。",
-        "前線や低気圧に向かって暖かく湿った空気が流れ込むため、伊豆諸島南部では9日未明から朝にかけて、大気の状態が非常に不安定となるでしょう。",
-        "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど安全確保に努めてください。"
-      ],
-      "impactPoints": [
-        "伊豆諸島南部では、9日未明から朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
-        "[防災事項] 伊豆諸島南部では9日未明から朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
-        "「東京都気象解説情報(落雷・突風)」は、本号限りです。"
-      ],
-      "background": "",
-      "watchPoints": [
-        "前線は伊豆諸島の南に停滞し、9日朝までに前線上の伊豆諸島付近に低気圧が発生する見込みです。",
-        "[補足事項] 今後発表する防災気象情報に留意してください。"
-      ],
-      "body": [
-        "伊豆諸島南部では、9日未明から朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 三陸沖の低気圧から前線が伊豆諸島付近を通り、東シナ海にのびています。前線は伊豆諸島の南に停滞し、9日朝までに前線上の伊豆諸島付近に低気圧が発生する見込みです。",
-        "[防災事項] 伊豆諸島南部では9日未明から朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
-        "「東京都気象解説情報(落雷・突風)」は、本号限りです。",
-        "[補足事項] 今後発表する防災気象情報に留意してください。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "[気象概況] 三陸沖の低気圧から前線が伊豆諸島付近を通り、東シナ海にのびています。",
-            "前線や低気圧に向かって暖かく湿った空気が流れ込むため、伊豆諸島南部では9日未明から朝にかけて、大気の状態が非常に不安定となるでしょう。",
-            "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど安全確保に努めてください。"
-          ]
-        },
-        {
-          "heading": "影響・対象地域",
-          "paragraphs": [
-            "伊豆諸島南部では、9日未明から朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
-            "[防災事項] 伊豆諸島南部では9日未明から朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
-            "「東京都気象解説情報(落雷・突風)」は、本号限りです。"
-          ]
-        },
-        {
-          "heading": "次に注目",
-          "paragraphs": [
-            "前線は伊豆諸島の南に停滞し、9日朝までに前線上の伊豆諸島付近に低気圧が発生する見込みです。",
-            "[補足事項] 今後発表する防災気象情報に留意してください。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-08T16:37:42+09:00",
-          "text": "気象庁 防災情報（気象）の公開情報を確認",
-          "source": "気象庁 防災情報（気象）"
-        },
-        {
-          "at": "2026-12-09T06:07:18.588166+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "国内",
-      "importance": 5,
-      "sources": [
-        {
-          "name": "気象庁 防災情報（気象）",
-          "publisherId": "jma",
-          "links": [
-            {
-              "title": "東京都気象解説情報（落雷・突風）",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261208073742_0_VPFJ50_130000.xml",
-              "publishedAt": "2026-12-08T16:37:42+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-08T16:37:42+09:00",
-          "keyPoints": [
-            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
-          ],
-          "type": "一次情報",
-          "isPrimary": true
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "国内"
-      ]
-    },
-    {
-      "id": "344a5232c51ff1dd",
-      "slug": "2026-12-08-18-344a5232",
-      "publishedAt": "2026-12-08T16:00:16+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "鹿児島県（奄美地方を除く）気象解説情報（大雨・落雷・突風）",
-      "dek": "12月8日 16:00更新。種子島・屋久島地方では、8日夜遅くにかけて落雷や突風、急な強い雨に注意してください。",
-      "summary": "種子島・屋久島地方では、8日夜遅くにかけて落雷や突風、急な強い雨に注意してください。[気象概況] 種子島・屋久島地方付近にある前線はゆっくり南下する見込みです。このため、種子島・屋久島地方では8日夜遅くにかけて局地的に落雷や突風のおそれがあります。",
-      "whyItMatters": "",
-      "articleType": "feature",
-      "deskLens": "event",
-      "eventKeys": [
-        "鹿児島県奄美地方を除く気象解説情報大雨落雷突風"
-      ],
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
       "facts": [],
-      "impactPoints": [
-        "種子島・屋久島地方では、8日夜遅くにかけて落雷や突風、急な強い雨に注意してください。",
-        "[防災事項] 注意事項:落雷、突風、急な強い雨 [補足事項] これで、「鹿児島県(奄美地方を除く)気象解説情報」は終了します。",
-        "[お知らせ] 令和8年7月28日の地震で揺れの大きかった薩摩川内市、さつま町、長島町では、土砂災害に関する警報等の発表基準について通常より引き下げた暫定基準で運用しています。"
-      ],
+      "impactPoints": [],
       "background": "",
-      "watchPoints": [
-        "[気象概況] 種子島・屋久島地方付近にある前線はゆっくり南下する見込みです。",
-        "このため、種子島・屋久島地方では8日夜遅くにかけて局地的に落雷や突風のおそれがあります。"
-      ],
-      "body": [
-        "種子島・屋久島地方では、8日夜遅くにかけて落雷や突風、急な強い雨に注意してください。[気象概況] 種子島・屋久島地方付近にある前線はゆっくり南下する見込みです。このため、種子島・屋久島地方では8日夜遅くにかけて局地的に落雷や突風のおそれがあります。",
-        "[防災事項] 注意事項:落雷、突風、急な強い雨 [補足事項] これで、「鹿児島県(奄美地方を除く)気象解説情報」は終了します。",
-        "[お知らせ] 令和8年7月28日の地震で揺れの大きかった薩摩川内市、さつま町、長島町では、土砂災害に関する警報等の発表基準について通常より引き下げた暫定基準で運用しています。"
-      ],
-      "sections": [
-        {
-          "heading": "影響・対象地域",
-          "paragraphs": [
-            "種子島・屋久島地方では、8日夜遅くにかけて落雷や突風、急な強い雨に注意してください。",
-            "[防災事項] 注意事項:落雷、突風、急な強い雨 [補足事項] これで、「鹿児島県(奄美地方を除く)気象解説情報」は終了します。",
-            "[お知らせ] 令和8年7月28日の地震で揺れの大きかった薩摩川内市、さつま町、長島町では、土砂災害に関する警報等の発表基準について通常より引き下げた暫定基準で運用しています。"
-          ]
-        },
-        {
-          "heading": "次に注目",
-          "paragraphs": [
-            "[気象概況] 種子島・屋久島地方付近にある前線はゆっくり南下する見込みです。",
-            "このため、種子島・屋久島地方では8日夜遅くにかけて局地的に落雷や突風のおそれがあります。"
-          ]
-        }
-      ],
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
       "updates": [
         {
-          "at": "2026-12-08T16:00:16+09:00",
-          "text": "気象庁 防災情報（気象）の公開情報を確認",
-          "source": "気象庁 防災情報（気象）"
+          "at": "2026-12-09T05:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
         },
         {
-          "at": "2026-12-09T06:07:18.588166+09:00",
+          "at": "2026-12-09T14:11:13.740317+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
       "category": "国内",
-      "importance": 5,
+      "importance": 3,
       "sources": [
         {
-          "name": "気象庁 防災情報（気象）",
-          "publisherId": "jma",
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
           "links": [
             {
-              "title": "鹿児島県（奄美地方を除く）気象解説情報（大雨・落雷・突風）",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261208070016_0_VPFJ50_460100.xml",
-              "publishedAt": "2026-12-08T16:00:16+09:00",
+              "title": "「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉",
+              "url": "https://www.asahi.com/articles/ASVD71S8CVD7UHBI040M.html",
+              "publishedAt": "2026-12-09T05:30:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-08T16:00:16+09:00",
+          "publishedAt": "2026-12-09T05:30:00+09:00",
           "keyPoints": [
-            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+            "「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉"
           ],
-          "type": "一次情報",
-          "isPrimary": true
+          "type": "報道",
+          "isPrimary": false
         }
       ],
       "sourceCount": 1,
@@ -245,98 +112,56 @@
       ]
     },
     {
-      "id": "5a8d016612148cea",
-      "slug": "2026-12-08-18-5a8d0166",
-      "publishedAt": "2026-12-08T16:00:06+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "火山名 全国の活火山 火山の状況に関する解説情報",
-      "dek": "12月8日 16:00更新。本日、全国の活火山の活動状況や警戒事項を取りまとめた月間火山概況(令和8年11月)を発表しました。",
-      "summary": "本日、全国の活火山の活動状況や警戒事項を取りまとめた月間火山概況(令和8年11月)を発表しました。その概要は以下のとおりです。詳しくは月間火山概況及び火山活動解説資料を参照ください。レベル3(入山規制): 桜島。レベル2(火口周辺規制): 十勝岳、北海道駒ヶ岳、阿蘇山、霧島山(新燃岳)、薩摩硫黄島、諏訪之瀬島。",
+      "id": "8bd017ca26ab1616",
+      "slug": "2026-12-09-06-8bd017ca",
+      "publishedAt": "2026-12-09T02:01:27+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "視聴室:THE FLOOR",
+      "dek": "",
+      "summary": "",
       "whyItMatters": "",
-      "articleType": "feature",
-      "deskLens": "event",
-      "eventKeys": [
-        "火山名全国の活火山火山の状況に関する解説情報"
-      ],
-      "facts": [
-        "その概要は以下のとおりです。",
-        "詳しくは月間火山概況及び火山活動解説資料を参照ください。"
-      ],
-      "impactPoints": [
-        "本日、全国の活火山の活動状況や警戒事項を取りまとめた月間火山概況(令和8年11月)を発表しました。",
-        "レベル3(入山規制): 桜島。",
-        "レベル2(火口周辺規制): 十勝岳、北海道駒ヶ岳、阿蘇山、霧島山(新燃岳)、薩摩硫黄島、諏訪之瀬島。",
-        "火口周辺危険: 西之島、硫黄島。",
-        "周辺海域警戒: 須美寿島、福徳岡ノ場。"
-      ],
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
       "background": "",
-      "watchPoints": [
-        "活火山であることに留意(海底火山): ベヨネース列岩、孀婦岩、海形海山、海徳海山、噴火浅根、北福徳堆、南日吉海山、日光海山、若尊、西表島北北東海底火山。"
-      ],
-      "body": [
-        "本日、全国の活火山の活動状況や警戒事項を取りまとめた月間火山概況(令和8年11月)を発表しました。その概要は以下のとおりです。詳しくは月間火山概況及び火山活動解説資料を参照ください。レベル3(入山規制): 桜島。レベル2(火口周辺規制): 十勝岳、北海道駒ヶ岳、阿蘇山、霧島山(新燃岳)、薩摩硫黄島、諏訪之瀬島。",
-        "火口周辺危険: 西之島、硫黄島。",
-        "周辺海域警戒: 須美寿島、福徳岡ノ場。",
-        "活火山であることに留意(海底火山): ベヨネース列岩、孀婦岩、海形海山、海徳海山、噴火浅根、北福徳堆、南日吉海山、日光海山、若尊、西表島北北東海底火山。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "その概要は以下のとおりです。",
-            "詳しくは月間火山概況及び火山活動解説資料を参照ください。"
-          ]
-        },
-        {
-          "heading": "影響・対象地域",
-          "paragraphs": [
-            "本日、全国の活火山の活動状況や警戒事項を取りまとめた月間火山概況(令和8年11月)を発表しました。",
-            "レベル3(入山規制): 桜島。",
-            "レベル2(火口周辺規制): 十勝岳、北海道駒ヶ岳、阿蘇山、霧島山(新燃岳)、薩摩硫黄島、諏訪之瀬島。",
-            "火口周辺危険: 西之島、硫黄島。",
-            "周辺海域警戒: 須美寿島、福徳岡ノ場。"
-          ]
-        },
-        {
-          "heading": "次に注目",
-          "paragraphs": [
-            "活火山であることに留意(海底火山): ベヨネース列岩、孀婦岩、海形海山、海徳海山、噴火浅根、北福徳堆、南日吉海山、日光海山、若尊、西表島北北東海底火山。"
-          ]
-        }
-      ],
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
       "updates": [
         {
-          "at": "2026-12-08T16:00:06+09:00",
-          "text": "気象庁 防災情報（地震・津波・火山）の公開情報を確認",
-          "source": "気象庁 防災情報（地震・津波・火山）"
+          "at": "2026-12-09T02:01:27+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
         },
         {
-          "at": "2026-12-09T06:07:18.588166+09:00",
+          "at": "2026-12-09T14:11:13.740317+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
-      "category": "国内",
-      "importance": 5,
+      "category": "エンタメ",
+      "importance": 3,
       "sources": [
         {
-          "name": "気象庁 防災情報（地震・津波・火山）",
-          "publisherId": "jma",
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
           "links": [
             {
-              "title": "火山名 全国の活火山 火山の状況に関する解説情報",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261208070007_0_VFVO51_010000.xml",
-              "publishedAt": "2026-12-08T16:00:06+09:00",
+              "title": "視聴室:THE FLOOR",
+              "url": "https://mainichi.jp/articles/20261209/ddm/018/200/012000c",
+              "publishedAt": "2026-12-09T02:01:27+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-08T16:00:06+09:00",
+          "publishedAt": "2026-12-09T02:01:27+09:00",
           "keyPoints": [
-            "気象庁 防災情報（地震・津波・火山）の公開情報をもとにNEWSROOM 18が要約・加工"
+            "視聴室:THE FLOOR"
           ],
-          "type": "一次情報",
-          "isPrimary": true
+          "type": "報道",
+          "isPrimary": false
         }
       ],
       "sourceCount": 1,
@@ -345,46 +170,108 @@
       "continuationOrigins": [],
       "publisherCount": 1,
       "tags": [
-        "国内"
+        "エンタメ"
       ]
     },
     {
-      "id": "ea3cf17cf85b3cb6",
-      "slug": "2026-12-08-18-ea3cf17c",
-      "publishedAt": "2026-12-08T17:26:00+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "NASA 次世代宇宙望遠鏡の初画像公開 広い宇宙を高精細に撮影",
-      "dek": "NASA＝アメリカ航空宇宙局は7日、ことし8月に打ち上げた次世代の宇宙望遠鏡で撮影した画像を初めて公開しました。",
-      "summary": "NASA＝アメリカ航空宇宙局は7日、ことし8月に打ち上げた次世代の宇宙望遠鏡で撮影した画像を初めて公開しました。",
+      "id": "516e5fb7d7d0298f",
+      "slug": "2026-12-09-06-516e5fb7",
+      "publishedAt": "2026-12-09T02:00:41+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "ゴールデン・グローブ賞:Gグローブ賞候補に邦画2作品",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-09T02:00:41+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "ゴールデン・グローブ賞:Gグローブ賞候補に邦画2作品",
+              "url": "https://mainichi.jp/articles/20261209/ddm/041/200/018000c",
+              "publishedAt": "2026-12-09T02:00:41+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-09T02:00:41+09:00",
+          "keyPoints": [
+            "ゴールデン・グローブ賞:Gグローブ賞候補に邦画2作品"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "3af26636505335e3",
+      "slug": "2026-12-09-06-3af26636",
+      "publishedAt": "2026-12-08T23:30:43+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "中ロ高官「日本の再軍備の企て阻止」で一致 日本をけん制",
+      "dek": "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。",
+      "summary": "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
       "eventKeys": [],
       "facts": [
-        "NASA＝アメリカ航空宇宙局は7日、ことし8月に打ち上げた次世代の宇宙望遠鏡で撮影した画像を初めて公開しました。"
+        "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。"
       ],
       "impactPoints": [],
       "background": "",
       "watchPoints": [],
       "body": [
-        "NASA＝アメリカ航空宇宙局は7日、ことし8月に打ち上げた次世代の宇宙望遠鏡で撮影した画像を初めて公開しました。"
+        "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。"
       ],
       "sections": [
         {
           "heading": "確認できた事実",
           "paragraphs": [
-            "NASA＝アメリカ航空宇宙局は7日、ことし8月に打ち上げた次世代の宇宙望遠鏡で撮影した画像を初めて公開しました。"
+            "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-08T17:26:00+09:00",
+          "at": "2026-12-08T23:30:43+09:00",
           "text": "NHK ONE 国際の公開情報を確認",
           "source": "NHK ONE 国際"
         },
         {
-          "at": "2026-12-09T06:07:18.588166+09:00",
+          "at": "2026-12-09T14:11:13.740317+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -397,16 +284,16 @@
           "publisherId": "nhk",
           "links": [
             {
-              "title": "NASA 次世代宇宙望遠鏡の初画像公開 広い宇宙を高精細に撮影",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88408",
-              "publishedAt": "2026-12-08T17:26:00+09:00",
+              "title": "中ロ高官「日本の再軍備の企て阻止」で一致 日本をけん制",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88670",
+              "publishedAt": "2026-12-08T23:30:43+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-08T17:26:00+09:00",
+          "publishedAt": "2026-12-08T23:30:43+09:00",
           "keyPoints": [
-            "NASA＝アメリカ航空宇宙局は7日、ことし8月に打ち上げた次世代の宇宙望遠鏡で撮影した画像を初めて公開しました。"
+            "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -422,42 +309,425 @@
       ]
     },
     {
-      "id": "9dfe14cb872a11ff",
-      "slug": "2026-12-08-18-9dfe14cb",
-      "publishedAt": "2026-12-08T17:24:00+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "東北沖 過去の大地震震源域周辺でスロースリップ増加か",
-      "dek": "「北海道・三陸沖後発地震注意情報」が初めて発表されることとなった青森県東方沖の地震の発生から8日で1年です。",
-      "summary": "「北海道・三陸沖後発地震注意情報」が初めて発表されることとなった青森県東方沖の地震の発生から8日で1年です。",
+      "id": "d3f1f5fdd50709f0",
+      "slug": "2026-12-09-06-d3f1f5fd",
+      "publishedAt": "2026-12-08T23:28:48+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "ゴルフの習慣と健康寿命の関連は？ 日本プロゴルフ協会など調査",
+      "dek": "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。",
+      "summary": "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
       "eventKeys": [],
       "facts": [
-        "「北海道・三陸沖後発地震注意情報」が初めて発表されることとなった青森県東方沖の地震の発生から8日で1年です。"
+        "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。"
       ],
       "impactPoints": [],
       "background": "",
       "watchPoints": [],
       "body": [
-        "「北海道・三陸沖後発地震注意情報」が初めて発表されることとなった青森県東方沖の地震の発生から8日で1年です。"
+        "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。"
       ],
       "sections": [
         {
           "heading": "確認できた事実",
           "paragraphs": [
-            "「北海道・三陸沖後発地震注意情報」が初めて発表されることとなった青森県東方沖の地震の発生から8日で1年です。"
+            "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-08T17:24:00+09:00",
-          "text": "NHK ONE 主要ニュースの公開情報を確認",
-          "source": "NHK ONE 主要ニュース"
+          "at": "2026-12-08T23:28:48+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
         },
         {
-          "at": "2026-12-09T06:07:18.588166+09:00",
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ゴルフの習慣と健康寿命の関連は？日本プロゴルフ協会など調査",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88683",
+              "publishedAt": "2026-12-08T23:28:48+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T23:28:48+09:00",
+          "keyPoints": [
+            "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "53b3ffcc911d360f",
+      "slug": "2026-12-09-06-53b3ffcc",
+      "publishedAt": "2026-12-08T22:34:50+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-08T22:34:50+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
+              "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846",
+              "publishedAt": "2026-12-08T22:34:50+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T22:34:50+09:00",
+          "keyPoints": [
+            "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "8f818d0c7e462a2e",
+      "slug": "2026-12-09-06-8f818d0c",
+      "publishedAt": "2026-12-08T22:15:00+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "斎藤知事と県議、公益通報めぐる質疑応答かみ合わず 3時間半の中断",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-08T22:15:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "斎藤知事と県議、公益通報めぐる質疑応答かみ合わず 3時間半の中断",
+              "url": "https://www.asahi.com/articles/ASVD842ZKVD8PIHB016M.html",
+              "publishedAt": "2026-12-08T22:15:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T22:15:00+09:00",
+          "keyPoints": [
+            "斎藤知事と県議、公益通報めぐる質疑応答かみ合わず 3時間半の中断"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "cb3d454cf7237300",
+      "slug": "2026-12-09-06-cb3d454c",
+      "publishedAt": "2026-12-08T22:13:00+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "ドイツ東部州で「極右」政党の首相誕生 第2次大戦後初めて",
+      "dek": "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。",
+      "summary": "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-08T22:13:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ドイツ東部州で「極右」政党の首相誕生 第2次大戦後初めて",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88673",
+              "publishedAt": "2026-12-08T22:13:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T22:13:00+09:00",
+          "keyPoints": [
+            "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "58bb823c11984410",
+      "slug": "2026-12-09-06-58bb823c",
+      "publishedAt": "2026-12-08T22:01:08+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "Amazon、階段も上れる配達ロボットの試験運用開始 配達員の「最後の数歩」を支援",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-08T22:01:08+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Amazon、階段も上れる配達ロボットの試験運用開始 配達員の「最後の数歩」を支援",
+              "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003844",
+              "publishedAt": "2026-12-08T22:01:08+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T22:01:08+09:00",
+          "keyPoints": [
+            "Amazon、階段も上れる配達ロボットの試験運用開始 配達員の「最後の数歩」を支援"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "0b965e2cb04ca05f",
+      "slug": "2026-12-09-06-0b965e2c",
+      "publishedAt": "2026-12-08T21:30:06+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-08T21:30:06+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
+              "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843",
+              "publishedAt": "2026-12-08T21:30:06+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T21:30:06+09:00",
+          "keyPoints": [
+            "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "ff06c192758ad6fa",
+      "slug": "2026-12-09-06-ff06c192",
+      "publishedAt": "2026-12-08T18:35:00+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "ホークスの公式戦チケットで「小遣い稼ぎ」 ファン会員が転売の疑い",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-08T18:35:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -466,20 +736,20 @@
       "importance": 3,
       "sources": [
         {
-          "name": "NHK ONE 主要ニュース",
-          "publisherId": "nhk",
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
           "links": [
             {
-              "title": "東北沖 過去の大地震震源域周辺でスロースリップ増加か",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88373",
-              "publishedAt": "2026-12-08T17:24:00+09:00",
+              "title": "ホークスの公式戦チケットで「小遣い稼ぎ」 ファン会員が転売の疑い",
+              "url": "https://www.asahi.com/articles/ASVD832CFVD8TIPE00PM.html",
+              "publishedAt": "2026-12-08T18:35:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-08T17:24:00+09:00",
+          "publishedAt": "2026-12-08T18:35:00+09:00",
           "keyPoints": [
-            "「北海道・三陸沖後発地震注意情報」が初めて発表されることとなった青森県東方沖の地震の発生から8日で1年です。"
+            "ホークスの公式戦チケットで「小遣い稼ぎ」 ファン会員が転売の疑い"
           ],
           "type": "報道",
           "isPrimary": false
@@ -492,453 +762,6 @@
       "publisherCount": 1,
       "tags": [
         "社会"
-      ]
-    },
-    {
-      "id": "f0a90965525c175e",
-      "slug": "2026-12-08-18-f0a90965",
-      "publishedAt": "2026-12-08T16:40:08+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-08T16:40:08+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-09T06:07:18.588166+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "テクノロジー",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
-          "links": [
-            {
-              "title": "AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
-              "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003827",
-              "publishedAt": "2026-12-08T16:40:08+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-08T16:40:08+09:00",
-          "keyPoints": [
-            "AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "id": "35dc98799d942430",
-      "slug": "2026-12-08-18-35dc9879",
-      "publishedAt": "2026-12-08T16:35:05+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-08T16:35:05+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-09T06:07:18.588166+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "テクノロジー",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
-          "links": [
-            {
-              "title": "SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か",
-              "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832",
-              "publishedAt": "2026-12-08T16:35:05+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-08T16:35:05+09:00",
-          "keyPoints": [
-            "SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "id": "3aad68d598dd6be5",
-      "slug": "2026-12-08-18-3aad68d5",
-      "publishedAt": "2026-12-08T16:11:10+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月8日の動き）",
-      "dek": "ロシアによるウクライナに対する軍事侵攻が続いています。",
-      "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "ロシアによるウクライナに対する軍事侵攻が続いています。",
-        "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
-      ],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [
-        "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "ロシアによるウクライナに対する軍事侵攻が続いています。",
-            "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-08T16:11:10+09:00",
-          "text": "NHK ONE 国際の公開情報を確認",
-          "source": "NHK ONE 国際"
-        },
-        {
-          "at": "2026-12-09T06:07:18.588166+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "海外",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "NHK ONE 国際",
-          "publisherId": "nhk",
-          "links": [
-            {
-              "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月8日の動き）",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261111de73969",
-              "publishedAt": "2026-12-08T16:11:10+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-08T16:11:10+09:00",
-          "keyPoints": [
-            "ロシアによるウクライナに対する軍事侵攻が続いています。ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "海外"
-      ]
-    },
-    {
-      "id": "8af75a235592ef52",
-      "slug": "2026-12-08-18-8af75a23",
-      "publishedAt": "2026-12-08T13:22:17+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "北大路欣也が菊池寛賞受賞 デビューから70年",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-08T13:22:17+09:00",
-          "text": "毎日新聞 エンタメの公開情報を確認",
-          "source": "毎日新聞 エンタメ"
-        },
-        {
-          "at": "2026-12-09T06:07:18.588166+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "エンタメ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 エンタメ",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "北大路欣也が菊池寛賞受賞 デビューから70年",
-              "url": "https://mainichi.jp/articles/20261208/dde/012/200/002000c",
-              "publishedAt": "2026-12-08T13:22:17+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-08T13:22:17+09:00",
-          "keyPoints": [
-            "北大路欣也が菊池寛賞受賞 デビューから70年"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "id": "5b1233b41dcd4510",
-      "slug": "2026-12-08-18-5b1233b4",
-      "publishedAt": "2026-12-08T13:21:06+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "フォーカス:中村麗乃 ドラマ「ワンフォーオール・オールフォーマーダー」秘書役 自分じゃない人に挑戦",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-08T13:21:06+09:00",
-          "text": "毎日新聞 エンタメの公開情報を確認",
-          "source": "毎日新聞 エンタメ"
-        },
-        {
-          "at": "2026-12-09T06:07:18.588166+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "エンタメ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 エンタメ",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "フォーカス:中村麗乃 ドラマ「ワンフォーオール・オールフォーマーダー」秘書役 自分じゃない人に挑戦",
-              "url": "https://mainichi.jp/articles/20261208/dde/012/200/005000c",
-              "publishedAt": "2026-12-08T13:21:06+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-08T13:21:06+09:00",
-          "keyPoints": [
-            "フォーカス:中村麗乃 ドラマ「ワンフォーオール・オールフォーマーダー」秘書役 自分じゃない人に挑戦"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "id": "b062fecdeed33a58",
-      "slug": "2026-12-08-18-b062fecd",
-      "publishedAt": "2026-12-08T13:20:46+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-08T13:20:46+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-09T06:07:18.588166+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "テクノロジー",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
-          "links": [
-            {
-              "title": "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
-              "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003823",
-              "publishedAt": "2026-12-08T13:20:46+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-08T13:20:46+09:00",
-          "keyPoints": [
-            "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "id": "ec5d2172ec4c56d6",
-      "slug": "2026-12-08-18-ec5d2172",
-      "publishedAt": "2026-12-08T13:19:05+09:00",
-      "updatedAt": "2026-12-09T06:07:18.588166+09:00",
-      "title": "NHK連続テレビ小説「ブラッサム」 「珠」応援したい、見たい創作シーン",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-08T13:19:05+09:00",
-          "text": "毎日新聞 エンタメの公開情報を確認",
-          "source": "毎日新聞 エンタメ"
-        },
-        {
-          "at": "2026-12-09T06:07:18.588166+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "エンタメ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 エンタメ",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "NHK連続テレビ小説「ブラッサム」 「珠」応援したい、見たい創作シーン",
-              "url": "https://mainichi.jp/articles/20261208/dde/012/200/004000c",
-              "publishedAt": "2026-12-08T13:19:05+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-08T13:19:05+09:00",
-          "keyPoints": [
-            "NHK連続テレビ小説「ブラッサム」 「珠」応援したい、見たい創作シーン"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "エンタメ"
       ]
     }
   ]

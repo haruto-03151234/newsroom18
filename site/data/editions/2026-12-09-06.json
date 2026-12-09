@@ -1,0 +1,768 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-09T14:11:13.740317+09:00",
+  "summary": "対象時間帯の4配信元の主なニュースを11本に整理しました。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-09-06",
+    "date": "2026-12-09",
+    "slot": "06:00",
+    "label": "朝6時版"
+  },
+  "coverage": {
+    "from": "2026-12-08T18:00:00+09:00",
+    "to": "2026-12-09T06:00:00+09:00",
+    "start": "2026-12-08T18:00:00+09:00",
+    "end": "2026-12-09T06:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月08日 18:00〜12月09日 06:00"
+  },
+  "stats": {
+    "articleCount": 11,
+    "categoryCounts": {
+      "国内": 2,
+      "エンタメ": 2,
+      "海外": 2,
+      "スポーツ": 1,
+      "テクノロジー": 3,
+      "社会": 1
+    },
+    "sourceCount": 11,
+    "publisherCount": 4,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 3,
+      "mainichi": 2,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 11
+    },
+    "feedFailureCount": 1
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース"
+  ],
+  "articles": [
+    {
+      "id": "bccc4eb4e357710f",
+      "slug": "2026-12-09-06-bccc4eb4",
+      "publishedAt": "2026-12-09T05:30:00+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-09T05:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉",
+              "url": "https://www.asahi.com/articles/ASVD71S8CVD7UHBI040M.html",
+              "publishedAt": "2026-12-09T05:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-09T05:30:00+09:00",
+          "keyPoints": [
+            "「あの判断は正しかったか、今でも…」 福田康夫元首相が遺した言葉"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "8bd017ca26ab1616",
+      "slug": "2026-12-09-06-8bd017ca",
+      "publishedAt": "2026-12-09T02:01:27+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "視聴室:THE FLOOR",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-09T02:01:27+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "視聴室:THE FLOOR",
+              "url": "https://mainichi.jp/articles/20261209/ddm/018/200/012000c",
+              "publishedAt": "2026-12-09T02:01:27+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-09T02:01:27+09:00",
+          "keyPoints": [
+            "視聴室:THE FLOOR"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "516e5fb7d7d0298f",
+      "slug": "2026-12-09-06-516e5fb7",
+      "publishedAt": "2026-12-09T02:00:41+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "ゴールデン・グローブ賞:Gグローブ賞候補に邦画2作品",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-09T02:00:41+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "ゴールデン・グローブ賞:Gグローブ賞候補に邦画2作品",
+              "url": "https://mainichi.jp/articles/20261209/ddm/041/200/018000c",
+              "publishedAt": "2026-12-09T02:00:41+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-09T02:00:41+09:00",
+          "keyPoints": [
+            "ゴールデン・グローブ賞:Gグローブ賞候補に邦画2作品"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "3af26636505335e3",
+      "slug": "2026-12-09-06-3af26636",
+      "publishedAt": "2026-12-08T23:30:43+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "中ロ高官「日本の再軍備の企て阻止」で一致 日本をけん制",
+      "dek": "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。",
+      "summary": "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-08T23:30:43+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "中ロ高官「日本の再軍備の企て阻止」で一致 日本をけん制",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88670",
+              "publishedAt": "2026-12-08T23:30:43+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T23:30:43+09:00",
+          "keyPoints": [
+            "中国の王毅外相はロシア政府の高官と会談し、中国側は「日本の再軍備の企てを断固として阻止する」という認識で一致したと発表しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "d3f1f5fdd50709f0",
+      "slug": "2026-12-09-06-d3f1f5fd",
+      "publishedAt": "2026-12-08T23:28:48+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "ゴルフの習慣と健康寿命の関連は？ 日本プロゴルフ協会など調査",
+      "dek": "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。",
+      "summary": "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-08T23:28:48+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ゴルフの習慣と健康寿命の関連は？日本プロゴルフ協会など調査",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88683",
+              "publishedAt": "2026-12-08T23:28:48+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T23:28:48+09:00",
+          "keyPoints": [
+            "ゴルフと健康寿命の関連について検証しようと日本プロゴルフ協会などによる調査が始まり、ことしの調査ではゴルフをする習慣のある人は身体機能や社会参加への意識などが高い傾向がある結果となりました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "53b3ffcc911d360f",
+      "slug": "2026-12-09-06-53b3ffcc",
+      "publishedAt": "2026-12-08T22:34:50+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-08T22:34:50+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
+              "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846",
+              "publishedAt": "2026-12-08T22:34:50+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T22:34:50+09:00",
+          "keyPoints": [
+            "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "8f818d0c7e462a2e",
+      "slug": "2026-12-09-06-8f818d0c",
+      "publishedAt": "2026-12-08T22:15:00+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "斎藤知事と県議、公益通報めぐる質疑応答かみ合わず 3時間半の中断",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-08T22:15:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "斎藤知事と県議、公益通報めぐる質疑応答かみ合わず 3時間半の中断",
+              "url": "https://www.asahi.com/articles/ASVD842ZKVD8PIHB016M.html",
+              "publishedAt": "2026-12-08T22:15:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T22:15:00+09:00",
+          "keyPoints": [
+            "斎藤知事と県議、公益通報めぐる質疑応答かみ合わず 3時間半の中断"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "cb3d454cf7237300",
+      "slug": "2026-12-09-06-cb3d454c",
+      "publishedAt": "2026-12-08T22:13:00+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "ドイツ東部州で「極右」政党の首相誕生 第2次大戦後初めて",
+      "dek": "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。",
+      "summary": "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-08T22:13:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ドイツ東部州で「極右」政党の首相誕生 第2次大戦後初めて",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88673",
+              "publishedAt": "2026-12-08T22:13:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T22:13:00+09:00",
+          "keyPoints": [
+            "ドイツ東部ザクセン・アンハルト州の議会で一部の州で極右団体に認定されている政党「ドイツのための選択肢」の議員が首相に選ばれました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "58bb823c11984410",
+      "slug": "2026-12-09-06-58bb823c",
+      "publishedAt": "2026-12-08T22:01:08+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "Amazon、階段も上れる配達ロボットの試験運用開始 配達員の「最後の数歩」を支援",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-08T22:01:08+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Amazon、階段も上れる配達ロボットの試験運用開始 配達員の「最後の数歩」を支援",
+              "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003844",
+              "publishedAt": "2026-12-08T22:01:08+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T22:01:08+09:00",
+          "keyPoints": [
+            "Amazon、階段も上れる配達ロボットの試験運用開始 配達員の「最後の数歩」を支援"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "0b965e2cb04ca05f",
+      "slug": "2026-12-09-06-0b965e2c",
+      "publishedAt": "2026-12-08T21:30:06+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-08T21:30:06+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
+              "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843",
+              "publishedAt": "2026-12-08T21:30:06+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T21:30:06+09:00",
+          "keyPoints": [
+            "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "ff06c192758ad6fa",
+      "slug": "2026-12-09-06-ff06c192",
+      "publishedAt": "2026-12-08T18:35:00+09:00",
+      "updatedAt": "2026-12-09T14:11:13.740317+09:00",
+      "title": "ホークスの公式戦チケットで「小遣い稼ぎ」 ファン会員が転売の疑い",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-08T18:35:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-09T14:11:13.740317+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "ホークスの公式戦チケットで「小遣い稼ぎ」 ファン会員が転売の疑い",
+              "url": "https://www.asahi.com/articles/ASVD832CFVD8TIPE00PM.html",
+              "publishedAt": "2026-12-08T18:35:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-08T18:35:00+09:00",
+          "keyPoints": [
+            "ホークスの公式戦チケットで「小遣い稼ぎ」 ファン会員が転売の疑い"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    }
+  ]
+}
