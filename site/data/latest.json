@@ -5,41 +5,42 @@
     "tagline": "事実をつなぎ、背景まで伝える。",
     "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
   },
-  "generatedAt": "2026-12-10T18:05:51.253002+09:00",
-  "summary": "対象時間帯の3配信元のニュースを7本に整理しました。うち重要ニュースは1本です。",
+  "generatedAt": "2026-12-11T02:30:59.539892+09:00",
+  "summary": "対象時間帯の3配信元の主なニュースを8本に整理しました。",
   "generationMode": "structured",
   "edition": {
-    "id": "2026-12-10-06",
+    "id": "2026-12-10-12",
     "date": "2026-12-10",
-    "slot": "06:00",
-    "label": "朝6時版"
+    "slot": "12:00",
+    "label": "昼12時版"
   },
   "coverage": {
-    "from": "2026-12-09T18:00:00+09:00",
-    "to": "2026-12-10T06:00:00+09:00",
-    "start": "2026-12-09T18:00:00+09:00",
-    "end": "2026-12-10T06:00:00+09:00",
+    "from": "2026-12-10T06:00:00+09:00",
+    "to": "2026-12-10T12:00:00+09:00",
+    "start": "2026-12-10T06:00:00+09:00",
+    "end": "2026-12-10T12:00:00+09:00",
     "timezone": "Asia/Tokyo",
-    "label": "12月09日 18:00〜12月10日 06:00"
+    "label": "12月10日 06:00〜12月10日 12:00"
   },
   "stats": {
-    "articleCount": 7,
+    "articleCount": 8,
     "categoryCounts": {
-      "エンタメ": 2,
-      "海外": 2,
+      "テクノロジー": 2,
       "スポーツ": 1,
-      "テクノロジー": 1,
-      "国内": 1
+      "海外": 2,
+      "社会": 1,
+      "経済": 1,
+      "科学": 1
     },
     "sourceCount": 8,
     "publisherCount": 3,
     "publisherCounts": {
-      "asahi": 3,
-      "itmedia": 2,
+      "asahi": 2,
+      "itmedia": 3,
       "nhk": 3
     },
     "articleTypeCounts": {
-      "brief": 7
+      "brief": 8
     },
     "feedFailureCount": 2
   },
@@ -49,256 +50,11 @@
   ],
   "articles": [
     {
-      "id": "b3437f351916a3f2",
-      "slug": "2026-12-10-06-b3437f35",
-      "publishedAt": "2026-12-09T21:00:00+09:00",
-      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
-      "title": "俳優の北村総一朗さん死去 91歳 「踊る大捜査線」など出演",
-      "dek": "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。",
-      "summary": "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。 91歳でした。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。",
-        "91歳でした。"
-      ],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [
-        "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。 91歳でした。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。",
-            "91歳でした。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-09T21:00:00+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
-        },
-        {
-          "at": "2026-12-09T21:02:10+09:00",
-          "text": "NHK ONE 科学・文化の公開情報を確認",
-          "source": "NHK ONE 科学・文化"
-        },
-        {
-          "at": "2026-12-10T18:05:51.253002+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "エンタメ",
-      "importance": 5,
-      "sources": [
-        {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
-          "links": [
-            {
-              "title": "俳優の北村総一朗さん死去、91歳 「踊る大捜査線」などに出演",
-              "url": "https://www.asahi.com/articles/ASVD93TS0VD9UCVL021M.html",
-              "publishedAt": "2026-12-09T21:00:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-09T21:00:00+09:00",
-          "keyPoints": [
-            "俳優の北村総一朗さん死去、91歳 「踊る大捜査線」などに出演"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        },
-        {
-          "name": "NHK ONE 科学・文化",
-          "publisherId": "nhk",
-          "links": [
-            {
-              "title": "俳優の北村総一朗さん死去 91歳 「踊る大捜査線」など出演",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261209de89249",
-              "publishedAt": "2026-12-09T21:02:10+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-09T21:02:10+09:00",
-          "keyPoints": [
-            "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。91歳でした。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 2,
-      "freshSourceCount": 2,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 2,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "id": "b9ba831a28a20a53",
-      "slug": "2026-12-10-06-b9ba831a",
-      "publishedAt": "2026-12-10T05:28:00+09:00",
-      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
-      "title": "イスラエル ネタニヤフ首相退任可能性高まる 新政権信任投票へ",
-      "dek": "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。",
-      "summary": "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。"
-      ],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [
-        "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-10T05:28:00+09:00",
-          "text": "NHK ONE 国際の公開情報を確認",
-          "source": "NHK ONE 国際"
-        },
-        {
-          "at": "2026-12-10T18:05:51.253002+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "海外",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "NHK ONE 国際",
-          "publisherId": "nhk",
-          "links": [
-            {
-              "title": "イスラエル ネタニヤフ首相退任可能性高まる 新政権信任投票へ",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89347",
-              "publishedAt": "2026-12-10T05:28:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-10T05:28:00+09:00",
-          "keyPoints": [
-            "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "海外"
-      ]
-    },
-    {
-      "id": "6844a0e414910d9f",
-      "slug": "2026-12-10-06-6844a0e4",
-      "publishedAt": "2026-12-10T00:21:24+09:00",
-      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
-      "title": "サッカー天皇杯 J2で唯一 横浜FCがベスト8進出 連覇狙う町田も",
-      "dek": "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。",
-      "summary": "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。"
-      ],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [
-        "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-10T00:21:24+09:00",
-          "text": "NHK ONE スポーツの公開情報を確認",
-          "source": "NHK ONE スポーツ"
-        },
-        {
-          "at": "2026-12-10T18:05:51.253002+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "スポーツ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "NHK ONE スポーツ",
-          "publisherId": "nhk",
-          "links": [
-            {
-              "title": "サッカー天皇杯 J2で唯一 横浜FCがベスト8進出 連覇狙う町田も",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261209de89317",
-              "publishedAt": "2026-12-10T00:21:24+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-10T00:21:24+09:00",
-          "keyPoints": [
-            "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "スポーツ"
-      ]
-    },
-    {
-      "id": "3842978f87a15893",
-      "slug": "2026-12-10-06-3842978f",
-      "publishedAt": "2026-12-09T20:21:54+09:00",
-      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
-      "title": "芝野虎丸名人「新しい波にのみこまれないよう精進」 就位式で決意",
+      "id": "6c23220c5c9a86f6",
+      "slug": "2026-12-10-12-6c23220c",
+      "publishedAt": "2026-12-10T11:58:04+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -313,74 +69,12 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-09T20:21:54+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
-        },
-        {
-          "at": "2026-12-10T18:05:51.253002+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "エンタメ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
-          "links": [
-            {
-              "title": "芝野虎丸名人「新しい波にのみこまれないよう精進」 就位式で決意",
-              "url": "https://www.asahi.com/articles/ASVD93PM9VD9UCVL02YM.html",
-              "publishedAt": "2026-12-09T20:21:54+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-09T20:21:54+09:00",
-          "keyPoints": [
-            "芝野虎丸名人「新しい波にのみこまれないよう精進」 就位式で決意"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "id": "348f0c1deecd4468",
-      "slug": "2026-12-10-06-348f0c1d",
-      "publishedAt": "2026-12-09T19:22:16+09:00",
-      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
-      "title": "全国の空港で手荷物・搭乗ゲートに障害 ANAのシステムに不具合【復旧】",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-09T19:22:16+09:00",
+          "at": "2026-12-10T11:58:04+09:00",
           "text": "ITmedia NEWSの公開情報を確認",
           "source": "ITmedia NEWS"
         },
         {
-          "at": "2026-12-10T18:05:51.253002+09:00",
+          "at": "2026-12-11T02:30:59.539892+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -393,16 +87,16 @@
           "publisherId": "itmedia",
           "links": [
             {
-              "title": "全国の空港で手荷物・搭乗ゲートに障害 ANAのシステムに不具合【復旧】",
-              "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003876",
-              "publishedAt": "2026-12-09T19:22:16+09:00",
+              "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003903",
+              "publishedAt": "2026-12-10T11:58:04+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-09T19:22:16+09:00",
+          "publishedAt": "2026-12-10T11:58:04+09:00",
           "keyPoints": [
-            "全国の空港で手荷物・搭乗ゲートに障害 ANAのシステムに不具合【復旧】"
+            "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」"
           ],
           "type": "報道",
           "isPrimary": false
@@ -418,11 +112,11 @@
       ]
     },
     {
-      "id": "823a6f3c614c2e28",
-      "slug": "2026-12-10-06-823a6f3c",
-      "publishedAt": "2026-12-09T18:06:39+09:00",
-      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
-      "title": "英国、16歳未満のSNS利用禁止へ 2027年5月から 違反企業には罰金最大37億円",
+      "id": "ef9a622333e6c223",
+      "slug": "2026-12-10-12-ef9a6223",
+      "publishedAt": "2026-12-10T11:55:51+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -437,12 +131,147 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-09T18:06:39+09:00",
+          "at": "2026-12-10T11:55:51+09:00",
           "text": "ITmedia NEWSの公開情報を確認",
           "source": "ITmedia NEWS"
         },
         {
-          "at": "2026-12-10T18:05:51.253002+09:00",
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003901",
+              "publishedAt": "2026-12-10T11:55:51+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T11:55:51+09:00",
+          "keyPoints": [
+            "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "e5d1f970c041a198",
+      "slug": "2026-12-10-12-e5d1f970",
+      "publishedAt": "2026-12-10T11:30:00+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "英国のコーヒータイムで背中押され 調教師の道「きっとうまくいく」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T11:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "英国のコーヒータイムで背中押され 調教師の道「きっとうまくいく」",
+              "url": "https://www.asahi.com/articles/ASVD94FQDVD9PTQP00HM.html",
+              "publishedAt": "2026-12-10T11:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T11:30:00+09:00",
+          "keyPoints": [
+            "英国のコーヒータイムで背中押され 調教師の道「きっとうまくいく」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "07a737753fdae3dd",
+      "slug": "2026-12-10-12-07a73775",
+      "publishedAt": "2026-12-10T11:17:00+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "米エヌビディア フアンCEOの年間基本給1ドルに減額と公表",
+      "dek": "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。",
+      "summary": "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-10T11:17:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -451,20 +280,20 @@
       "importance": 3,
       "sources": [
         {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
           "links": [
             {
-              "title": "英国、16歳未満のSNS利用禁止へ 2027年5月から 違反企業には罰金最大37億円",
-              "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003879",
-              "publishedAt": "2026-12-09T18:06:39+09:00",
+              "title": "米エヌビディア フアンCEOの年間基本給1ドルに減額と公表",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89395",
+              "publishedAt": "2026-12-10T11:17:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-09T18:06:39+09:00",
+          "publishedAt": "2026-12-10T11:17:00+09:00",
           "keyPoints": [
-            "英国、16歳未満のSNS利用禁止へ 2027年5月から 違反企業には罰金最大37億円"
+            "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -480,11 +309,11 @@
       ]
     },
     {
-      "id": "7f92b12b27368892",
-      "slug": "2026-12-10-06-7f92b12b",
-      "publishedAt": "2026-12-09T18:00:00+09:00",
-      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
-      "title": "元宝塚トップの内重のぼるさんが死去 「マル・サチ・オソノ」の1人",
+      "id": "4af816c798310902",
+      "slug": "2026-12-10-12-4af816c7",
+      "publishedAt": "2026-12-10T10:34:45+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "足利事件で再審無罪、菅家利和さん死去 17年半に及ぶ拘束、80歳",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -499,17 +328,17 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-09T18:00:00+09:00",
+          "at": "2026-12-10T10:34:45+09:00",
           "text": "朝日新聞 最新ニュースの公開情報を確認",
           "source": "朝日新聞 最新ニュース"
         },
         {
-          "at": "2026-12-10T18:05:51.253002+09:00",
+          "at": "2026-12-11T02:30:59.539892+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
-      "category": "国内",
+      "category": "社会",
       "importance": 3,
       "sources": [
         {
@@ -517,16 +346,16 @@
           "publisherId": "asahi",
           "links": [
             {
-              "title": "元宝塚トップの内重のぼるさんが死去 「マル・サチ・オソノ」の1人",
-              "url": "https://www.asahi.com/articles/ASVD92JHHVD9UCVL02CM.html",
-              "publishedAt": "2026-12-09T18:00:00+09:00",
+              "title": "足利事件で再審無罪、菅家利和さん死去 17年半に及ぶ拘束、80歳",
+              "url": "https://www.asahi.com/articles/ASVDB0DLDVDBUUHB001M.html",
+              "publishedAt": "2026-12-10T10:34:45+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-09T18:00:00+09:00",
+          "publishedAt": "2026-12-10T10:34:45+09:00",
           "keyPoints": [
-            "元宝塚トップの内重のぼるさんが死去 「マル・サチ・オソノ」の1人"
+            "足利事件で再審無罪、菅家利和さん死去 17年半に及ぶ拘束、80歳"
           ],
           "type": "報道",
           "isPrimary": false
@@ -538,7 +367,215 @@
       "continuationOrigins": [],
       "publisherCount": 1,
       "tags": [
-        "国内"
+        "社会"
+      ]
+    },
+    {
+      "id": "9b61b4010e3079e5",
+      "slug": "2026-12-10-12-9b61b401",
+      "publishedAt": "2026-12-10T09:37:41+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T09:37:41+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003891",
+              "publishedAt": "2026-12-10T09:37:41+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T09:37:41+09:00",
+          "keyPoints": [
+            "NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "c5469f7ea8a3ed81",
+      "slug": "2026-12-10-12-c5469f7e",
+      "publishedAt": "2026-12-10T09:27:00+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "日本の探査機「みお」ヨーロッパの探査機から分離 水星観測へ",
+      "dek": "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。",
+      "summary": "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-10T09:27:00+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "日本の探査機「みお」ヨーロッパの探査機から分離 水星観測へ",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89362",
+              "publishedAt": "2026-12-10T09:27:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T09:27:00+09:00",
+          "keyPoints": [
+            "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "7c1ab35056e2e8de",
+      "slug": "2026-12-10-12-7c1ab350",
+      "publishedAt": "2026-12-10T08:46:00+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "米 ルビオ国務長官“米中首脳会談 意見の相違を安定化させる”",
+      "dek": "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。",
+      "summary": "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+      ],
+      "body": [
+        "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+      ],
+      "sections": [
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-10T08:46:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "米 ルビオ国務長官“米中首脳会談 意見の相違を安定化させる”",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89354",
+              "publishedAt": "2026-12-10T08:46:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T08:46:00+09:00",
+          "keyPoints": [
+            "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
       ]
     }
   ]

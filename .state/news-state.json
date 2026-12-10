@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-10T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-10-06",
+  "lastCompletedEnd": "2026-12-10T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-10-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -33579,7 +33579,71 @@
       "urls": [
         "https://www.asahi.com/articles/ASVD92JHHVD9UCVL02CM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-10-12",
+      "title": "rivianuber専用の無人ロボタクシーd2を2028年に投入へ車載aiにclaudeとgpt",
+      "publishedAt": "2026-12-10T11:58:04+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/10/2000003903"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-12",
+      "title": "saas管理applogで261社分漏えいapiキーなど認証情報495件8社の連携先で不正アクセスの可能性",
+      "publishedAt": "2026-12-10T11:55:51+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/10/2000003901"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-12",
+      "title": "英国のコーヒータイムで背中押され調教師の道きっとうまくいく",
+      "publishedAt": "2026-12-10T11:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD94FQDVD9PTQP00HM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-12",
+      "title": "米エヌビディアフアンceoの年間基本給1ドルに減額と公表",
+      "publishedAt": "2026-12-10T11:17:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89395"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-12",
+      "title": "足利事件で再審無罪菅家利和さん死去17年半に及ぶ拘束80歳",
+      "publishedAt": "2026-12-10T10:34:45+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDB0DLDVDBUUHB001M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-12",
+      "title": "nvidiaのフアンceo基本給を年1ドルに減額辞任時に約1億8900万ドル相当の株式報酬が失効",
+      "publishedAt": "2026-12-10T09:37:41+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/10/2000003891"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-12",
+      "title": "日本の探査機みおヨーロッパの探査機から分離水星観測へ",
+      "publishedAt": "2026-12-10T09:27:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89362"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-12",
+      "title": "米ルビオ国務長官米中首脳会談意見の相違を安定化させる",
+      "publishedAt": "2026-12-10T08:46:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89354"
+      ]
     }
   ],
-  "updatedAt": "2026-12-10T18:05:51.253002+09:00"
+  "updatedAt": "2026-12-11T02:30:59.539892+09:00"
 }

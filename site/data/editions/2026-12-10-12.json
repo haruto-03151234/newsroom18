@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-11T02:30:59.539892+09:00",
+  "summary": "対象時間帯の3配信元の主なニュースを8本に整理しました。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-10-12",
+    "date": "2026-12-10",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-10T06:00:00+09:00",
+    "to": "2026-12-10T12:00:00+09:00",
+    "start": "2026-12-10T06:00:00+09:00",
+    "end": "2026-12-10T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月10日 06:00〜12月10日 12:00"
+  },
+  "stats": {
+    "articleCount": 8,
+    "categoryCounts": {
+      "テクノロジー": 2,
+      "スポーツ": 1,
+      "海外": 2,
+      "社会": 1,
+      "経済": 1,
+      "科学": 1
+    },
+    "sourceCount": 8,
+    "publisherCount": 3,
+    "publisherCounts": {
+      "asahi": 2,
+      "itmedia": 3,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 8
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "農林水産省 報道発表資料"
+  ],
+  "articles": [
+    {
+      "id": "6c23220c5c9a86f6",
+      "slug": "2026-12-10-12-6c23220c",
+      "publishedAt": "2026-12-10T11:58:04+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T11:58:04+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003903",
+              "publishedAt": "2026-12-10T11:58:04+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T11:58:04+09:00",
+          "keyPoints": [
+            "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "ef9a622333e6c223",
+      "slug": "2026-12-10-12-ef9a6223",
+      "publishedAt": "2026-12-10T11:55:51+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T11:55:51+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003901",
+              "publishedAt": "2026-12-10T11:55:51+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T11:55:51+09:00",
+          "keyPoints": [
+            "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "e5d1f970c041a198",
+      "slug": "2026-12-10-12-e5d1f970",
+      "publishedAt": "2026-12-10T11:30:00+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "英国のコーヒータイムで背中押され 調教師の道「きっとうまくいく」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T11:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "英国のコーヒータイムで背中押され 調教師の道「きっとうまくいく」",
+              "url": "https://www.asahi.com/articles/ASVD94FQDVD9PTQP00HM.html",
+              "publishedAt": "2026-12-10T11:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T11:30:00+09:00",
+          "keyPoints": [
+            "英国のコーヒータイムで背中押され 調教師の道「きっとうまくいく」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "07a737753fdae3dd",
+      "slug": "2026-12-10-12-07a73775",
+      "publishedAt": "2026-12-10T11:17:00+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "米エヌビディア フアンCEOの年間基本給1ドルに減額と公表",
+      "dek": "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。",
+      "summary": "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-10T11:17:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "米エヌビディア フアンCEOの年間基本給1ドルに減額と公表",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89395",
+              "publishedAt": "2026-12-10T11:17:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T11:17:00+09:00",
+          "keyPoints": [
+            "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "4af816c798310902",
+      "slug": "2026-12-10-12-4af816c7",
+      "publishedAt": "2026-12-10T10:34:45+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "足利事件で再審無罪、菅家利和さん死去 17年半に及ぶ拘束、80歳",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T10:34:45+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "足利事件で再審無罪、菅家利和さん死去 17年半に及ぶ拘束、80歳",
+              "url": "https://www.asahi.com/articles/ASVDB0DLDVDBUUHB001M.html",
+              "publishedAt": "2026-12-10T10:34:45+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T10:34:45+09:00",
+          "keyPoints": [
+            "足利事件で再審無罪、菅家利和さん死去 17年半に及ぶ拘束、80歳"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "9b61b4010e3079e5",
+      "slug": "2026-12-10-12-9b61b401",
+      "publishedAt": "2026-12-10T09:37:41+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T09:37:41+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003891",
+              "publishedAt": "2026-12-10T09:37:41+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T09:37:41+09:00",
+          "keyPoints": [
+            "NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "c5469f7ea8a3ed81",
+      "slug": "2026-12-10-12-c5469f7e",
+      "publishedAt": "2026-12-10T09:27:00+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "日本の探査機「みお」ヨーロッパの探査機から分離 水星観測へ",
+      "dek": "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。",
+      "summary": "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-10T09:27:00+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "日本の探査機「みお」ヨーロッパの探査機から分離 水星観測へ",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89362",
+              "publishedAt": "2026-12-10T09:27:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T09:27:00+09:00",
+          "keyPoints": [
+            "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "7c1ab35056e2e8de",
+      "slug": "2026-12-10-12-7c1ab350",
+      "publishedAt": "2026-12-10T08:46:00+09:00",
+      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
+      "title": "米 ルビオ国務長官“米中首脳会談 意見の相違を安定化させる”",
+      "dek": "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。",
+      "summary": "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+      ],
+      "body": [
+        "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+      ],
+      "sections": [
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-10T08:46:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-11T02:30:59.539892+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "米 ルビオ国務長官“米中首脳会談 意見の相違を安定化させる”",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89354",
+              "publishedAt": "2026-12-10T08:46:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T08:46:00+09:00",
+          "keyPoints": [
+            "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    }
+  ]
+}
