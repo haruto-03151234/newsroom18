@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-10T18:05:51.253002+09:00",
+  "summary": "対象時間帯の3配信元のニュースを7本に整理しました。うち重要ニュースは1本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-10-06",
+    "date": "2026-12-10",
+    "slot": "06:00",
+    "label": "朝6時版"
+  },
+  "coverage": {
+    "from": "2026-12-09T18:00:00+09:00",
+    "to": "2026-12-10T06:00:00+09:00",
+    "start": "2026-12-09T18:00:00+09:00",
+    "end": "2026-12-10T06:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月09日 18:00〜12月10日 06:00"
+  },
+  "stats": {
+    "articleCount": 7,
+    "categoryCounts": {
+      "エンタメ": 2,
+      "海外": 2,
+      "スポーツ": 1,
+      "テクノロジー": 1,
+      "国内": 1
+    },
+    "sourceCount": 8,
+    "publisherCount": 3,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 2,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 7
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "農林水産省 報道発表資料"
+  ],
+  "articles": [
+    {
+      "id": "b3437f351916a3f2",
+      "slug": "2026-12-10-06-b3437f35",
+      "publishedAt": "2026-12-09T21:00:00+09:00",
+      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
+      "title": "俳優の北村総一朗さん死去 91歳 「踊る大捜査線」など出演",
+      "dek": "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。",
+      "summary": "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。 91歳でした。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。",
+        "91歳でした。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。 91歳でした。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。",
+            "91歳でした。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-09T21:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-09T21:02:10+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-10T18:05:51.253002+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "俳優の北村総一朗さん死去、91歳 「踊る大捜査線」などに出演",
+              "url": "https://www.asahi.com/articles/ASVD93TS0VD9UCVL021M.html",
+              "publishedAt": "2026-12-09T21:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-09T21:00:00+09:00",
+          "keyPoints": [
+            "俳優の北村総一朗さん死去、91歳 「踊る大捜査線」などに出演"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        },
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "俳優の北村総一朗さん死去 91歳 「踊る大捜査線」など出演",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261209de89249",
+              "publishedAt": "2026-12-09T21:02:10+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-09T21:02:10+09:00",
+          "keyPoints": [
+            "舞台やテレビドラマなどで幅広く活躍した俳優の北村総一朗さんが先月25日、亡くなりました。91歳でした。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 2,
+      "freshSourceCount": 2,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 2,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "b9ba831a28a20a53",
+      "slug": "2026-12-10-06-b9ba831a",
+      "publishedAt": "2026-12-10T05:28:00+09:00",
+      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
+      "title": "イスラエル ネタニヤフ首相退任可能性高まる 新政権信任投票へ",
+      "dek": "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。",
+      "summary": "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-10T05:28:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-10T18:05:51.253002+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "イスラエル ネタニヤフ首相退任可能性高まる 新政権信任投票へ",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89347",
+              "publishedAt": "2026-12-10T05:28:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T05:28:00+09:00",
+          "keyPoints": [
+            "イスラエルの議会は10日、最大野党のアイゼンコット党首が率いる新政権の信任投票を行います。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "6844a0e414910d9f",
+      "slug": "2026-12-10-06-6844a0e4",
+      "publishedAt": "2026-12-10T00:21:24+09:00",
+      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
+      "title": "サッカー天皇杯 J2で唯一 横浜FCがベスト8進出 連覇狙う町田も",
+      "dek": "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。",
+      "summary": "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-10T00:21:24+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-10T18:05:51.253002+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "サッカー天皇杯 J2で唯一 横浜FCがベスト8進出 連覇狙う町田も",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261209de89317",
+              "publishedAt": "2026-12-10T00:21:24+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T00:21:24+09:00",
+          "keyPoints": [
+            "サッカーの天皇杯、全日本選手権は4回戦8試合が行われ、J2で唯一勝ち上がった横浜FCや、連覇を狙うJ1のFC町田ゼルビアなどがベスト8に進出しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "3842978f87a15893",
+      "slug": "2026-12-10-06-3842978f",
+      "publishedAt": "2026-12-09T20:21:54+09:00",
+      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
+      "title": "芝野虎丸名人「新しい波にのみこまれないよう精進」 就位式で決意",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-09T20:21:54+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-10T18:05:51.253002+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "芝野虎丸名人「新しい波にのみこまれないよう精進」 就位式で決意",
+              "url": "https://www.asahi.com/articles/ASVD93PM9VD9UCVL02YM.html",
+              "publishedAt": "2026-12-09T20:21:54+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-09T20:21:54+09:00",
+          "keyPoints": [
+            "芝野虎丸名人「新しい波にのみこまれないよう精進」 就位式で決意"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "348f0c1deecd4468",
+      "slug": "2026-12-10-06-348f0c1d",
+      "publishedAt": "2026-12-09T19:22:16+09:00",
+      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
+      "title": "全国の空港で手荷物・搭乗ゲートに障害 ANAのシステムに不具合【復旧】",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-09T19:22:16+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-10T18:05:51.253002+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "全国の空港で手荷物・搭乗ゲートに障害 ANAのシステムに不具合【復旧】",
+              "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003876",
+              "publishedAt": "2026-12-09T19:22:16+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-09T19:22:16+09:00",
+          "keyPoints": [
+            "全国の空港で手荷物・搭乗ゲートに障害 ANAのシステムに不具合【復旧】"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "823a6f3c614c2e28",
+      "slug": "2026-12-10-06-823a6f3c",
+      "publishedAt": "2026-12-09T18:06:39+09:00",
+      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
+      "title": "英国、16歳未満のSNS利用禁止へ 2027年5月から 違反企業には罰金最大37億円",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-09T18:06:39+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-10T18:05:51.253002+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "英国、16歳未満のSNS利用禁止へ 2027年5月から 違反企業には罰金最大37億円",
+              "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003879",
+              "publishedAt": "2026-12-09T18:06:39+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-09T18:06:39+09:00",
+          "keyPoints": [
+            "英国、16歳未満のSNS利用禁止へ 2027年5月から 違反企業には罰金最大37億円"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "7f92b12b27368892",
+      "slug": "2026-12-10-06-7f92b12b",
+      "publishedAt": "2026-12-09T18:00:00+09:00",
+      "updatedAt": "2026-12-10T18:05:51.253002+09:00",
+      "title": "元宝塚トップの内重のぼるさんが死去 「マル・サチ・オソノ」の1人",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-09T18:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-10T18:05:51.253002+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "元宝塚トップの内重のぼるさんが死去 「マル・サチ・オソノ」の1人",
+              "url": "https://www.asahi.com/articles/ASVD92JHHVD9UCVL02CM.html",
+              "publishedAt": "2026-12-09T18:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-09T18:00:00+09:00",
+          "keyPoints": [
+            "元宝塚トップの内重のぼるさんが死去 「マル・サチ・オソノ」の1人"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    }
+  ]
+}
