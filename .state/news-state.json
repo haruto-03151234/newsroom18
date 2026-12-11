@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-11T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-11-06",
+  "lastCompletedEnd": "2026-12-11T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-11-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -33803,7 +33803,63 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/10/2000003908"
       ]
+    },
+    {
+      "editionId": "2026-12-11-12",
+      "title": "カナダが国外情報収集体制を強化アメリカ依存脱却の一環か",
+      "publishedAt": "2026-12-11T11:35:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de89963"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-12",
+      "title": "北朝鮮キム・ヨジョン氏核保有の意志は不変米韓に反発",
+      "publishedAt": "2026-12-11T11:33:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de89964"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-12",
+      "title": "グーグルマップの悪質口コミに140万円の賠償命令投稿者特定の調査費用を全額認定",
+      "publishedAt": "2026-12-11T11:20:16+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003947"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-12",
+      "title": "metaaiエージェントmuseでadobeと連携photoshopやacrobatの機能を呼び出し可能にまずは米国で",
+      "publishedAt": "2026-12-11T11:14:25+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003946"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-12",
+      "title": "youtube書籍専用ページを開設オーディオブック市場でaudible対抗か",
+      "publishedAt": "2026-12-11T10:02:43+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003943"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-12",
+      "title": "世界遺産・仁和寺で書道を披露香寳さん新しい表現生み出したい",
+      "publishedAt": "2026-12-11T06:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD92PT0VD9PTIL009M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-12",
+      "title": "サッカーj3の下にプロ志向の新リーグ創設へ",
+      "publishedAt": "2026-12-11T04:56:22+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de89912"
+      ]
     }
   ],
-  "updatedAt": "2026-12-11T19:40:57.538855+09:00"
+  "updatedAt": "2026-12-12T03:53:50.315715+09:00"
 }

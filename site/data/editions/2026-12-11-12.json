@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-12T03:53:50.315715+09:00",
+  "summary": "対象時間帯の3配信元の主なニュースを7本に整理しました。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-11-12",
+    "date": "2026-12-11",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-11T06:00:00+09:00",
+    "to": "2026-12-11T12:00:00+09:00",
+    "start": "2026-12-11T06:00:00+09:00",
+    "end": "2026-12-11T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月11日 06:00〜12月11日 12:00"
+  },
+  "stats": {
+    "articleCount": 7,
+    "categoryCounts": {
+      "海外": 3,
+      "テクノロジー": 1,
+      "経済": 1,
+      "社会": 1,
+      "スポーツ": 1
+    },
+    "sourceCount": 7,
+    "publisherCount": 3,
+    "publisherCounts": {
+      "asahi": 1,
+      "itmedia": 3,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 7
+    },
+    "feedFailureCount": 1
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース"
+  ],
+  "articles": [
+    {
+      "id": "4d6547a5f2944d3c",
+      "slug": "2026-12-11-12-4d6547a5",
+      "publishedAt": "2026-12-11T11:35:00+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "カナダが国外情報収集体制を強化 アメリカ依存脱却の一環か",
+      "dek": "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。",
+      "summary": "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-11T11:35:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-12T03:53:50.315715+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "カナダが国外情報収集体制を強化 アメリカ依存脱却の一環か",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89963",
+              "publishedAt": "2026-12-11T11:35:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T11:35:00+09:00",
+          "keyPoints": [
+            "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "253c06774227099f",
+      "slug": "2026-12-11-12-253c0677",
+      "publishedAt": "2026-12-11T11:33:00+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "北朝鮮キム・ヨジョン氏“核保有の意志は不変” 米韓に反発",
+      "dek": "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。",
+      "summary": "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-11T11:33:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-12T03:53:50.315715+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "北朝鮮キム・ヨジョン氏“核保有の意志は不変” 米韓に反発",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89964",
+              "publishedAt": "2026-12-11T11:33:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T11:33:00+09:00",
+          "keyPoints": [
+            "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "1bec9fc5a3c85502",
+      "slug": "2026-12-11-12-1bec9fc5",
+      "publishedAt": "2026-12-11T11:20:16+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "グーグルマップの悪質口コミに140万円の賠償命令 投稿者特定の調査費用を全額認定",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T11:20:16+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-12T03:53:50.315715+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "グーグルマップの悪質口コミに140万円の賠償命令 投稿者特定の調査費用を全額認定",
+              "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003947",
+              "publishedAt": "2026-12-11T11:20:16+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T11:20:16+09:00",
+          "keyPoints": [
+            "グーグルマップの悪質口コミに140万円の賠償命令 投稿者特定の調査費用を全額認定"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "e64735027006ce68",
+      "slug": "2026-12-11-12-e6473502",
+      "publishedAt": "2026-12-11T11:14:25+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T11:14:25+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-12T03:53:50.315715+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+              "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946",
+              "publishedAt": "2026-12-11T11:14:25+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T11:14:25+09:00",
+          "keyPoints": [
+            "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "b6a7e9b6a02ab777",
+      "slug": "2026-12-11-12-b6a7e9b6",
+      "publishedAt": "2026-12-11T10:02:43+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "YouTube、書籍専用ページを開設 オーディオブック市場でAudible対抗か",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T10:02:43+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-12T03:53:50.315715+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "YouTube、書籍専用ページを開設 オーディオブック市場でAudible対抗か",
+              "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003943",
+              "publishedAt": "2026-12-11T10:02:43+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T10:02:43+09:00",
+          "keyPoints": [
+            "YouTube、書籍専用ページを開設 オーディオブック市場でAudible対抗か"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "b3148daec0f5e4db",
+      "slug": "2026-12-11-12-b3148dae",
+      "publishedAt": "2026-12-11T06:00:00+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "世界遺産・仁和寺で書道を披露 香寳さん「新しい表現生み出したい」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T06:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-12T03:53:50.315715+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "世界遺産・仁和寺で書道を披露 香寳さん「新しい表現生み出したい」",
+              "url": "https://www.asahi.com/articles/ASVD92PT0VD9PTIL009M.html",
+              "publishedAt": "2026-12-11T06:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T06:00:00+09:00",
+          "keyPoints": [
+            "世界遺産・仁和寺で書道を披露 香寳さん「新しい表現生み出したい」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "66688313704d06d4",
+      "slug": "2026-12-11-12-66688313",
+      "publishedAt": "2026-12-11T04:56:22+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "サッカー J3の下に「プロ志向」の新リーグ創設へ",
+      "dek": "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。",
+      "summary": "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-11T04:56:22+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-12T03:53:50.315715+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "サッカー J3の下に「プロ志向」の新リーグ創設へ",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89912",
+              "publishedAt": "2026-12-11T04:56:22+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T04:56:22+09:00",
+          "keyPoints": [
+            "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    }
+  ]
+}

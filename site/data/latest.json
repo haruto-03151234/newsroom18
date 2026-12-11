@@ -5,41 +5,41 @@
     "tagline": "事実をつなぎ、背景まで伝える。",
     "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
   },
-  "generatedAt": "2026-12-11T19:40:57.538855+09:00",
-  "summary": "対象時間帯の3配信元の主なニュースを8本に整理しました。",
+  "generatedAt": "2026-12-12T03:53:50.315715+09:00",
+  "summary": "対象時間帯の3配信元の主なニュースを7本に整理しました。",
   "generationMode": "structured",
   "edition": {
-    "id": "2026-12-11-06",
+    "id": "2026-12-11-12",
     "date": "2026-12-11",
-    "slot": "06:00",
-    "label": "朝6時版"
+    "slot": "12:00",
+    "label": "昼12時版"
   },
   "coverage": {
-    "from": "2026-12-10T18:00:00+09:00",
-    "to": "2026-12-11T06:00:00+09:00",
-    "start": "2026-12-10T18:00:00+09:00",
-    "end": "2026-12-11T06:00:00+09:00",
+    "from": "2026-12-11T06:00:00+09:00",
+    "to": "2026-12-11T12:00:00+09:00",
+    "start": "2026-12-11T06:00:00+09:00",
+    "end": "2026-12-11T12:00:00+09:00",
     "timezone": "Asia/Tokyo",
-    "label": "12月10日 18:00〜12月11日 06:00"
+    "label": "12月11日 06:00〜12月11日 12:00"
   },
   "stats": {
-    "articleCount": 8,
+    "articleCount": 7,
     "categoryCounts": {
-      "スポーツ": 3,
-      "海外": 1,
+      "海外": 3,
+      "テクノロジー": 1,
       "経済": 1,
-      "科学": 1,
-      "テクノロジー": 2
+      "社会": 1,
+      "スポーツ": 1
     },
-    "sourceCount": 8,
+    "sourceCount": 7,
     "publisherCount": 3,
     "publisherCounts": {
-      "asahi": 3,
-      "itmedia": 2,
+      "asahi": 1,
+      "itmedia": 3,
       "nhk": 3
     },
     "articleTypeCounts": {
-      "brief": 8
+      "brief": 7
     },
     "feedFailureCount": 1
   },
@@ -48,104 +48,42 @@
   ],
   "articles": [
     {
-      "id": "66f11093c9b4892b",
-      "slug": "2026-12-11-06-66f11093",
-      "publishedAt": "2026-12-11T05:30:00+09:00",
-      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
-      "title": "ダンスで広げた表現の翼 島田麻央、GPファイナルSP世界歴代3位",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-11T05:30:00+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
-        },
-        {
-          "at": "2026-12-11T19:40:57.538855+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "スポーツ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
-          "links": [
-            {
-              "title": "ダンスで広げた表現の翼 島田麻央、GPファイナルSP世界歴代3位",
-              "url": "https://www.asahi.com/articles/ASVDB4SQLVDBSFVU248M.html",
-              "publishedAt": "2026-12-11T05:30:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-11T05:30:00+09:00",
-          "keyPoints": [
-            "ダンスで広げた表現の翼 島田麻央、GPファイナルSP世界歴代3位"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "スポーツ"
-      ]
-    },
-    {
-      "id": "9cfca57762b98b4e",
-      "slug": "2026-12-11-06-9cfca577",
-      "publishedAt": "2026-12-11T05:19:00+09:00",
-      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
-      "title": "プーチン大統領 侵攻5年を前にウクライナ東部州掌握に自信示す",
-      "dek": "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。",
-      "summary": "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。",
+      "id": "4d6547a5f2944d3c",
+      "slug": "2026-12-11-12-4d6547a5",
+      "publishedAt": "2026-12-11T11:35:00+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "カナダが国外情報収集体制を強化 アメリカ依存脱却の一環か",
+      "dek": "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。",
+      "summary": "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
       "eventKeys": [],
       "facts": [
-        "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。"
+        "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。"
       ],
       "impactPoints": [],
       "background": "",
       "watchPoints": [],
       "body": [
-        "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。"
+        "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。"
       ],
       "sections": [
         {
           "heading": "確認できた事実",
           "paragraphs": [
-            "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。"
+            "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-11T05:19:00+09:00",
+          "at": "2026-12-11T11:35:00+09:00",
           "text": "NHK ONE 国際の公開情報を確認",
           "source": "NHK ONE 国際"
         },
         {
-          "at": "2026-12-11T19:40:57.538855+09:00",
+          "at": "2026-12-12T03:53:50.315715+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -158,16 +96,16 @@
           "publisherId": "nhk",
           "links": [
             {
-              "title": "プーチン大統領 侵攻5年を前にウクライナ東部州掌握に自信示す",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89914",
-              "publishedAt": "2026-12-11T05:19:00+09:00",
+              "title": "カナダが国外情報収集体制を強化 アメリカ依存脱却の一環か",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89963",
+              "publishedAt": "2026-12-11T11:35:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-11T05:19:00+09:00",
+          "publishedAt": "2026-12-11T11:35:00+09:00",
           "keyPoints": [
-            "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。"
+            "カナダのカーニー首相は安全保障上の脅威に備えて国外での諜報活動を大幅に強化すると明らかにしました。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -183,13 +121,86 @@
       ]
     },
     {
-      "id": "5ba7517f0555bded",
-      "slug": "2026-12-11-06-5ba7517f",
-      "publishedAt": "2026-12-11T01:43:00+09:00",
-      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
-      "title": "全国銀行協会 約8000人分の借入額の情報が漏えいのおそれ",
-      "dek": "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。",
-      "summary": "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。",
+      "id": "253c06774227099f",
+      "slug": "2026-12-11-12-253c0677",
+      "publishedAt": "2026-12-11T11:33:00+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "北朝鮮キム・ヨジョン氏“核保有の意志は不変” 米韓に反発",
+      "dek": "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。",
+      "summary": "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-11T11:33:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-12T03:53:50.315715+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "北朝鮮キム・ヨジョン氏“核保有の意志は不変” 米韓に反発",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89964",
+              "publishedAt": "2026-12-11T11:33:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T11:33:00+09:00",
+          "keyPoints": [
+            "アメリカと韓国は今週開いた会合で北朝鮮の非核化を共同の目標とする立場を確認し、これに対して北朝鮮は、キム・ジョンウン総書記の妹のキム・ヨジョン氏が「一方的で非現実的だ」とする談話を出すなど、反発してい…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "1bec9fc5a3c85502",
+      "slug": "2026-12-11-12-1bec9fc5",
+      "publishedAt": "2026-12-11T11:20:16+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "グーグルマップの悪質口コミに140万円の賠償命令 投稿者特定の調査費用を全額認定",
+      "dek": "",
+      "summary": "",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
@@ -197,28 +208,141 @@
       "facts": [],
       "impactPoints": [],
       "background": "",
-      "watchPoints": [
-        "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。"
-      ],
-      "body": [
-        "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。"
-      ],
-      "sections": [
-        {
-          "heading": "次に注目",
-          "paragraphs": [
-            "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。"
-          ]
-        }
-      ],
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
       "updates": [
         {
-          "at": "2026-12-11T01:43:00+09:00",
-          "text": "NHK ONE 科学・文化の公開情報を確認",
-          "source": "NHK ONE 科学・文化"
+          "at": "2026-12-11T11:20:16+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
         },
         {
-          "at": "2026-12-11T19:40:57.538855+09:00",
+          "at": "2026-12-12T03:53:50.315715+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "グーグルマップの悪質口コミに140万円の賠償命令 投稿者特定の調査費用を全額認定",
+              "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003947",
+              "publishedAt": "2026-12-11T11:20:16+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T11:20:16+09:00",
+          "keyPoints": [
+            "グーグルマップの悪質口コミに140万円の賠償命令 投稿者特定の調査費用を全額認定"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "e64735027006ce68",
+      "slug": "2026-12-11-12-e6473502",
+      "publishedAt": "2026-12-11T11:14:25+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T11:14:25+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-12T03:53:50.315715+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+              "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946",
+              "publishedAt": "2026-12-11T11:14:25+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T11:14:25+09:00",
+          "keyPoints": [
+            "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "b6a7e9b6a02ab777",
+      "slug": "2026-12-11-12-b6a7e9b6",
+      "publishedAt": "2026-12-11T10:02:43+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "YouTube、書籍専用ページを開設 オーディオブック市場でAudible対抗か",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T10:02:43+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-12T03:53:50.315715+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -227,20 +351,20 @@
       "importance": 3,
       "sources": [
         {
-          "name": "NHK ONE 科学・文化",
-          "publisherId": "nhk",
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
           "links": [
             {
-              "title": "全国銀行協会 約8000人分の借入額の情報が漏えいのおそれ",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89901",
-              "publishedAt": "2026-12-11T01:43:00+09:00",
+              "title": "YouTube、書籍専用ページを開設 オーディオブック市場でAudible対抗か",
+              "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003943",
+              "publishedAt": "2026-12-11T10:02:43+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-11T01:43:00+09:00",
+          "publishedAt": "2026-12-11T10:02:43+09:00",
           "keyPoints": [
-            "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。"
+            "YouTube、書籍専用ページを開設 オーディオブック市場でAudible対抗か"
           ],
           "type": "報道",
           "isPrimary": false
@@ -256,188 +380,126 @@
       ]
     },
     {
-      "id": "f3b5cfd5a31abebc",
-      "slug": "2026-12-11-06-f3b5cfd5",
-      "publishedAt": "2026-12-11T01:21:00+09:00",
-      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
-      "title": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性",
-      "dek": "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。",
-      "summary": "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。",
+      "id": "b3148daec0f5e4db",
+      "slug": "2026-12-11-12-b3148dae",
+      "publishedAt": "2026-12-11T06:00:00+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "世界遺産・仁和寺で書道を披露 香寳さん「新しい表現生み出したい」",
+      "dek": "",
+      "summary": "",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
       "eventKeys": [],
       "facts": [],
-      "impactPoints": [
-        "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。"
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T06:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-12T03:53:50.315715+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
       ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "世界遺産・仁和寺で書道を披露 香寳さん「新しい表現生み出したい」",
+              "url": "https://www.asahi.com/articles/ASVD92PT0VD9PTIL009M.html",
+              "publishedAt": "2026-12-11T06:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T06:00:00+09:00",
+          "keyPoints": [
+            "世界遺産・仁和寺で書道を披露 香寳さん「新しい表現生み出したい」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "66688313704d06d4",
+      "slug": "2026-12-11-12-66688313",
+      "publishedAt": "2026-12-11T04:56:22+09:00",
+      "updatedAt": "2026-12-12T03:53:50.315715+09:00",
+      "title": "サッカー J3の下に「プロ志向」の新リーグ創設へ",
+      "dek": "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。",
+      "summary": "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。"
+      ],
+      "impactPoints": [],
       "background": "",
       "watchPoints": [],
       "body": [
-        "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。"
+        "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。"
       ],
       "sections": [
         {
-          "heading": "影響・対象地域",
+          "heading": "確認できた事実",
           "paragraphs": [
-            "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。"
+            "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-11T01:21:00+09:00",
-          "text": "NHK ONE 科学・文化の公開情報を確認",
-          "source": "NHK ONE 科学・文化"
+          "at": "2026-12-11T04:56:22+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
         },
         {
-          "at": "2026-12-11T19:40:57.538855+09:00",
+          "at": "2026-12-12T03:53:50.315715+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
-      "category": "科学",
+      "category": "スポーツ",
       "importance": 3,
       "sources": [
         {
-          "name": "NHK ONE 科学・文化",
+          "name": "NHK ONE スポーツ",
           "publisherId": "nhk",
           "links": [
             {
-              "title": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89902",
-              "publishedAt": "2026-12-11T01:21:00+09:00",
+              "title": "サッカー J3の下に「プロ志向」の新リーグ創設へ",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89912",
+              "publishedAt": "2026-12-11T04:56:22+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-11T01:21:00+09:00",
+          "publishedAt": "2026-12-11T04:56:22+09:00",
           "keyPoints": [
-            "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "科学"
-      ]
-    },
-    {
-      "id": "98d576da2d72eac9",
-      "slug": "2026-12-11-06-98d576da",
-      "publishedAt": "2026-12-10T21:07:34+09:00",
-      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
-      "title": "200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-10T21:07:34+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-11T19:40:57.538855+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "テクノロジー",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
-          "links": [
-            {
-              "title": "200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた",
-              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003934",
-              "publishedAt": "2026-12-10T21:07:34+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-10T21:07:34+09:00",
-          "keyPoints": [
-            "200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "id": "5b0d100ad5f0a186",
-      "slug": "2026-12-11-06-5b0d100a",
-      "publishedAt": "2026-12-10T20:41:31+09:00",
-      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
-      "title": "箱根駅伝後に退任へ 青学大・原晋監督が整えた「ヒト・モノ・カネ」",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-10T20:41:31+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
-        },
-        {
-          "at": "2026-12-11T19:40:57.538855+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "スポーツ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
-          "links": [
-            {
-              "title": "箱根駅伝後に退任へ 青学大・原晋監督が整えた「ヒト・モノ・カネ」",
-              "url": "https://www.asahi.com/articles/ASVDB3RKKVDBUTQP01WM.html",
-              "publishedAt": "2026-12-10T20:41:31+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-10T20:41:31+09:00",
-          "keyPoints": [
-            "箱根駅伝後に退任へ 青学大・原晋監督が整えた「ヒト・モノ・カネ」"
+            "日本サッカー協会は、J3の下にJリーグ昇格を目指すアマチュアクラブのみが参加する新リーグを創設し、再来年からスタートすることを決めました。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -450,130 +512,6 @@
       "publisherCount": 1,
       "tags": [
         "スポーツ"
-      ]
-    },
-    {
-      "id": "f180b0352f545f74",
-      "slug": "2026-12-11-06-f180b035",
-      "publishedAt": "2026-12-10T19:13:30+09:00",
-      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
-      "title": "菊池雄星が熱弁した日米の違い 野球振興へ、王貞治代表の「球心会」",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-10T19:13:30+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
-        },
-        {
-          "at": "2026-12-11T19:40:57.538855+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "スポーツ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
-          "links": [
-            {
-              "title": "菊池雄星が熱弁した日米の違い 野球振興へ、王貞治代表の「球心会」",
-              "url": "https://www.asahi.com/articles/ASVDB32RNVDBUTQP001M.html",
-              "publishedAt": "2026-12-10T19:13:30+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-10T19:13:30+09:00",
-          "keyPoints": [
-            "菊池雄星が熱弁した日米の違い 野球振興へ、王貞治代表の「球心会」"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "スポーツ"
-      ]
-    },
-    {
-      "id": "fb8e25a5c4d54609",
-      "slug": "2026-12-11-06-fb8e25a5",
-      "publishedAt": "2026-12-10T18:00:00+09:00",
-      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
-      "title": "電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！ ？ 開発の狙いは",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-10T18:00:00+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-11T19:40:57.538855+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "テクノロジー",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
-          "links": [
-            {
-              "title": "電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！？ 開発の狙いは",
-              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003908",
-              "publishedAt": "2026-12-10T18:00:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-10T18:00:00+09:00",
-          "keyPoints": [
-            "電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！ ？ 開発の狙いは"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "テクノロジー"
       ]
     }
   ]
