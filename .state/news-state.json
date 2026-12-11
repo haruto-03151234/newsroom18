@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-10T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-10-18",
+  "lastCompletedEnd": "2026-12-11T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-11-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -33739,7 +33739,71 @@
       "urls": [
         "https://mainichi.jp/articles/20261210/dde/018/200/010000c"
       ]
+    },
+    {
+      "editionId": "2026-12-11-06",
+      "title": "ダンスで広げた表現の翼島田麻央gpファイナルsp世界歴代3位",
+      "publishedAt": "2026-12-11T05:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDB4SQLVDBSFVU248M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-06",
+      "title": "プーチン大統領侵攻5年を前にウクライナ東部州掌握に自信示す",
+      "publishedAt": "2026-12-11T05:19:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de89914"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-06",
+      "title": "全国銀行協会約8000人分の借入額の情報が漏えいのおそれ",
+      "publishedAt": "2026-12-11T01:43:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89901"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-06",
+      "title": "楽天証券karte不正アクセスで156万件余の情報漏えいの可能性",
+      "publishedAt": "2026-12-11T01:21:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89902"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-06",
+      "title": "200人超のai上司導入で部下の働き方はどう変わった見えてきたメリットと限界nttドコモビジネスに狙いを聞いた",
+      "publishedAt": "2026-12-10T21:07:34+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/10/2000003934"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-06",
+      "title": "箱根駅伝後に退任へ青学大・原晋監督が整えたヒト・モノ・カネ",
+      "publishedAt": "2026-12-10T20:41:31+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDB3RKKVDBUTQP01WM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-06",
+      "title": "菊池雄星が熱弁した日米の違い野球振興へ王貞治代表の球心会",
+      "publishedAt": "2026-12-10T19:13:30+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDB32RNVDBUTQP001M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-06",
+      "title": "電池もモーターもなしで動く電通大の謎ロボットその動力はカイワレダイコン開発の狙いは",
+      "publishedAt": "2026-12-10T18:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/10/2000003908"
+      ]
     }
   ],
-  "updatedAt": "2026-12-11T11:18:15.278658+09:00"
+  "updatedAt": "2026-12-11T19:40:57.538855+09:00"
 }

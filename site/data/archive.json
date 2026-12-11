@@ -1,7 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+  "updatedAt": "2026-12-11T19:40:57.538855+09:00",
   "editions": [
+    {
+      "id": "2026-12-11-06",
+      "path": "data/editions/2026-12-11-06.json",
+      "dataUrl": "data/editions/2026-12-11-06.json",
+      "generatedAt": "2026-12-11T19:40:57.538855+09:00",
+      "date": "2026-12-11",
+      "time": "06:00",
+      "label": "朝6時版",
+      "coverageLabel": "12月10日 18:00〜12月11日 06:00",
+      "headline": "ダンスで広げた表現の翼 島田麻央、GPファイナルSP世界歴代3位",
+      "articleCount": 8,
+      "categories": {
+        "スポーツ": 3,
+        "海外": 1,
+        "経済": 1,
+        "科学": 1,
+        "テクノロジー": 2
+      }
+    },
     {
       "id": "2026-12-10-18",
       "path": "data/editions/2026-12-10-18.json",

@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-11T19:40:57.538855+09:00",
+  "summary": "対象時間帯の3配信元の主なニュースを8本に整理しました。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-11-06",
+    "date": "2026-12-11",
+    "slot": "06:00",
+    "label": "朝6時版"
+  },
+  "coverage": {
+    "from": "2026-12-10T18:00:00+09:00",
+    "to": "2026-12-11T06:00:00+09:00",
+    "start": "2026-12-10T18:00:00+09:00",
+    "end": "2026-12-11T06:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月10日 18:00〜12月11日 06:00"
+  },
+  "stats": {
+    "articleCount": 8,
+    "categoryCounts": {
+      "スポーツ": 3,
+      "海外": 1,
+      "経済": 1,
+      "科学": 1,
+      "テクノロジー": 2
+    },
+    "sourceCount": 8,
+    "publisherCount": 3,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 2,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 8
+    },
+    "feedFailureCount": 1
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース"
+  ],
+  "articles": [
+    {
+      "id": "66f11093c9b4892b",
+      "slug": "2026-12-11-06-66f11093",
+      "publishedAt": "2026-12-11T05:30:00+09:00",
+      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
+      "title": "ダンスで広げた表現の翼 島田麻央、GPファイナルSP世界歴代3位",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T05:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-11T19:40:57.538855+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "ダンスで広げた表現の翼 島田麻央、GPファイナルSP世界歴代3位",
+              "url": "https://www.asahi.com/articles/ASVDB4SQLVDBSFVU248M.html",
+              "publishedAt": "2026-12-11T05:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T05:30:00+09:00",
+          "keyPoints": [
+            "ダンスで広げた表現の翼 島田麻央、GPファイナルSP世界歴代3位"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "9cfca57762b98b4e",
+      "slug": "2026-12-11-06-9cfca577",
+      "publishedAt": "2026-12-11T05:19:00+09:00",
+      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
+      "title": "プーチン大統領 侵攻5年を前にウクライナ東部州掌握に自信示す",
+      "dek": "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。",
+      "summary": "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-11T05:19:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-11T19:40:57.538855+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "プーチン大統領 侵攻5年を前にウクライナ東部州掌握に自信示す",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89914",
+              "publishedAt": "2026-12-11T05:19:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T05:19:00+09:00",
+          "keyPoints": [
+            "ロシアのプーチン大統領は、年末恒例のイベントでウクライナ東部ドネツク州の全域の掌握に自信を示し、侵攻が長期化する中、国民の不安を解消したいねらいもあるとみられます。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "5ba7517f0555bded",
+      "slug": "2026-12-11-06-5ba7517f",
+      "publishedAt": "2026-12-11T01:43:00+09:00",
+      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
+      "title": "全国銀行協会 約8000人分の借入額の情報が漏えいのおそれ",
+      "dek": "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。",
+      "summary": "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。"
+      ],
+      "body": [
+        "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。"
+      ],
+      "sections": [
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-11T01:43:00+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-11T19:40:57.538855+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "全国銀行協会 約8000人分の借入額の情報が漏えいのおそれ",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89901",
+              "publishedAt": "2026-12-11T01:43:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T01:43:00+09:00",
+          "keyPoints": [
+            "全国銀行協会は運営するシステムに不正アクセスを受け、およそ8000人分のローンなどの借入額の情報を含むおよそ12万4000人分の個人情報が漏えいしたおそれがあると発表しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "f3b5cfd5a31abebc",
+      "slug": "2026-12-11-06-f3b5cfd5",
+      "publishedAt": "2026-12-11T01:21:00+09:00",
+      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
+      "title": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性",
+      "dek": "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。",
+      "summary": "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [
+        "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。"
+      ],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。"
+      ],
+      "sections": [
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-11T01:21:00+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-11T19:40:57.538855+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89902",
+              "publishedAt": "2026-12-11T01:21:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T01:21:00+09:00",
+          "keyPoints": [
+            "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "98d576da2d72eac9",
+      "slug": "2026-12-11-06-98d576da",
+      "publishedAt": "2026-12-10T21:07:34+09:00",
+      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
+      "title": "200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T21:07:34+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-11T19:40:57.538855+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003934",
+              "publishedAt": "2026-12-10T21:07:34+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T21:07:34+09:00",
+          "keyPoints": [
+            "200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "5b0d100ad5f0a186",
+      "slug": "2026-12-11-06-5b0d100a",
+      "publishedAt": "2026-12-10T20:41:31+09:00",
+      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
+      "title": "箱根駅伝後に退任へ 青学大・原晋監督が整えた「ヒト・モノ・カネ」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T20:41:31+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-11T19:40:57.538855+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "箱根駅伝後に退任へ 青学大・原晋監督が整えた「ヒト・モノ・カネ」",
+              "url": "https://www.asahi.com/articles/ASVDB3RKKVDBUTQP01WM.html",
+              "publishedAt": "2026-12-10T20:41:31+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T20:41:31+09:00",
+          "keyPoints": [
+            "箱根駅伝後に退任へ 青学大・原晋監督が整えた「ヒト・モノ・カネ」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "f180b0352f545f74",
+      "slug": "2026-12-11-06-f180b035",
+      "publishedAt": "2026-12-10T19:13:30+09:00",
+      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
+      "title": "菊池雄星が熱弁した日米の違い 野球振興へ、王貞治代表の「球心会」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T19:13:30+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-11T19:40:57.538855+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "菊池雄星が熱弁した日米の違い 野球振興へ、王貞治代表の「球心会」",
+              "url": "https://www.asahi.com/articles/ASVDB32RNVDBUTQP001M.html",
+              "publishedAt": "2026-12-10T19:13:30+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T19:13:30+09:00",
+          "keyPoints": [
+            "菊池雄星が熱弁した日米の違い 野球振興へ、王貞治代表の「球心会」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "fb8e25a5c4d54609",
+      "slug": "2026-12-11-06-fb8e25a5",
+      "publishedAt": "2026-12-10T18:00:00+09:00",
+      "updatedAt": "2026-12-11T19:40:57.538855+09:00",
+      "title": "電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！ ？ 開発の狙いは",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T18:00:00+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-11T19:40:57.538855+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！？ 開発の狙いは",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003908",
+              "publishedAt": "2026-12-10T18:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T18:00:00+09:00",
+          "keyPoints": [
+            "電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！ ？ 開発の狙いは"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    }
+  ]
+}
