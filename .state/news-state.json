@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-10T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-10-12",
+  "lastCompletedEnd": "2026-12-10T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-10-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -33643,7 +33643,103 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261210de89354"
       ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "東京都気象解説情報落雷・突風",
+      "publishedAt": "2026-12-10T16:33:06+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261210073307_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "女子ゴルフ桑木志帆来季アメリカツアー本格参戦へ抱負",
+      "publishedAt": "2026-12-10T17:56:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89714"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "luup私は飲酒運転してませんラッピングのキックボード展開年末にかけ注意喚起夜は光る",
+      "publishedAt": "2026-12-10T17:49:30+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/10/2000003927"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "小島和哉馬車馬のように投げる思い出の甲子園での奮投誓う",
+      "publishedAt": "2026-12-10T17:17:18+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDB2PSKVDBPTQP006M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "学研の共通idに不正アクセス未成年含む最大262万件の個人情報漏えい",
+      "publishedAt": "2026-12-10T17:00:03+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/10/2000003926"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "青学大の原晋監督が来年の箱根駅伝で退任へ自ら表明最後の指揮",
+      "publishedAt": "2026-12-10T16:34:21+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDB2FCWVDBUTQP018M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "緊急メンテ中のウマ娘グラブルなどawsに移行へ約2週間で再開目指す",
+      "publishedAt": "2026-12-10T16:14:22+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/10/2000003921"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "セ盗塁王ヤクルト岩田幸宏推定倍増で更改来年は50盗塁",
+      "publishedAt": "2026-12-10T15:21:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89558"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "渡辺淳一作品を映画化月がみている娘が描く男女の機微",
+      "publishedAt": "2026-12-10T14:28:13+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261210/dde/041/200/018000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "きょうのおはbiz12月10日木frb会合結果ポイントは",
+      "publishedAt": "2026-12-10T14:12:24+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89371"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "評演劇青年座黎明の羽根研究者の葛藤にリアル評・濱田元子",
+      "publishedAt": "2026-12-10T13:56:13+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261210/dde/018/200/008000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-10-18",
+      "title": "初の舞台化藤子・f・不二雄原作ミノタウロスの皿出演加藤清史郎発見と学び楽しみきる",
+      "publishedAt": "2026-12-10T13:54:49+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261210/dde/018/200/010000c"
+      ]
     }
   ],
-  "updatedAt": "2026-12-11T02:30:59.539892+09:00"
+  "updatedAt": "2026-12-11T11:18:15.278658+09:00"
 }

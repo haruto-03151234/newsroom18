@@ -5,42 +5,44 @@
     "tagline": "事実をつなぎ、背景まで伝える。",
     "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
   },
-  "generatedAt": "2026-12-11T02:30:59.539892+09:00",
-  "summary": "対象時間帯の3配信元の主なニュースを8本に整理しました。",
+  "generatedAt": "2026-12-11T11:18:15.278658+09:00",
+  "summary": "対象時間帯の5配信元のニュースを12本に整理しました。うち重要ニュースは1本です。",
   "generationMode": "structured",
   "edition": {
-    "id": "2026-12-10-12",
+    "id": "2026-12-10-18",
     "date": "2026-12-10",
-    "slot": "12:00",
-    "label": "昼12時版"
+    "slot": "18:00",
+    "label": "夕方6時版"
   },
   "coverage": {
-    "from": "2026-12-10T06:00:00+09:00",
-    "to": "2026-12-10T12:00:00+09:00",
-    "start": "2026-12-10T06:00:00+09:00",
-    "end": "2026-12-10T12:00:00+09:00",
+    "from": "2026-12-10T12:00:00+09:00",
+    "to": "2026-12-10T18:00:00+09:00",
+    "start": "2026-12-10T12:00:00+09:00",
+    "end": "2026-12-10T18:00:00+09:00",
     "timezone": "Asia/Tokyo",
-    "label": "12月10日 06:00〜12月10日 12:00"
+    "label": "12月10日 12:00〜12月10日 18:00"
   },
   "stats": {
-    "articleCount": 8,
+    "articleCount": 12,
     "categoryCounts": {
-      "テクノロジー": 2,
-      "スポーツ": 1,
-      "海外": 2,
-      "社会": 1,
-      "経済": 1,
-      "科学": 1
+      "国内": 1,
+      "スポーツ": 4,
+      "テクノロジー": 3,
+      "エンタメ": 3,
+      "海外": 1
     },
-    "sourceCount": 8,
-    "publisherCount": 3,
+    "sourceCount": 12,
+    "publisherCount": 5,
     "publisherCounts": {
       "asahi": 2,
       "itmedia": 3,
+      "jma": 1,
+      "mainichi": 3,
       "nhk": 3
     },
     "articleTypeCounts": {
-      "brief": 8
+      "feature": 1,
+      "brief": 11
     },
     "feedFailureCount": 2
   },
@@ -50,56 +52,98 @@
   ],
   "articles": [
     {
-      "id": "6c23220c5c9a86f6",
-      "slug": "2026-12-10-12-6c23220c",
-      "publishedAt": "2026-12-10T11:58:04+09:00",
-      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
-      "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
-      "dek": "",
-      "summary": "",
+      "id": "577d76439340b5b1",
+      "slug": "2026-12-10-18-577d7643",
+      "publishedAt": "2026-12-10T16:33:06+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "東京都気象解説情報（落雷・突風）",
+      "dek": "12月10日 16:33更新。伊豆諸島南部では、10日夜のはじめ頃から11日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+      "summary": "伊豆諸島南部では、10日夜のはじめ頃から11日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 前線が南西諸島から日本の南を通り、日本の東にのびています。10日夜までに日本の南の前線上に低気圧が発生し、11日はじめにかけて伊豆諸島付近を通過する見込みです。",
       "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "東京都気象解説情報落雷突風"
+      ],
+      "facts": [
+        "[気象概況] 前線が南西諸島から日本の南を通り、日本の東にのびています。",
+        "前線や低気圧に向かって暖かく湿った空気が流れ込むため、伊豆諸島南部では10日夜のはじめ頃から11日朝にかけて、大気の状態が非常に不安定となるでしょう。",
+        "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど安全確保に努めてください。"
+      ],
+      "impactPoints": [
+        "伊豆諸島南部では、10日夜のはじめ頃から11日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "[防災事項] 伊豆諸島南部では、10日夜のはじめ頃から11日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "「東京都気象解説情報(落雷・突風)」は、本号限りです。"
+      ],
       "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
+      "watchPoints": [
+        "10日夜までに日本の南の前線上に低気圧が発生し、11日はじめにかけて伊豆諸島付近を通過する見込みです。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。"
+      ],
+      "body": [
+        "伊豆諸島南部では、10日夜のはじめ頃から11日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 前線が南西諸島から日本の南を通り、日本の東にのびています。10日夜までに日本の南の前線上に低気圧が発生し、11日はじめにかけて伊豆諸島付近を通過する見込みです。",
+        "[防災事項] 伊豆諸島南部では、10日夜のはじめ頃から11日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "「東京都気象解説情報(落雷・突風)」は、本号限りです。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。"
+      ],
+      "sections": [
         {
-          "at": "2026-12-10T11:58:04+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "[気象概況] 前線が南西諸島から日本の南を通り、日本の東にのびています。",
+            "前線や低気圧に向かって暖かく湿った空気が流れ込むため、伊豆諸島南部では10日夜のはじめ頃から11日朝にかけて、大気の状態が非常に不安定となるでしょう。",
+            "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど安全確保に努めてください。"
+          ]
         },
         {
-          "at": "2026-12-11T02:30:59.539892+09:00",
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "伊豆諸島南部では、10日夜のはじめ頃から11日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "[防災事項] 伊豆諸島南部では、10日夜のはじめ頃から11日朝にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "「東京都気象解説情報(落雷・突風)」は、本号限りです。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "10日夜までに日本の南の前線上に低気圧が発生し、11日はじめにかけて伊豆諸島付近を通過する見込みです。",
+            "[補足事項] 今後発表する防災気象情報に留意してください。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-10T16:33:06+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-11T11:18:15.278658+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
-      "category": "テクノロジー",
-      "importance": 3,
+      "category": "国内",
+      "importance": 5,
       "sources": [
         {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
           "links": [
             {
-              "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
-              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003903",
-              "publishedAt": "2026-12-10T11:58:04+09:00",
+              "title": "東京都気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261210073307_0_VPFJ50_130000.xml",
+              "publishedAt": "2026-12-10T16:33:06+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-10T11:58:04+09:00",
+          "publishedAt": "2026-12-10T16:33:06+09:00",
           "keyPoints": [
-            "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」"
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
           ],
-          "type": "報道",
-          "isPrimary": false
+          "type": "一次情報",
+          "isPrimary": true
         }
       ],
       "sourceCount": 1,
@@ -108,97 +152,46 @@
       "continuationOrigins": [],
       "publisherCount": 1,
       "tags": [
-        "テクノロジー"
+        "国内"
       ]
     },
     {
-      "id": "ef9a622333e6c223",
-      "slug": "2026-12-10-12-ef9a6223",
-      "publishedAt": "2026-12-10T11:55:51+09:00",
-      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
-      "title": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
-      "dek": "",
-      "summary": "",
+      "id": "21f14fc49cdadf1d",
+      "slug": "2026-12-10-18-21f14fc4",
+      "publishedAt": "2026-12-10T17:56:00+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "女子ゴルフ 桑木志帆 来季アメリカツアー本格参戦へ抱負",
+      "dek": "今シーズン、女子ゴルフの国内ツアーで初めての年間女王に輝き、海外メジャー大会の全英女子オープンで優勝した桑木志帆選手が会見し、「日本の皆さんに勇気や希望を与えるプレーをして優勝を目指したい」と来シーズ…。",
+      "summary": "今シーズン、女子ゴルフの国内ツアーで初めての年間女王に輝き、海外メジャー大会の全英女子オープンで優勝した桑木志帆選手が会見し、「日本の皆さんに勇気や希望を与えるプレーをして優勝を目指したい」と来シーズ…。",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
       "eventKeys": [],
-      "facts": [],
+      "facts": [
+        "今シーズン、女子ゴルフの国内ツアーで初めての年間女王に輝き、海外メジャー大会の全英女子オープンで優勝した桑木志帆選手が会見し、「日本の皆さんに勇気や希望を与えるプレーをして優勝を目指したい」と来シーズ…。"
+      ],
       "impactPoints": [],
       "background": "",
       "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
+      "body": [
+        "今シーズン、女子ゴルフの国内ツアーで初めての年間女王に輝き、海外メジャー大会の全英女子オープンで優勝した桑木志帆選手が会見し、「日本の皆さんに勇気や希望を与えるプレーをして優勝を目指したい」と来シーズ…。"
+      ],
+      "sections": [
         {
-          "at": "2026-12-10T11:55:51+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-11T02:30:59.539892+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "今シーズン、女子ゴルフの国内ツアーで初めての年間女王に輝き、海外メジャー大会の全英女子オープンで優勝した桑木志帆選手が会見し、「日本の皆さんに勇気や希望を与えるプレーをして優勝を目指したい」と来シーズ…。"
+          ]
         }
       ],
-      "category": "テクノロジー",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
-          "links": [
-            {
-              "title": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
-              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003901",
-              "publishedAt": "2026-12-10T11:55:51+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-10T11:55:51+09:00",
-          "keyPoints": [
-            "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "id": "e5d1f970c041a198",
-      "slug": "2026-12-10-12-e5d1f970",
-      "publishedAt": "2026-12-10T11:30:00+09:00",
-      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
-      "title": "英国のコーヒータイムで背中押され 調教師の道「きっとうまくいく」",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
       "updates": [
         {
-          "at": "2026-12-10T11:30:00+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
+          "at": "2026-12-10T17:56:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
         },
         {
-          "at": "2026-12-11T02:30:59.539892+09:00",
+          "at": "2026-12-11T11:18:15.278658+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -207,20 +200,20 @@
       "importance": 3,
       "sources": [
         {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
           "links": [
             {
-              "title": "英国のコーヒータイムで背中押され 調教師の道「きっとうまくいく」",
-              "url": "https://www.asahi.com/articles/ASVD94FQDVD9PTQP00HM.html",
-              "publishedAt": "2026-12-10T11:30:00+09:00",
+              "title": "女子ゴルフ 桑木志帆 来季アメリカツアー本格参戦へ抱負",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89714",
+              "publishedAt": "2026-12-10T17:56:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-10T11:30:00+09:00",
+          "publishedAt": "2026-12-10T17:56:00+09:00",
           "keyPoints": [
-            "英国のコーヒータイムで背中押され 調教師の道「きっとうまくいく」"
+            "今シーズン、女子ゴルフの国内ツアーで初めての年間女王に輝き、海外メジャー大会の全英女子オープンで優勝した桑木志帆選手が会見し、「日本の皆さんに勇気や希望を与えるプレーをして優勝を目指したい」と来シーズ…。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -236,84 +229,11 @@
       ]
     },
     {
-      "id": "07a737753fdae3dd",
-      "slug": "2026-12-10-12-07a73775",
-      "publishedAt": "2026-12-10T11:17:00+09:00",
-      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
-      "title": "米エヌビディア フアンCEOの年間基本給1ドルに減額と公表",
-      "dek": "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。",
-      "summary": "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
-      ],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [
-        "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-10T11:17:00+09:00",
-          "text": "NHK ONE 国際の公開情報を確認",
-          "source": "NHK ONE 国際"
-        },
-        {
-          "at": "2026-12-11T02:30:59.539892+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "海外",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "NHK ONE 国際",
-          "publisherId": "nhk",
-          "links": [
-            {
-              "title": "米エヌビディア フアンCEOの年間基本給1ドルに減額と公表",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89395",
-              "publishedAt": "2026-12-10T11:17:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-10T11:17:00+09:00",
-          "keyPoints": [
-            "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "海外"
-      ]
-    },
-    {
-      "id": "4af816c798310902",
-      "slug": "2026-12-10-12-4af816c7",
-      "publishedAt": "2026-12-10T10:34:45+09:00",
-      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
-      "title": "足利事件で再審無罪、菅家利和さん死去 17年半に及ぶ拘束、80歳",
+      "id": "741f7641a6b36fa0",
+      "slug": "2026-12-10-18-741f7641",
+      "publishedAt": "2026-12-10T17:49:30+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "Luup、「私は飲酒運転してません」ラッピングのキックボード展開 年末にかけ注意喚起 夜は光る",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -328,79 +248,17 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-10T10:34:45+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
-        },
-        {
-          "at": "2026-12-11T02:30:59.539892+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "社会",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
-          "links": [
-            {
-              "title": "足利事件で再審無罪、菅家利和さん死去 17年半に及ぶ拘束、80歳",
-              "url": "https://www.asahi.com/articles/ASVDB0DLDVDBUUHB001M.html",
-              "publishedAt": "2026-12-10T10:34:45+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-10T10:34:45+09:00",
-          "keyPoints": [
-            "足利事件で再審無罪、菅家利和さん死去 17年半に及ぶ拘束、80歳"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "社会"
-      ]
-    },
-    {
-      "id": "9b61b4010e3079e5",
-      "slug": "2026-12-10-12-9b61b401",
-      "publishedAt": "2026-12-10T09:37:41+09:00",
-      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
-      "title": "NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-10T09:37:41+09:00",
+          "at": "2026-12-10T17:49:30+09:00",
           "text": "ITmedia NEWSの公開情報を確認",
           "source": "ITmedia NEWS"
         },
         {
-          "at": "2026-12-11T02:30:59.539892+09:00",
+          "at": "2026-12-11T11:18:15.278658+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
-      "category": "経済",
+      "category": "テクノロジー",
       "importance": 3,
       "sources": [
         {
@@ -408,16 +266,16 @@
           "publisherId": "itmedia",
           "links": [
             {
-              "title": "NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効",
-              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003891",
-              "publishedAt": "2026-12-10T09:37:41+09:00",
+              "title": "Luup、「私は飲酒運転してません」ラッピングのキックボード展開 年末にかけ注意喚起 夜は光る",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003927",
+              "publishedAt": "2026-12-10T17:49:30+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-10T09:37:41+09:00",
+          "publishedAt": "2026-12-10T17:49:30+09:00",
           "keyPoints": [
-            "NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効"
+            "Luup、「私は飲酒運転してません」ラッピングのキックボード展開 年末にかけ注意喚起 夜は光る"
           ],
           "type": "報道",
           "isPrimary": false
@@ -429,90 +287,17 @@
       "continuationOrigins": [],
       "publisherCount": 1,
       "tags": [
-        "経済"
+        "テクノロジー"
       ]
     },
     {
-      "id": "c5469f7ea8a3ed81",
-      "slug": "2026-12-10-12-c5469f7e",
-      "publishedAt": "2026-12-10T09:27:00+09:00",
-      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
-      "title": "日本の探査機「みお」ヨーロッパの探査機から分離 水星観測へ",
-      "dek": "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。",
-      "summary": "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
-      ],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [
-        "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-10T09:27:00+09:00",
-          "text": "NHK ONE 科学・文化の公開情報を確認",
-          "source": "NHK ONE 科学・文化"
-        },
-        {
-          "at": "2026-12-11T02:30:59.539892+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "科学",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "NHK ONE 科学・文化",
-          "publisherId": "nhk",
-          "links": [
-            {
-              "title": "日本の探査機「みお」ヨーロッパの探査機から分離 水星観測へ",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89362",
-              "publishedAt": "2026-12-10T09:27:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-10T09:27:00+09:00",
-          "keyPoints": [
-            "太陽に最も近い惑星、水星を目指して8年前から飛行を続けてきた日本の探査機「みお」は10日午前、水星を周回する軌道上でヨーロッパの探査機から無事に分離されました。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "科学"
-      ]
-    },
-    {
-      "id": "7c1ab35056e2e8de",
-      "slug": "2026-12-10-12-7c1ab350",
-      "publishedAt": "2026-12-10T08:46:00+09:00",
-      "updatedAt": "2026-12-11T02:30:59.539892+09:00",
-      "title": "米 ルビオ国務長官“米中首脳会談 意見の相違を安定化させる”",
-      "dek": "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。",
-      "summary": "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。",
+      "id": "61bac64ad2d30e98",
+      "slug": "2026-12-10-18-61bac64a",
+      "publishedAt": "2026-12-10T17:17:18+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "小島和哉「馬車馬のように投げる」 思い出の甲子園での奮投誓う",
+      "dek": "",
+      "summary": "",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
@@ -520,28 +305,413 @@
       "facts": [],
       "impactPoints": [],
       "background": "",
-      "watchPoints": [
-        "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T17:17:18+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-11T11:18:15.278658+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
       ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "小島和哉「馬車馬のように投げる」 思い出の甲子園での奮投誓う",
+              "url": "https://www.asahi.com/articles/ASVDB2PSKVDBPTQP006M.html",
+              "publishedAt": "2026-12-10T17:17:18+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T17:17:18+09:00",
+          "keyPoints": [
+            "小島和哉「馬車馬のように投げる」 思い出の甲子園での奮投誓う"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "3d799fd59e8c95d3",
+      "slug": "2026-12-10-18-3d799fd5",
+      "publishedAt": "2026-12-10T17:00:03+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "学研の共通IDに不正アクセス 未成年含む最大262万件の個人情報漏えい",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T17:00:03+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-11T11:18:15.278658+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "学研の共通IDに不正アクセス 未成年含む最大262万件の個人情報漏えい",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003926",
+              "publishedAt": "2026-12-10T17:00:03+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T17:00:03+09:00",
+          "keyPoints": [
+            "学研の共通IDに不正アクセス 未成年含む最大262万件の個人情報漏えい"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "5cfe4667470cc27d",
+      "slug": "2026-12-10-18-5cfe4667",
+      "publishedAt": "2026-12-10T16:34:21+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "青学大の原晋監督が来年の箱根駅伝で退任へ 自ら表明「最後の指揮」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T16:34:21+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-11T11:18:15.278658+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "青学大の原晋監督が来年の箱根駅伝で退任へ 自ら表明「最後の指揮」",
+              "url": "https://www.asahi.com/articles/ASVDB2FCWVDBUTQP018M.html",
+              "publishedAt": "2026-12-10T16:34:21+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T16:34:21+09:00",
+          "keyPoints": [
+            "青学大の原晋監督が来年の箱根駅伝で退任へ 自ら表明「最後の指揮」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "a7fc7247288f7266",
+      "slug": "2026-12-10-18-a7fc7247",
+      "publishedAt": "2026-12-10T16:14:22+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ 約2週間で再開目指す",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T16:14:22+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-11T11:18:15.278658+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ 約2週間で再開目指す",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003921",
+              "publishedAt": "2026-12-10T16:14:22+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T16:14:22+09:00",
+          "keyPoints": [
+            "緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ 約2週間で再開目指す"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "399710350f7f95b1",
+      "slug": "2026-12-10-18-39971035",
+      "publishedAt": "2026-12-10T15:21:00+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "セ盗塁王 ヤクルト岩田幸宏 推定倍増で更改 「来年は50盗塁」",
+      "dek": "プロ野球、セ・リーグで、今シーズン初めて盗塁王のタイトルを獲得したヤクルトの岩田幸宏選手が、いずれも推定で倍増の年俸5400万円で来シーズンの契約を更改し「来年は50盗塁して2年連続でタイトルをとる」…。",
+      "summary": "プロ野球、セ・リーグで、今シーズン初めて盗塁王のタイトルを獲得したヤクルトの岩田幸宏選手が、いずれも推定で倍増の年俸5400万円で来シーズンの契約を更改し「来年は50盗塁して2年連続でタイトルをとる」…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プロ野球、セ・リーグで、今シーズン初めて盗塁王のタイトルを獲得したヤクルトの岩田幸宏選手が、いずれも推定で倍増の年俸5400万円で来シーズンの契約を更改し「来年は50盗塁して2年連続でタイトルをとる」…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
       "body": [
-        "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+        "プロ野球、セ・リーグで、今シーズン初めて盗塁王のタイトルを獲得したヤクルトの岩田幸宏選手が、いずれも推定で倍増の年俸5400万円で来シーズンの契約を更改し「来年は50盗塁して2年連続でタイトルをとる」…。"
       ],
       "sections": [
         {
-          "heading": "次に注目",
+          "heading": "確認できた事実",
           "paragraphs": [
-            "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+            "プロ野球、セ・リーグで、今シーズン初めて盗塁王のタイトルを獲得したヤクルトの岩田幸宏選手が、いずれも推定で倍増の年俸5400万円で来シーズンの契約を更改し「来年は50盗塁して2年連続でタイトルをとる」…。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-10T08:46:00+09:00",
+          "at": "2026-12-10T15:21:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-11T11:18:15.278658+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "セ盗塁王 ヤクルト岩田幸宏 推定倍増で更改 「来年は50盗塁」",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89558",
+              "publishedAt": "2026-12-10T15:21:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T15:21:00+09:00",
+          "keyPoints": [
+            "プロ野球、セ・リーグで、今シーズン初めて盗塁王のタイトルを獲得したヤクルトの岩田幸宏選手が、いずれも推定で倍増の年俸5400万円で来シーズンの契約を更改し「来年は50盗塁して2年連続でタイトルをとる」…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "0d3bcc9528697101",
+      "slug": "2026-12-10-18-0d3bcc95",
+      "publishedAt": "2026-12-10T14:28:13+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "渡辺淳一作品を映画化 「月がみている」 娘が描く、男女の機微",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T14:28:13+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-11T11:18:15.278658+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "渡辺淳一作品を映画化 「月がみている」 娘が描く、男女の機微",
+              "url": "https://mainichi.jp/articles/20261210/dde/041/200/018000c",
+              "publishedAt": "2026-12-10T14:28:13+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T14:28:13+09:00",
+          "keyPoints": [
+            "渡辺淳一作品を映画化 「月がみている」 娘が描く、男女の機微"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "000d8ad6629d20cb",
+      "slug": "2026-12-10-18-000d8ad6",
+      "publishedAt": "2026-12-10T14:12:24+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "【きょうのおはBiz 12月10日(木)】 FRB会合結果 ポイントは",
+      "dek": "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。",
+      "summary": "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。 最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。",
+        "最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。 最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。",
+            "最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-10T14:12:24+09:00",
           "text": "NHK ONE 国際の公開情報を確認",
           "source": "NHK ONE 国際"
         },
         {
-          "at": "2026-12-11T02:30:59.539892+09:00",
+          "at": "2026-12-11T11:18:15.278658+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -554,16 +724,16 @@
           "publisherId": "nhk",
           "links": [
             {
-              "title": "米 ルビオ国務長官“米中首脳会談 意見の相違を安定化させる”",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89354",
-              "publishedAt": "2026-12-10T08:46:00+09:00",
+              "title": "【きょうのおはBiz 12月10日(木)】 FRB会合結果 ポイントは",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89371",
+              "publishedAt": "2026-12-10T14:12:24+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-10T08:46:00+09:00",
+          "publishedAt": "2026-12-10T14:12:24+09:00",
           "keyPoints": [
-            "アメリカのルビオ国務長官は記者会見で、来週、南部フロリダ州で行われる見通しのトランプ大統領と中国の習近平国家主席との米中首脳会談について「意見の相違を少なくとも安定化させられる」と述べ、会談を行うこと…。"
+            "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -576,6 +746,130 @@
       "publisherCount": 1,
       "tags": [
         "海外"
+      ]
+    },
+    {
+      "id": "a4ea43c0b6826782",
+      "slug": "2026-12-10-18-a4ea43c0",
+      "publishedAt": "2026-12-10T13:56:13+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "評:演劇 青年座「黎明の羽根」 研究者の葛藤にリアル＝評・濱田元子",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T13:56:13+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-11T11:18:15.278658+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "評:演劇 青年座「黎明の羽根」 研究者の葛藤にリアル＝評・濱田元子",
+              "url": "https://mainichi.jp/articles/20261210/dde/018/200/008000c",
+              "publishedAt": "2026-12-10T13:56:13+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T13:56:13+09:00",
+          "keyPoints": [
+            "評:演劇 青年座「黎明の羽根」 研究者の葛藤にリアル＝評・濱田元子"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "93685ca834d74a2e",
+      "slug": "2026-12-10-18-93685ca8",
+      "publishedAt": "2026-12-10T13:54:49+09:00",
+      "updatedAt": "2026-12-11T11:18:15.278658+09:00",
+      "title": "初の舞台化 藤子・F・不二雄原作「ミノタウロスの皿」出演 加藤清史郎 発見と学び、楽しみきる",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-10T13:54:49+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-11T11:18:15.278658+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "初の舞台化 藤子・F・不二雄原作「ミノタウロスの皿」出演 加藤清史郎 発見と学び、楽しみきる",
+              "url": "https://mainichi.jp/articles/20261210/dde/018/200/010000c",
+              "publishedAt": "2026-12-10T13:54:49+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-10T13:54:49+09:00",
+          "keyPoints": [
+            "初の舞台化 藤子・F・不二雄原作「ミノタウロスの皿」出演 加藤清史郎 発見と学び、楽しみきる"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
       ]
     }
   ]
