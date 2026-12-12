@@ -1,0 +1,984 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-12T11:06:50.722495+09:00",
+  "summary": "対象時間帯の5配信元のニュースを13本に整理しました。うち重要ニュースは1本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-11-18",
+    "date": "2026-12-11",
+    "slot": "18:00",
+    "label": "夕方6時版"
+  },
+  "coverage": {
+    "from": "2026-12-11T12:00:00+09:00",
+    "to": "2026-12-11T18:00:00+09:00",
+    "start": "2026-12-11T12:00:00+09:00",
+    "end": "2026-12-11T18:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月11日 12:00〜12月11日 18:00"
+  },
+  "stats": {
+    "articleCount": 13,
+    "categoryCounts": {
+      "国内": 2,
+      "テクノロジー": 2,
+      "スポーツ": 2,
+      "海外": 3,
+      "エンタメ": 4
+    },
+    "sourceCount": 19,
+    "publisherCount": 5,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 3,
+      "jma": 1,
+      "mainichi": 3,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 1,
+      "brief": 12
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "財務省 政策・経済発表"
+  ],
+  "articles": [
+    {
+      "id": "417fd48ab77f19ed",
+      "slug": "2026-12-11-18-417fd48a",
+      "publishedAt": "2026-12-11T16:00:29+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "火山名 霧島山（新燃岳） 火山の状況に関する解説情報",
+      "dek": "12月11日 16:00〜12月11日 16:04更新。 < 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 12月4日から11日15時までの新燃岳の活動状況をお知らせします。",
+      "summary": "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 12月4日から11日15時までの新燃岳の活動状況をお知らせします。新燃岳火口から概ね2kmの範囲では、噴火に伴う弾道を描いて飛散する大きな噴石などに警戒してください。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "火山名霧島山新燃岳火山の状況に関する解説情報"
+      ],
+      "facts": [],
+      "impactPoints": [
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 12月4日から11日15時までの新燃岳の活動状況をお知らせします。",
+        "新燃岳火口から概ね2kmの範囲では、噴火に伴う弾道を描いて飛散する大きな噴石などに警戒してください。",
+        "レベル2(火口周辺規制): 霧島山(新燃岳)。",
+        "< 火口周辺警報(噴火警戒レベル3、入山規制)が継続> 12月7日から11日15時までの桜島の活動状況をお知らせします。",
+        "レベル3(入山規制): 桜島。",
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 十勝岳では、火山活動の活発な状態が継続しています。",
+        "レベル2(火口周辺規制): 十勝岳。",
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 12月4日から11日15時までの諏訪之瀬島の活動状況をお知らせします。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "南岳山頂火口及び昭和火口から1kmを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。",
+        "今後も62ー2火口から概ね1.5kmの範囲に影響を及ぼす噴火が発生する可能性があります。"
+      ],
+      "body": [
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 12月4日から11日15時までの新燃岳の活動状況をお知らせします。新燃岳火口から概ね2kmの範囲では、噴火に伴う弾道を描いて飛散する大きな噴石などに警戒してください。",
+        "レベル2(火口周辺規制): 霧島山(新燃岳)。",
+        "< 火口周辺警報(噴火警戒レベル3、入山規制)が継続> 12月7日から11日15時までの桜島の活動状況をお知らせします。",
+        "レベル3(入山規制): 桜島。",
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 十勝岳では、火山活動の活発な状態が継続しています。",
+        "レベル2(火口周辺規制): 十勝岳。",
+        "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 12月4日から11日15時までの諏訪之瀬島の活動状況をお知らせします。",
+        "南岳山頂火口及び昭和火口から1kmを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。",
+        "今後も62ー2火口から概ね1.5kmの範囲に影響を及ぼす噴火が発生する可能性があります。"
+      ],
+      "sections": [
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 12月4日から11日15時までの新燃岳の活動状況をお知らせします。",
+            "新燃岳火口から概ね2kmの範囲では、噴火に伴う弾道を描いて飛散する大きな噴石などに警戒してください。",
+            "レベル2(火口周辺規制): 霧島山(新燃岳)。",
+            "< 火口周辺警報(噴火警戒レベル3、入山規制)が継続> 12月7日から11日15時までの桜島の活動状況をお知らせします。",
+            "レベル3(入山規制): 桜島。",
+            "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 十勝岳では、火山活動の活発な状態が継続しています。",
+            "レベル2(火口周辺規制): 十勝岳。",
+            "< 火口周辺警報(噴火警戒レベル2、火口周辺規制)が継続> 12月4日から11日15時までの諏訪之瀬島の活動状況をお知らせします。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "南岳山頂火口及び昭和火口から1kmを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。",
+            "今後も62ー2火口から概ね1.5kmの範囲に影響を及ぼす噴火が発生する可能性があります。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-11T16:04:00+09:00",
+          "text": "気象庁 防災情報（地震・津波・火山）の公開情報を確認",
+          "source": "気象庁 防災情報（地震・津波・火山）"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（地震・津波・火山）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "火山名 十勝岳 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261211070029_0_VFVO51_016000.xml",
+              "publishedAt": "2026-12-11T16:00:29+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "火山名 薩摩硫黄島 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261211070038_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-11T16:00:37+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "火山名 諏訪之瀬島 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261211070123_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-11T16:01:23+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "火山名 阿蘇山 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261211070205_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-11T16:02:04+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "火山名 桜島 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261211070252_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-11T16:02:52+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "火山名 霧島山（新燃岳） 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261211070400_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-11T16:04:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T16:04:00+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（地震・津波・火山）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 6,
+      "freshSourceCount": 6,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "93b027932d302b5d",
+      "slug": "2026-12-11-18-93b02793",
+      "publishedAt": "2026-12-11T17:28:12+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "JAL、モバイルバッテリーの持ち込み制限強化へ “容量上限引き下げ”判断の経緯",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T17:28:12+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "JAL、モバイルバッテリーの持ち込み制限強化へ “容量上限引き下げ”判断の経緯",
+              "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003968",
+              "publishedAt": "2026-12-11T17:28:12+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T17:28:12+09:00",
+          "keyPoints": [
+            "JAL、モバイルバッテリーの持ち込み制限強化へ “容量上限引き下げ”判断の経緯"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "c8ea7a876f6c3c82",
+      "slug": "2026-12-11-18-c8ea7a87",
+      "publishedAt": "2026-12-11T16:37:49+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "「ゲド戦記」シリーズを翻訳した清水真砂子さん死去 85歳",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T16:37:49+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "「ゲド戦記」シリーズを翻訳した清水真砂子さん死去 85歳",
+              "url": "https://www.asahi.com/articles/ASVDC2D6FVDCUCVL001M.html",
+              "publishedAt": "2026-12-11T16:37:49+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T16:37:49+09:00",
+          "keyPoints": [
+            "「ゲド戦記」シリーズを翻訳した清水真砂子さん死去 85歳"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "1427bb34600c3332",
+      "slug": "2026-12-11-18-1427bb34",
+      "publishedAt": "2026-12-11T16:00:00+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "来春の選抜、21世紀枠の9地区候補校発表 2校は甲子園出場なし",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T16:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "来春の選抜、21世紀枠の9地区候補校発表 2校は甲子園出場なし",
+              "url": "https://www.asahi.com/articles/ASVDC22S9VDCPTQP003M.html",
+              "publishedAt": "2026-12-11T16:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T16:00:00+09:00",
+          "keyPoints": [
+            "来春の選抜、21世紀枠の9地区候補校発表 2校は甲子園出場なし"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "fdcfdb5b5d5abb4d",
+      "slug": "2026-12-11-18-fdcfdb5b",
+      "publishedAt": "2026-12-11T15:41:00+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "韓国 イ大統領の支持率が最低に 最高裁長官弾劾可決に批判も",
+      "dek": "韓国の世論調査でイ・ジェミョン（李在明）大統領の支持率が就任後、過去最低を更新しました。",
+      "summary": "韓国の世論調査でイ・ジェミョン（李在明）大統領の支持率が就任後、過去最低を更新しました。 2年前の「非常戒厳」への対応などをめぐり、与党が提出した最高裁判所の長官の弾劾を求める議案が国会で可決されたこと…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "韓国の世論調査でイ・ジェミョン（李在明）大統領の支持率が就任後、過去最低を更新しました。",
+        "2年前の「非常戒厳」への対応などをめぐり、与党が提出した最高裁判所の長官の弾劾を求める議案が国会で可決されたこと…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "韓国の世論調査でイ・ジェミョン（李在明）大統領の支持率が就任後、過去最低を更新しました。 2年前の「非常戒厳」への対応などをめぐり、与党が提出した最高裁判所の長官の弾劾を求める議案が国会で可決されたこと…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "韓国の世論調査でイ・ジェミョン（李在明）大統領の支持率が就任後、過去最低を更新しました。",
+            "2年前の「非常戒厳」への対応などをめぐり、与党が提出した最高裁判所の長官の弾劾を求める議案が国会で可決されたこと…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-11T15:41:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "韓国 イ大統領の支持率が最低に 最高裁長官弾劾可決に批判も",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90170",
+              "publishedAt": "2026-12-11T15:41:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T15:41:00+09:00",
+          "keyPoints": [
+            "韓国の世論調査でイ・ジェミョン（李在明）大統領の支持率が就任後、過去最低を更新しました。2年前の「非常戒厳」への対応などをめぐり、与党が提出した最高裁判所の長官の弾劾を求める議案が国会で可決されたこと…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "46d7e94cdf86f6da",
+      "slug": "2026-12-11-18-46d7e94c",
+      "publishedAt": "2026-12-11T15:35:33+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "講談社「マガジン」などの懸賞、大量の未発送公表 補償額は億単位か",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T15:35:33+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "講談社「マガジン」などの懸賞、大量の未発送公表 補償額は億単位か",
+              "url": "https://www.asahi.com/articles/ASVDC1R12VDCUCVL02MM.html",
+              "publishedAt": "2026-12-11T15:35:33+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T15:35:33+09:00",
+          "keyPoints": [
+            "講談社「マガジン」などの懸賞、大量の未発送公表 補償額は億単位か"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "6e5c315654c02697",
+      "slug": "2026-12-11-18-6e5c3156",
+      "publishedAt": "2026-12-11T15:29:01+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "プロの色調整を“マウス向け”に作り直す 一見「スカスカ」なPremiereカラーモードの狙い キーパーソンに聞く",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T15:29:01+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "プロの色調整を“マウス向け”に作り直す 一見「スカスカ」なPremiereカラーモードの狙い キーパーソンに聞く",
+              "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957",
+              "publishedAt": "2026-12-11T15:29:01+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T15:29:01+09:00",
+          "keyPoints": [
+            "プロの色調整を“マウス向け”に作り直す 一見「スカスカ」なPremiereカラーモードの狙い キーパーソンに聞く"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "d5f755e67358925d",
+      "slug": "2026-12-11-18-d5f755e6",
+      "publishedAt": "2026-12-11T13:51:56+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "特集ワイド:ミャンマーで拘束、解放された映像作家の問い 軍事政権の暴政は人ごとか",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T13:51:56+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "特集ワイド:ミャンマーで拘束、解放された映像作家の問い 軍事政権の暴政は人ごとか",
+              "url": "https://mainichi.jp/articles/20261211/dde/012/040/022000c",
+              "publishedAt": "2026-12-11T13:51:56+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T13:51:56+09:00",
+          "keyPoints": [
+            "特集ワイド:ミャンマーで拘束、解放された映像作家の問い 軍事政権の暴政は人ごとか"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "83d1dcf3948997fd",
+      "slug": "2026-12-11-18-83d1dcf3",
+      "publishedAt": "2026-12-11T13:49:50+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "シネマの週末・この１本:ジュインはリンゴが嫌い 世界の複雑さ示す",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T13:49:50+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "シネマの週末・この１本:ジュインはリンゴが嫌い 世界の複雑さ示す",
+              "url": "https://mainichi.jp/articles/20261211/dde/012/070/006000c",
+              "publishedAt": "2026-12-11T13:49:50+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T13:49:50+09:00",
+          "keyPoints": [
+            "シネマの週末・この１本:ジュインはリンゴが嫌い 世界の複雑さ示す"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "917a151236b4f25f",
+      "slug": "2026-12-11-18-917a1512",
+      "publishedAt": "2026-12-11T13:47:44+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "シネマの週末・トピックス:薔薇の鎖",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T13:48:13+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "シネマの週末・トピックス:恋する地球人 劇場特別版",
+              "url": "https://mainichi.jp/articles/20261211/dde/012/070/004000c",
+              "publishedAt": "2026-12-11T13:47:44+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "シネマの週末・トピックス:薔薇の鎖",
+              "url": "https://mainichi.jp/articles/20261211/dde/012/070/005000c",
+              "publishedAt": "2026-12-11T13:48:13+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T13:48:13+09:00",
+          "keyPoints": [
+            "シネマの週末・トピックス:恋する地球人 劇場特別版",
+            "シネマの週末・トピックス:薔薇の鎖"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 2,
+      "freshSourceCount": 2,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "a9de35d3a86ebedd",
+      "slug": "2026-12-11-18-a9de35d3",
+      "publishedAt": "2026-12-11T13:20:53+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "高市首相 来週G20サミット出席で“経済成長など取り組み訴え”",
+      "dek": "高市総理大臣は来週、アメリカのマイアミで開かれるG20サミットに出席する予定で、尾崎官房副長官は、経済成長やエネルギーなどの国際的な課題について日本の取り組みを訴えたいという考えを示しました。",
+      "summary": "高市総理大臣は来週、アメリカのマイアミで開かれるG20サミットに出席する予定で、尾崎官房副長官は、経済成長やエネルギーなどの国際的な課題について日本の取り組みを訴えたいという考えを示しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "高市総理大臣は来週、アメリカのマイアミで開かれるG20サミットに出席する予定で、尾崎官房副長官は、経済成長やエネルギーなどの国際的な課題について日本の取り組みを訴えたいという考えを示しました。"
+      ],
+      "body": [
+        "高市総理大臣は来週、アメリカのマイアミで開かれるG20サミットに出席する予定で、尾崎官房副長官は、経済成長やエネルギーなどの国際的な課題について日本の取り組みを訴えたいという考えを示しました。"
+      ],
+      "sections": [
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "高市総理大臣は来週、アメリカのマイアミで開かれるG20サミットに出席する予定で、尾崎官房副長官は、経済成長やエネルギーなどの国際的な課題について日本の取り組みを訴えたいという考えを示しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-11T13:20:53+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "高市首相 来週G20サミット出席で“経済成長など取り組み訴え”",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90100",
+              "publishedAt": "2026-12-11T13:20:53+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T13:20:53+09:00",
+          "keyPoints": [
+            "高市総理大臣は来週、アメリカのマイアミで開かれるG20サミットに出席する予定で、尾崎官房副長官は、経済成長やエネルギーなどの国際的な課題について日本の取り組みを訴えたいという考えを示しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "f11cb45cb5e64f07",
+      "slug": "2026-12-11-18-f11cb45c",
+      "publishedAt": "2026-12-11T12:24:00+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "ノーベル賞授賞式 そ※合憲三さんにメダル授与",
+      "dek": "ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんがスウェーデン国王から記念のメダルと賞状を受け取りました。",
+      "summary": "ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんがスウェーデン国王から記念のメダルと賞状を受け取りました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんがスウェーデン国王から記念のメダルと賞状を受け取りました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんがスウェーデン国王から記念のメダルと賞状を受け取りました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんがスウェーデン国王から記念のメダルと賞状を受け取りました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-11T12:24:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ノーベル賞授賞式 そ※合憲三さんにメダル授与",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88371",
+              "publishedAt": "2026-12-11T12:24:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T12:24:00+09:00",
+          "keyPoints": [
+            "ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんがスウェーデン国王から記念のメダルと賞状を受け取りました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "3ca89d802be78ef9",
+      "slug": "2026-12-11-18-3ca89d80",
+      "publishedAt": "2026-12-11T10:31:03+09:00",
+      "updatedAt": "2026-12-12T11:06:50.722495+09:00",
+      "title": "サッカー協会アプリ、約250万件に漏えいのおそれ 退会者の顔写真も──JFA「保持期間は定めておらず」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-11T10:31:03+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-12T11:06:50.722495+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "サッカー協会アプリ、約250万件に漏えいのおそれ 退会者の顔写真も──JFA「保持期間は定めておらず」",
+              "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003944",
+              "publishedAt": "2026-12-11T10:31:03+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-11T10:31:03+09:00",
+          "keyPoints": [
+            "サッカー協会アプリ、約250万件に漏えいのおそれ 退会者の顔写真も──JFA「保持期間は定めておらず」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-11T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-11-12",
+  "lastCompletedEnd": "2026-12-11T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-11-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -33859,7 +33859,117 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261211de89912"
       ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "火山名霧島山新燃岳火山の状況に関する解説情報",
+      "publishedAt": "2026-12-11T16:00:29+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261211070029_0_VFVO51_016000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261211070038_0_VFVO51_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261211070123_0_VFVO51_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261211070205_0_VFVO51_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261211070252_0_VFVO51_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261211070400_0_VFVO51_400000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "jalモバイルバッテリーの持ち込み制限強化へ容量上限引き下げ判断の経緯",
+      "publishedAt": "2026-12-11T17:28:12+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003968"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "ゲド戦記シリーズを翻訳した清水真砂子さん死去85歳",
+      "publishedAt": "2026-12-11T16:37:49+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC2D6FVDCUCVL001M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "来春の選抜21世紀枠の9地区候補校発表2校は甲子園出場なし",
+      "publishedAt": "2026-12-11T16:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC22S9VDCPTQP003M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "韓国イ大統領の支持率が最低に最高裁長官弾劾可決に批判も",
+      "publishedAt": "2026-12-11T15:41:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90170"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "講談社マガジンなどの懸賞大量の未発送公表補償額は億単位か",
+      "publishedAt": "2026-12-11T15:35:33+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC1R12VDCUCVL02MM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "プロの色調整をマウス向けに作り直す一見スカスカなpremiereカラーモードの狙いキーパーソンに聞く",
+      "publishedAt": "2026-12-11T15:29:01+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003957"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "特集ワイドミャンマーで拘束解放された映像作家の問い軍事政権の暴政は人ごとか",
+      "publishedAt": "2026-12-11T13:51:56+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261211/dde/012/040/022000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "シネマの週末・この1本",
+      "publishedAt": "2026-12-11T13:49:50+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261211/dde/012/070/006000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "シネマの週末・トピックス",
+      "publishedAt": "2026-12-11T13:47:44+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261211/dde/012/070/004000c",
+        "https://mainichi.jp/articles/20261211/dde/012/070/005000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "高市首相来週g20サミット出席で経済成長など取り組み訴え",
+      "publishedAt": "2026-12-11T13:20:53+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90100"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "ノーベル賞授賞式そ合憲三さんにメダル授与",
+      "publishedAt": "2026-12-11T12:24:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261208de88371"
+      ]
+    },
+    {
+      "editionId": "2026-12-11-18",
+      "title": "サッカー協会アプリ約250万件に漏えいのおそれ退会者の顔写真もjfa保持期間は定めておらず",
+      "publishedAt": "2026-12-11T10:31:03+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003944"
+      ]
     }
   ],
-  "updatedAt": "2026-12-12T03:53:50.315715+09:00"
+  "updatedAt": "2026-12-12T11:06:50.722495+09:00"
 }
