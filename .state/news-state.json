@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-11T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-11-18",
+  "lastCompletedEnd": "2026-12-12T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-12-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -33969,7 +33969,113 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/11/2000003944"
       ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "石川県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-12-12T04:57:11+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261211195711_0_VPCJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261211195816_0_VPFJ50_170000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261211200147_0_VPFJ50_180000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "八重山地方気象解説情報落雷・突風",
+      "publishedAt": "2026-12-12T04:20:44+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261211192044_0_VPFJ50_474000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "浦河沖で地震m50最大震度4",
+      "publishedAt": "2026-12-11T22:02:50+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261211130251_0_VXSE53_010000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "宮崎県で確認された高病原性鳥インフルエンザ国内7例目の遺伝子解析結果並びに患畜及びna亜型の確定について",
+      "publishedAt": "2026-12-11T18:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261211.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "開発途上国の法制度の整備支援のあり方を話し合う会議東京",
+      "publishedAt": "2026-12-12T05:43:27+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90486"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "心をそっと晴らす言葉ゆなすみのそばにはサビンコーチがいる",
+      "publishedAt": "2026-12-12T05:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC4WKNVDCUTQP019M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "英元首相の旅券などの情報アクセス可の状態に研究者が指摘",
+      "publishedAt": "2026-12-12T05:27:27+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90505"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "高市首相の悲願の減税法案特別委否決自民もいまだかつてない",
+      "publishedAt": "2026-12-12T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC43QMVDCUTFK00YM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "fifa会長選出馬の田嶋氏が選手評議会と会談へ本田圭佑が仲介",
+      "publishedAt": "2026-12-11T23:53:16+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC4TSGVDCUTQP018M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "お詫び金2000円の楽天証券テスト環境に本番データの原因は初報から3週間後の初会見で語ったこと",
+      "publishedAt": "2026-12-11T21:33:24+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003977"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "詳細楽天証券資産情報漏えい対象に1人2000円相当支払い",
+      "publishedAt": "2026-12-11T20:27:50+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90108"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "楽天証券離れ止まらず松井証券への国内株移管12月は20倍の見込み",
+      "publishedAt": "2026-12-11T19:03:36+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003971"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-06",
+      "title": "国費で育ったaiスタートアップ海外に買われたら成果はどこへ支援元のnedoに聞いた",
+      "publishedAt": "2026-12-11T18:09:27+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003970"
+      ]
     }
   ],
-  "updatedAt": "2026-12-12T11:06:50.722495+09:00"
+  "updatedAt": "2026-12-12T19:48:04.443903+09:00"
 }
