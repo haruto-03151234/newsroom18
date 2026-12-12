@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-12T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-12-06",
+  "lastCompletedEnd": "2026-12-12T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-12-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -34075,7 +34075,74 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/11/2000003970"
       ]
+    },
+    {
+      "editionId": "2026-12-12-12",
+      "title": "宮古島地方気象解説情報落雷・突風",
+      "publishedAt": "2026-12-12T10:29:23+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261212012924_0_VPCJ50_471000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261212013742_0_VPFJ50_473000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261212013806_0_VPFJ50_472000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261212014550_0_VPFJ50_471000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-12",
+      "title": "自宅でコカイン共同所持容疑djの男を逮捕",
+      "publishedAt": "2026-12-12T11:55:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDD0JKFVDDUTIL001M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-12",
+      "title": "fifa会長選田嶋氏本田圭佑氏の仲介で選手団体と会談へ",
+      "publishedAt": "2026-12-12T11:26:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90528"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-12",
+      "title": "雄バチは働かないの常識は覆るか実験で確かめた子育てへの貢献",
+      "publishedAt": "2026-12-12T10:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD92FPSVD9UTFL028M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-12",
+      "title": "openaigpt63astraリリース動画・音声を直接理解同料金で62の約3倍使える",
+      "publishedAt": "2026-12-12T09:26:31+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/12/2000003979"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-12",
+      "title": "アンパンマン列車にロマンスカーも増える特急の家族向けシート",
+      "publishedAt": "2026-12-12T09:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC2356VDCULFA025M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-12",
+      "title": "wti原油先物1バレル75ドル台約4か月ぶり水準に下落",
+      "publishedAt": "2026-12-12T08:21:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90513"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-12",
+      "title": "随時更新ロシアウクライナに軍事侵攻12月12日の動き",
+      "publishedAt": "2026-12-12T08:11:31+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de74040"
+      ]
     }
   ],
-  "updatedAt": "2026-12-12T19:48:04.443903+09:00"
+  "updatedAt": "2026-12-13T02:33:41.034883+09:00"
 }
