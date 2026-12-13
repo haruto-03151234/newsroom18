@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-12T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-12-12",
+  "lastCompletedEnd": "2026-12-12T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-12-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -34142,7 +34142,75 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261111de74040"
       ]
+    },
+    {
+      "editionId": "2026-12-12-18",
+      "title": "鹿児島県奄美地方を除く気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-12T16:15:05+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261212071505_0_VPFJ50_460040.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261212071813_0_VPFJ50_460100.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-18",
+      "title": "宮古島地方気象解説情報落雷・突風",
+      "publishedAt": "2026-12-12T16:04:25+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261212070426_0_VPFJ50_473000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261212070744_0_VPFJ50_471000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261212071745_0_VPFJ50_474000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261212073554_0_VPFJ50_472000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-18",
+      "title": "めおと漫才コンビ宮川大助・花子の宮川花子さん死去72歳",
+      "publishedAt": "2026-12-12T17:22:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90517"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-18",
+      "title": "パンチの悲報にファンら悲しみ広がる千葉・市川市動植物園に献花台",
+      "publishedAt": "2026-12-12T17:15:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDD2DYBVDDUDCB01BM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-18",
+      "title": "広がる大学の情報入試学びの土台独自入試も60校超で導入",
+      "publishedAt": "2026-12-12T17:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDB1J4RVDBUTIL004M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-18",
+      "title": "米議会上院新たなつなぎ予算可決政府機関の一部閉鎖回避へ",
+      "publishedAt": "2026-12-12T16:46:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90612"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-18",
+      "title": "米国防総省当局者日本が安全保障環境を現実的に防衛費巡り",
+      "publishedAt": "2026-12-12T15:14:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261212de90581"
+      ]
+    },
+    {
+      "editionId": "2026-12-12-18",
+      "title": "相葉雅紀の優しさ木村昴が作る空気感井桁弘恵の届けたい思い",
+      "publishedAt": "2026-12-12T13:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC0VV9VDCUCVL011M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-13T02:33:41.034883+09:00"
+  "updatedAt": "2026-12-13T09:51:20.771871+09:00"
 }
