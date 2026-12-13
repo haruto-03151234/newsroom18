@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-13T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-13-06",
+  "lastCompletedEnd": "2026-12-13T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-13-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -34309,7 +34309,88 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDD25YZVDDUTQP01BM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-13-12",
+      "title": "山梨県における豚熱の患畜の確認国内110例目及び農林水産省豚熱・アフリカ豚熱防疫対策本部の持ち回り開催について",
+      "publishedAt": "2026-12-13T08:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261213.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-12",
+      "title": "九州南部・奄美地方気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-13T04:55:06+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261212195506_0_VPCJ50_460100.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-12",
+      "title": "沖縄本島地方気象解説情報落雷・突風",
+      "publishedAt": "2026-12-13T04:54:16+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261212195417_0_VPFJ50_471000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261213014628_0_VPFJ50_472000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-12",
+      "title": "本紙学校トイレの男女格差調査報道への声が受賞新聞コンクール",
+      "publishedAt": "2026-12-13T10:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDD32KSVDDULLI00FM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-12",
+      "title": "放し飼い卵はうまみが特徴同じ餌でも飼育環境で味に違い",
+      "publishedAt": "2026-12-13T09:24:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90751"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-12",
+      "title": "詳細ロシアウクライナに軍事侵攻12月13日の動き",
+      "publishedAt": "2026-12-13T08:02:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de74041"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-12",
+      "title": "映画で味わう青春の時間腰が重くても出かけよう香取慎吾さん",
+      "publishedAt": "2026-12-13T08:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC0432VDCUCVL027M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-12",
+      "title": "anthropicai研究自動化のリスク評価を引き上げrsiによる能力急加速の論文も公開",
+      "publishedAt": "2026-12-13T07:57:07+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/13/2000003981"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-12",
+      "title": "米大統領ゼレンスキー大統領にロシア訪問促す英メディア",
+      "publishedAt": "2026-12-13T07:44:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90744"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-12",
+      "title": "雨乞いのフリー島田麻央が決めた4回転演技を終えて外は雨",
+      "publishedAt": "2026-12-13T06:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDD4SJGVDDUTQP01KM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-13T17:55:28.047611+09:00"
+  "updatedAt": "2026-12-14T01:53:16.090826+09:00"
 }
