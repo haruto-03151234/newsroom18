@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-12T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-12-18",
+  "lastCompletedEnd": "2026-12-13T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-13-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -34210,7 +34210,106 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDC0VV9VDCUCVL011M.html"
       ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "東京都気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-13T05:32:03+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261212203204_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "鹿児島県奄美地方を除く気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-13T05:00:46+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261212200047_0_VPFJ50_460100.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261212200316_0_VPFJ50_460040.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "沖縄地方気象解説情報落雷・突風",
+      "publishedAt": "2026-12-13T04:55:53+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261212195553_0_VPCJ50_471000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261212200107_0_VPFJ50_473000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261212200428_0_VPFJ50_474000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "ウクライナエネルギー施設攻撃で最も命が脅かされる冬に",
+      "publishedAt": "2026-12-13T05:47:51+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90731"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "セルビア防衛産業の工場で爆発11人死亡1700人以上けが",
+      "publishedAt": "2026-12-13T05:42:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90735"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "米中首脳会談15日に夕食を交えて開催へことし4回目",
+      "publishedAt": "2026-12-13T05:07:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90733"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "松尾貴史のちょっと違和感",
+      "publishedAt": "2026-12-13T02:44:16+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261213/ddm/012/070/028000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "今週のnhk連続テレビ小説",
+      "publishedAt": "2026-12-13T02:01:58+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261213/ddm/018/200/022000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "影山貴彦のテレビ燦上白石萌音が2役熱演いろはの恋は深みあるストーリー見事な演じ分け",
+      "publishedAt": "2026-12-13T02:01:04+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261213/ddm/018/200/011000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "島田麻央フィギュアgpファイナル初出場v自信があった",
+      "publishedAt": "2026-12-12T21:47:38+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDD4441VDDUTQP01KM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "高市首相g20でトランプ氏との会談模索防衛費は議題にせず",
+      "publishedAt": "2026-12-12T20:44:40+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDD3G75VDDUTFK007M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-06",
+      "title": "2032年五輪で行うスポーツは規模縮小へioc2段階で選考",
+      "publishedAt": "2026-12-12T20:37:35+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDD25YZVDDUTQP01BM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-13T09:51:20.771871+09:00"
+  "updatedAt": "2026-12-13T17:55:28.047611+09:00"
 }
