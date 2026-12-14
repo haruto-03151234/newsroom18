@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-13T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-13-18",
+  "lastCompletedEnd": "2026-12-14T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-14-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -34451,7 +34451,60 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261213de90813"
       ]
+    },
+    {
+      "editionId": "2026-12-14-06",
+      "title": "八重山地方気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-14T04:30:02+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261213193002_0_VPFJ50_460100.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261213193242_0_VPFJ50_460040.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261213195204_0_VPFJ50_471000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261213195317_0_VPFJ50_473000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261213195706_0_VPFJ50_474000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261213204028_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-06",
+      "title": "卓球世界ツアー戸上隼輔は年間王者ならず準優勝",
+      "publishedAt": "2026-12-14T04:43:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91012"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-06",
+      "title": "バンコクチャオプラヤ川フェリーが桟橋に衝突日本人5人けが",
+      "publishedAt": "2026-12-14T04:40:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91000"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-06",
+      "title": "宮川花子さんの通夜営まれる夫の大助さんいとおしい",
+      "publishedAt": "2026-12-13T23:15:46+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90955"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-06",
+      "title": "夫婦漫才師宮川花子さんの通夜夫の大助さんや芸人仲間が思い出語る",
+      "publishedAt": "2026-12-13T22:40:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDF4DR7VDFUCVL015M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-06",
+      "title": "10人相手にスクラム組む練習も静岡持ち味取り戻す開幕戦白星",
+      "publishedAt": "2026-12-13T21:03:58+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDF3HX3VDFUTQP00HM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-14T09:29:13.625524+09:00"
+  "updatedAt": "2026-12-14T18:13:13.224761+09:00"
 }
