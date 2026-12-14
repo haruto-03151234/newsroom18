@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-13T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-13-12",
+  "lastCompletedEnd": "2026-12-13T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-13-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -34390,7 +34390,68 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDD4SJGVDDUTQP01KM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-13-18",
+      "title": "鹿児島県奄美地方を除く気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-13T16:08:06+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261213070807_0_VPCJ50_460100.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261213071648_0_VPFJ50_460100.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261213071752_0_VPFJ50_460040.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261213072638_0_VPFJ50_471000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261213072831_0_VPCJ50_471000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261213074023_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-18",
+      "title": "nyで中国移民が暴行死顔を何度も踏まれ黒人対アジア系に警鐘",
+      "publishedAt": "2026-12-13T17:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC5STLVDCUHBI013M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-18",
+      "title": "飲酒運転で正面衝突対向車の3人にけがさせた疑い男を現行犯逮捕",
+      "publishedAt": "2026-12-13T16:37:29+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDF2G0LVDFUTNB002M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-18",
+      "title": "アメリカ中間選挙下院は民主党1990年以来の大勝で確定",
+      "publishedAt": "2026-12-13T16:14:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90845"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-18",
+      "title": "東京ビッグサイトのイベントで男性が刃物で自傷警視庁が現行犯逮捕",
+      "publishedAt": "2026-12-13T16:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDF255GVDFOXIE008M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-18",
+      "title": "南京事件追悼式典で中国副首相軍国主義再燃決して許さない",
+      "publishedAt": "2026-12-13T15:01:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90815"
+      ]
+    },
+    {
+      "editionId": "2026-12-13-18",
+      "title": "中国一帯一路の一環マレーシアの鉄道が一部区間で開通",
+      "publishedAt": "2026-12-13T14:53:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90813"
+      ]
     }
   ],
-  "updatedAt": "2026-12-14T01:53:16.090826+09:00"
+  "updatedAt": "2026-12-14T09:29:13.625524+09:00"
 }

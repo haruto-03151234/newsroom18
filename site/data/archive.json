@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:53:16.090826+09:00",
+  "updatedAt": "2026-12-14T09:29:13.625524+09:00",
   "editions": [
+    {
+      "id": "2026-12-13-18",
+      "path": "data/editions/2026-12-13-18.json",
+      "dataUrl": "data/editions/2026-12-13-18.json",
+      "generatedAt": "2026-12-14T09:29:13.625524+09:00",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "label": "夕方6時版",
+      "coverageLabel": "12月13日 12:00〜12月13日 18:00",
+      "headline": "鹿児島県（奄美地方を除く）気象解説情報（大雨・落雷・突風）",
+      "articleCount": 7,
+      "categories": {
+        "国内": 1,
+        "海外": 4,
+        "社会": 2
+      }
+    },
     {
       "id": "2026-12-13-12",
       "path": "data/editions/2026-12-13-12.json",
