@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-14T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-14-06",
+  "lastCompletedEnd": "2026-12-14T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-14-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -34504,7 +34504,97 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDF3HX3VDFUTQP00HM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-14-12",
+      "title": "もうかるはずがダマされるsns型投資詐欺",
+      "publishedAt": "2026-12-14T11:00:00+09:00",
+      "urls": [
+        "https://www.gov-online.go.jp/article/202612/radio-3871.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-12",
+      "title": "沖縄地方気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-14T10:43:11+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261214014311_0_VPCJ50_471000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261214014409_0_VPFJ50_473000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261214014454_0_VPFJ50_474000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-12",
+      "title": "ソースネクストの会員情報api認証なしで3年間外部アクセス可能だったパスワード平文流出の原因公表",
+      "publishedAt": "2026-12-14T11:34:33+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/14/2000003993"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-12",
+      "title": "openaiリーマン予想やabc予想の証明を主張aiが生成した論文原稿12本を公開",
+      "publishedAt": "2026-12-14T11:31:32+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/14/2000003992"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-12",
+      "title": "ノーベル賞授賞式終えそ合さん帰国大変よい経験だった",
+      "publishedAt": "2026-12-14T11:16:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91062"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-12",
+      "title": "スキージャンプ男子w杯小林陵侑が今季初勝利",
+      "publishedAt": "2026-12-14T11:09:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91067"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-12",
+      "title": "セコム系サーバ証明書が19日に一斉失効緊急対応が必要に大学や公的機関に広く影響nii・jprs発行分も",
+      "publishedAt": "2026-12-14T08:55:41+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/14/2000003987"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-12",
+      "title": "消せない広告苦情が急増背景にネット広告の収益構造",
+      "publishedAt": "2026-12-14T07:28:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90949"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-12",
+      "title": "刺せの声かけ立ち止まって考える宮城高野連の問いかけに賛否",
+      "publishedAt": "2026-12-14T07:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD72RVFVD7UNHB00PM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-12",
+      "title": "格差解消は矛盾アダム・スミスに通じる大リーグ経済学者に聞く",
+      "publishedAt": "2026-12-14T06:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC4FQ6VDCUTQP02PM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-12",
+      "title": "課題解決は大学生とともにオリックスがプレゼン企画を続ける理由",
+      "publishedAt": "2026-12-14T06:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDF2R50VDFPTQP004M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-14T18:13:13.224761+09:00"
+  "updatedAt": "2026-12-15T03:14:56.916592+09:00"
 }

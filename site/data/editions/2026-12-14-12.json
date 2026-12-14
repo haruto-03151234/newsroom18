@@ -1,0 +1,898 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-15T03:14:56.916592+09:00",
+  "summary": "対象時間帯の5配信元のニュースを11本に整理しました。うち重要ニュースは2本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-14-12",
+    "date": "2026-12-14",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-14T06:00:00+09:00",
+    "to": "2026-12-14T12:00:00+09:00",
+    "start": "2026-12-14T06:00:00+09:00",
+    "end": "2026-12-14T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月14日 06:00〜12月14日 12:00"
+  },
+  "stats": {
+    "articleCount": 11,
+    "categoryCounts": {
+      "社会": 1,
+      "国内": 1,
+      "テクノロジー": 3,
+      "海外": 1,
+      "スポーツ": 4,
+      "科学": 1
+    },
+    "sourceCount": 13,
+    "publisherCount": 5,
+    "publisherCounts": {
+      "asahi": 3,
+      "gov-online": 1,
+      "itmedia": 3,
+      "jma": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 2,
+      "brief": 9
+    },
+    "feedFailureCount": 1
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース"
+  ],
+  "articles": [
+    {
+      "id": "06da26cf64cbcf56",
+      "slug": "2026-12-14-12-06da26cf",
+      "publishedAt": "2026-12-14T11:00:00+09:00",
+      "updatedAt": "2026-12-15T03:14:56.916592+09:00",
+      "title": "もうかるはずが、ダマされる! SNS型投資詐欺",
+      "dek": "12月14日 11:00更新。という投資広告。",
+      "summary": "という投資広告。「SNS型投資詐欺」は、SNSを通じて投資話を持ちかけ、お金をだまし取る詐欺です。著名人になりすました広告やダイレクトメッセージなどをきっかけに、LINEなどの別のSNS上に作られた投資グループに誘導し、偽の成功談を次々と投稿して信用させ、投資金や手数料などの名目でお金を振り込ませます。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "もうかるはずがダマされるsns型投資詐欺"
+      ],
+      "facts": [
+        "という投資広告。",
+        "「SNS型投資詐欺」は、SNSを通じて投資話を持ちかけ、お金をだまし取る詐欺です。",
+        "著名人になりすました広告やダイレクトメッセージなどをきっかけに、LINEなどの別のSNS上に作られた投資グループに誘導し、偽の成功談を次々と投稿して信用させ、投資金や手数料などの名目でお金を振り込ませます。",
+        "というようなバナー広告を目にすることがあるよね。",
+        "松井 はい、あります。",
+        "私は「必ずもうかる投資話は、絶対にない」と思っているので、そういう広告はスルーするようにしています。",
+        "スルーが正解です!",
+        "今日のテーマ「SNS型投資詐欺」というのは、オレオレ詐欺など特殊詐欺の一種で、投資をすれば利益が得られると信じ込ませて、投資アプリ等で実際には存在しない利益を見せたりして信用させた後、投資金や利益の出金などの名目でお金をだまし取る詐欺ですね。",
+        "単純計算で、1件当たりおよそ1,358万円もだまし取られていることになります。",
+        "かなり大きな金額ですよね。"
+      ],
+      "impactPoints": [
+        "SNS型投資詐欺の特徴の一つが被害額の大きさで、昨年(2025年)の一件当たりの被害額は約1,358万円。",
+        "では、こうした詐欺の被害に遭わないためには、どのようなことに気を付ければよいのでしょうか?",
+        "番組では、SNS型投資詐欺の被害の実態や巧妙化する詐欺の手口、怪しい投資話を見分けるポイントなどについて、再現ドラマを通してご紹介します。",
+        "昨年(2025年)、特殊詐欺の中で最も被害額が大きかったのが、このSNS型投資詐欺。",
+        "被害総額は1,288億円。"
+      ],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "という投資広告。「SNS型投資詐欺」は、SNSを通じて投資話を持ちかけ、お金をだまし取る詐欺です。著名人になりすました広告やダイレクトメッセージなどをきっかけに、LINEなどの別のSNS上に作られた投資グループに誘導し、偽の成功談を次々と投稿して信用させ、投資金や手数料などの名目でお金を振り込ませます。",
+        "SNS型投資詐欺の特徴の一つが被害額の大きさで、昨年(2025年)の一件当たりの被害額は約1,358万円。",
+        "では、こうした詐欺の被害に遭わないためには、どのようなことに気を付ければよいのでしょうか?",
+        "番組では、SNS型投資詐欺の被害の実態や巧妙化する詐欺の手口、怪しい投資話を見分けるポイントなどについて、再現ドラマを通してご紹介します。",
+        "昨年(2025年)、特殊詐欺の中で最も被害額が大きかったのが、このSNS型投資詐欺。",
+        "被害総額は1,288億円。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "という投資広告。",
+            "「SNS型投資詐欺」は、SNSを通じて投資話を持ちかけ、お金をだまし取る詐欺です。",
+            "著名人になりすました広告やダイレクトメッセージなどをきっかけに、LINEなどの別のSNS上に作られた投資グループに誘導し、偽の成功談を次々と投稿して信用させ、投資金や手数料などの名目でお金を振り込ませます。",
+            "というようなバナー広告を目にすることがあるよね。",
+            "松井 はい、あります。",
+            "私は「必ずもうかる投資話は、絶対にない」と思っているので、そういう広告はスルーするようにしています。",
+            "スルーが正解です!",
+            "今日のテーマ「SNS型投資詐欺」というのは、オレオレ詐欺など特殊詐欺の一種で、投資をすれば利益が得られると信じ込ませて、投資アプリ等で実際には存在しない利益を見せたりして信用させた後、投資金や利益の出金などの名目でお金をだまし取る詐欺ですね。",
+            "単純計算で、1件当たりおよそ1,358万円もだまし取られていることになります。",
+            "かなり大きな金額ですよね。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "SNS型投資詐欺の特徴の一つが被害額の大きさで、昨年(2025年)の一件当たりの被害額は約1,358万円。",
+            "では、こうした詐欺の被害に遭わないためには、どのようなことに気を付ければよいのでしょうか?",
+            "番組では、SNS型投資詐欺の被害の実態や巧妙化する詐欺の手口、怪しい投資話を見分けるポイントなどについて、再現ドラマを通してご紹介します。",
+            "昨年(2025年)、特殊詐欺の中で最も被害額が大きかったのが、このSNS型投資詐欺。",
+            "被害総額は1,288億円。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T11:00:00+09:00",
+          "text": "政府広報オンラインの公開情報を確認",
+          "source": "政府広報オンライン"
+        },
+        {
+          "at": "2026-12-15T03:14:56.916592+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "政府広報オンライン",
+          "publisherId": "gov-online",
+          "links": [
+            {
+              "title": "もうかるはずが、ダマされる!SNS型投資詐欺",
+              "url": "https://www.gov-online.go.jp/article/202612/radio-3871.html",
+              "publishedAt": "2026-12-14T11:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T11:00:00+09:00",
+          "keyPoints": [
+            "政府広報オンラインの公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "b5af455464bdf553",
+      "slug": "2026-12-14-12-b5af4554",
+      "publishedAt": "2026-12-14T10:43:11+09:00",
+      "updatedAt": "2026-12-15T03:14:56.916592+09:00",
+      "title": "沖縄地方気象解説情報（大雨・落雷・突風）",
+      "dek": "12月14日 10:43〜12月14日 10:44更新。沖縄本島地方では、14日夕方にかけて落雷や竜巻などの激しい突風に十分注意してください。",
+      "summary": "沖縄本島地方では、14日夕方にかけて落雷や竜巻などの激しい突風に十分注意してください。また、宮古島地方と大東島地方では、14日は落雷や突風、急な強い雨に注意してください。なお、先島諸島では、警報級の大雨となるおそれはなくなりました。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "沖縄地方気象解説情報大雨落雷突風"
+      ],
+      "facts": [
+        "[気象概況] 発達した雨雲は、八重山地方の南海上に遠ざかっています。"
+      ],
+      "impactPoints": [
+        "沖縄本島地方では、14日夕方にかけて落雷や竜巻などの激しい突風に十分注意してください。",
+        "また、宮古島地方と大東島地方では、14日は落雷や突風、急な強い雨に注意してください。",
+        "[気象概況] 沖縄地方では、近海にある前線の影響で大気の状態が非常に不安定となっています。",
+        "[防災事項] 沖縄本島地方では、14日夕方にかけて落雷や竜巻などの激しい突風に十分注意してください。",
+        "これで、「沖縄地方気象解説情報(大雨・落雷・突風)」は終了します。",
+        "宮古島地方では、14日昼過ぎにかけて落雷や突風、急な強い雨に注意してください。",
+        "[気象概況] 宮古島地方では、前線の影響で大気の状態が不安定となっています。",
+        "[防災事項] 宮古島地方では、14日昼過ぎにかけて落雷や突風、急な強い雨に注意してください。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "なお、先島諸島では、警報級の大雨となるおそれはなくなりました。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "今後は、「沖縄本島地方気象解説情報(落雷・突風)」を参照してください。",
+        "なお、警報級の大雨となる可能性は小さくなりました。",
+        "八重山地方では、警報級の大雨や落雷、竜巻などの激しい突風のおそれはなくなりました。",
+        "[防災事項] 八重山地方では、警報級の大雨や落雷、竜巻などの激しい突風のおそれはなくなりました。"
+      ],
+      "body": [
+        "沖縄本島地方では、14日夕方にかけて落雷や竜巻などの激しい突風に十分注意してください。また、宮古島地方と大東島地方では、14日は落雷や突風、急な強い雨に注意してください。なお、先島諸島では、警報級の大雨となるおそれはなくなりました。",
+        "[気象概況] 沖縄地方では、近海にある前線の影響で大気の状態が非常に不安定となっています。",
+        "[防災事項] 沖縄本島地方では、14日夕方にかけて落雷や竜巻などの激しい突風に十分注意してください。",
+        "これで、「沖縄地方気象解説情報(大雨・落雷・突風)」は終了します。",
+        "宮古島地方では、14日昼過ぎにかけて落雷や突風、急な強い雨に注意してください。",
+        "[気象概況] 宮古島地方では、前線の影響で大気の状態が不安定となっています。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "今後は、「沖縄本島地方気象解説情報(落雷・突風)」を参照してください。",
+        "なお、警報級の大雨となる可能性は小さくなりました。",
+        "八重山地方では、警報級の大雨や落雷、竜巻などの激しい突風のおそれはなくなりました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "[気象概況] 発達した雨雲は、八重山地方の南海上に遠ざかっています。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "沖縄本島地方では、14日夕方にかけて落雷や竜巻などの激しい突風に十分注意してください。",
+            "また、宮古島地方と大東島地方では、14日は落雷や突風、急な強い雨に注意してください。",
+            "[気象概況] 沖縄地方では、近海にある前線の影響で大気の状態が非常に不安定となっています。",
+            "[防災事項] 沖縄本島地方では、14日夕方にかけて落雷や竜巻などの激しい突風に十分注意してください。",
+            "これで、「沖縄地方気象解説情報(大雨・落雷・突風)」は終了します。",
+            "宮古島地方では、14日昼過ぎにかけて落雷や突風、急な強い雨に注意してください。",
+            "[気象概況] 宮古島地方では、前線の影響で大気の状態が不安定となっています。",
+            "[防災事項] 宮古島地方では、14日昼過ぎにかけて落雷や突風、急な強い雨に注意してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "なお、先島諸島では、警報級の大雨となるおそれはなくなりました。",
+            "[補足事項] 今後発表する防災気象情報に留意してください。",
+            "今後は、「沖縄本島地方気象解説情報(落雷・突風)」を参照してください。",
+            "なお、警報級の大雨となる可能性は小さくなりました。",
+            "八重山地方では、警報級の大雨や落雷、竜巻などの激しい突風のおそれはなくなりました。",
+            "[防災事項] 八重山地方では、警報級の大雨や落雷、竜巻などの激しい突風のおそれはなくなりました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T10:44:54+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-15T03:14:56.916592+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "沖縄地方気象解説情報（大雨・落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261214014311_0_VPCJ50_471000.xml",
+              "publishedAt": "2026-12-14T10:43:11+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "宮古島地方気象解説情報（大雨・落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261214014409_0_VPFJ50_473000.xml",
+              "publishedAt": "2026-12-14T10:44:08+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "八重山地方気象解説情報（大雨・落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261214014454_0_VPFJ50_474000.xml",
+              "publishedAt": "2026-12-14T10:44:54+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T10:44:54+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 3,
+      "freshSourceCount": 3,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "085f1d8578079882",
+      "slug": "2026-12-14-12-085f1d85",
+      "publishedAt": "2026-12-14T11:34:33+09:00",
+      "updatedAt": "2026-12-15T03:14:56.916592+09:00",
+      "title": "ソースネクストの会員情報API、認証なしで3年間外部アクセス可能だった 「パスワード平文流出」の原因公表",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T11:34:33+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-15T03:14:56.916592+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "ソースネクストの会員情報API、認証なしで3年間外部アクセス可能だった 「パスワード平文流出」の原因公表",
+              "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003993",
+              "publishedAt": "2026-12-14T11:34:33+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T11:34:33+09:00",
+          "keyPoints": [
+            "ソースネクストの会員情報API、認証なしで3年間外部アクセス可能だった 「パスワード平文流出」の原因公表"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "c425ec971807e5f5",
+      "slug": "2026-12-14-12-c425ec97",
+      "publishedAt": "2026-12-14T11:31:32+09:00",
+      "updatedAt": "2026-12-15T03:14:56.916592+09:00",
+      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T11:31:32+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-15T03:14:56.916592+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+              "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992",
+              "publishedAt": "2026-12-14T11:31:32+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T11:31:32+09:00",
+          "keyPoints": [
+            "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "6409a54a6aa2ba49",
+      "slug": "2026-12-14-12-6409a54a",
+      "publishedAt": "2026-12-14T11:16:00+09:00",
+      "updatedAt": "2026-12-15T03:14:56.916592+09:00",
+      "title": "ノーベル賞授賞式終えそ※合さん帰国 “大変よい経験だった”",
+      "dek": "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。",
+      "summary": "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T11:16:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-15T03:14:56.916592+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ノーベル賞授賞式終えそ※合さん帰国 “大変よい経験だった”",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91062",
+              "publishedAt": "2026-12-14T11:16:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T11:16:00+09:00",
+          "keyPoints": [
+            "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "df9c3671481b7513",
+      "slug": "2026-12-14-12-df9c3671",
+      "publishedAt": "2026-12-14T11:09:00+09:00",
+      "updatedAt": "2026-12-15T03:14:56.916592+09:00",
+      "title": "スキージャンプ男子W杯 小林陵侑が今季初勝利",
+      "dek": "スキージャンプ男子のワールドカップ第8戦がドイツで行われ、小林陵侑選手が今シーズンの初勝利をあげました。",
+      "summary": "スキージャンプ男子のワールドカップ第8戦がドイツで行われ、小林陵侑選手が今シーズンの初勝利をあげました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "スキージャンプ男子のワールドカップ第8戦がドイツで行われ、小林陵侑選手が今シーズンの初勝利をあげました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "スキージャンプ男子のワールドカップ第8戦がドイツで行われ、小林陵侑選手が今シーズンの初勝利をあげました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "スキージャンプ男子のワールドカップ第8戦がドイツで行われ、小林陵侑選手が今シーズンの初勝利をあげました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T11:09:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-15T03:14:56.916592+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "スキージャンプ男子W杯 小林陵侑が今季初勝利",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91067",
+              "publishedAt": "2026-12-14T11:09:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T11:09:00+09:00",
+          "keyPoints": [
+            "スキージャンプ男子のワールドカップ第8戦がドイツで行われ、小林陵侑選手が今シーズンの初勝利をあげました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "f297ed1d1c4c8cdd",
+      "slug": "2026-12-14-12-f297ed1d",
+      "publishedAt": "2026-12-14T08:55:41+09:00",
+      "updatedAt": "2026-12-15T03:14:56.916592+09:00",
+      "title": "セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に 大学や公的機関に広く影響 NII・JPRS発行分も",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T08:55:41+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-15T03:14:56.916592+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に 大学や公的機関に広く影響 NII・JPRS発行分も",
+              "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003987",
+              "publishedAt": "2026-12-14T08:55:41+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T08:55:41+09:00",
+          "keyPoints": [
+            "セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に 大学や公的機関に広く影響 NII・JPRS発行分も"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "c501068b84d1d9d1",
+      "slug": "2026-12-14-12-c501068b",
+      "publishedAt": "2026-12-14T07:28:00+09:00",
+      "updatedAt": "2026-12-15T03:14:56.916592+09:00",
+      "title": "“消せない広告”苦情が急増 背景にネット広告の収益構造",
+      "dek": "スマートフォンの画面に表示された広告の閉じ方がわかりにくいなど、「消せない広告」に対する苦情が近年、急増していることがJARO＝日本広告審査機構のまとめでわかりました。",
+      "summary": "スマートフォンの画面に表示された広告の閉じ方がわかりにくいなど、「消せない広告」に対する苦情が近年、急増していることがJARO＝日本広告審査機構のまとめでわかりました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "スマートフォンの画面に表示された広告の閉じ方がわかりにくいなど、「消せない広告」に対する苦情が近年、急増していることがJARO＝日本広告審査機構のまとめでわかりました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "スマートフォンの画面に表示された広告の閉じ方がわかりにくいなど、「消せない広告」に対する苦情が近年、急増していることがJARO＝日本広告審査機構のまとめでわかりました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "スマートフォンの画面に表示された広告の閉じ方がわかりにくいなど、「消せない広告」に対する苦情が近年、急増していることがJARO＝日本広告審査機構のまとめでわかりました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T07:28:00+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-15T03:14:56.916592+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "“消せない広告”苦情が急増 背景にネット広告の収益構造",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90949",
+              "publishedAt": "2026-12-14T07:28:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T07:28:00+09:00",
+          "keyPoints": [
+            "スマートフォンの画面に表示された広告の閉じ方がわかりにくいなど、「消せない広告」に対する苦情が近年、急増していることがJARO＝日本広告審査機構のまとめでわかりました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "754bc3605f2c7cab",
+      "slug": "2026-12-14-12-754bc360",
+      "publishedAt": "2026-12-14T07:00:00+09:00",
+      "updatedAt": "2026-12-15T03:14:56.916592+09:00",
+      "title": "「刺せ」の声かけ、立ち止まって考える 宮城高野連の問いかけに賛否",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T07:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-15T03:14:56.916592+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "「刺せ」の声かけ、立ち止まって考える 宮城高野連の問いかけに賛否",
+              "url": "https://www.asahi.com/articles/ASVD72RVFVD7UNHB00PM.html",
+              "publishedAt": "2026-12-14T07:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T07:00:00+09:00",
+          "keyPoints": [
+            "「刺せ」の声かけ、立ち止まって考える 宮城高野連の問いかけに賛否"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "d3d71a0bf2e6fccc",
+      "slug": "2026-12-14-12-d3d71a0b",
+      "publishedAt": "2026-12-14T06:30:00+09:00",
+      "updatedAt": "2026-12-15T03:14:56.916592+09:00",
+      "title": "格差解消は矛盾？ アダム・スミスに通じる大リーグ 経済学者に聞く",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T06:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-15T03:14:56.916592+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "格差解消は矛盾？ アダム・スミスに通じる大リーグ 経済学者に聞く",
+              "url": "https://www.asahi.com/articles/ASVDC4FQ6VDCUTQP02PM.html",
+              "publishedAt": "2026-12-14T06:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T06:30:00+09:00",
+          "keyPoints": [
+            "格差解消は矛盾？ アダム・スミスに通じる大リーグ 経済学者に聞く"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "92acb7008a4f22d8",
+      "slug": "2026-12-14-12-92acb700",
+      "publishedAt": "2026-12-14T06:00:00+09:00",
+      "updatedAt": "2026-12-15T03:14:56.916592+09:00",
+      "title": "課題解決は大学生とともに オリックスがプレゼン企画を続ける理由",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T06:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-15T03:14:56.916592+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "課題解決は大学生とともに オリックスがプレゼン企画を続ける理由",
+              "url": "https://www.asahi.com/articles/ASVDF2R50VDFPTQP004M.html",
+              "publishedAt": "2026-12-14T06:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T06:00:00+09:00",
+          "keyPoints": [
+            "課題解決は大学生とともに オリックスがプレゼン企画を続ける理由"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    }
+  ]
+}
