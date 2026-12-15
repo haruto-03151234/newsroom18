@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-15T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-15-06",
+  "lastCompletedEnd": "2026-12-15T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-15-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -34772,7 +34772,79 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261214de91492"
       ]
+    },
+    {
+      "editionId": "2026-12-15-12",
+      "title": "イタリアからの乾燥熟成豚肉の輸入再開に係る家畜衛生条件の合意について",
+      "publishedAt": "2026-12-15T08:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261215.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-12",
+      "title": "g20会場高市首相トランプ大統領と短時間接触執務室案内も",
+      "publishedAt": "2026-12-15T11:42:27+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91637"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-12",
+      "title": "hashicorp社内の開発システムとクラウドサービスへの不正アクセス検知ユーザーに設定や監視の強化呼びかけ",
+      "publishedAt": "2026-12-15T11:16:51+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/15/2000004033"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-12",
+      "title": "300万円でも売れるトイレ個室の動画広告出稿企業なぜ増加",
+      "publishedAt": "2026-12-15T10:47:10+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/14/2000003965"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-12",
+      "title": "googlegeminiliveをaiエージェントに進化会話終了後も作業を継続日本でも無料提供",
+      "publishedAt": "2026-12-15T10:18:52+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/15/2000004030"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-12",
+      "title": "アマゾン保護など訴えた先住民族指導者が死去",
+      "publishedAt": "2026-12-15T09:53:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91589"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-12",
+      "title": "ロシア年末年始など停戦発表もウクライナ違反時には対抗措置",
+      "publishedAt": "2026-12-15T08:04:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91575"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-12",
+      "title": "関東・東京地区の21世紀枠候補秋に県16強の湘南春の選抜野球",
+      "publishedAt": "2026-12-15T07:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDG3SHRVDGULOB00XM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-12",
+      "title": "新スタジアム整備候補地に遺跡保護の観点を考古学者ら要望",
+      "publishedAt": "2026-12-15T06:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDG31PNVDGPPZB001M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-16T00:09:08.768842+09:00"
+  "updatedAt": "2026-12-16T07:26:21.748262+09:00"
 }

@@ -1,0 +1,688 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-16T07:26:21.748262+09:00",
+  "summary": "対象時間帯の4配信元のニュースを9本に整理しました。うち重要ニュースは1本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-15-12",
+    "date": "2026-12-15",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-15T06:00:00+09:00",
+    "to": "2026-12-15T12:00:00+09:00",
+    "start": "2026-12-15T06:00:00+09:00",
+    "end": "2026-12-15T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月15日 06:00〜12月15日 12:00"
+  },
+  "stats": {
+    "articleCount": 9,
+    "categoryCounts": {
+      "経済": 2,
+      "海外": 3,
+      "テクノロジー": 2,
+      "スポーツ": 1,
+      "社会": 1
+    },
+    "sourceCount": 9,
+    "publisherCount": 4,
+    "publisherCounts": {
+      "asahi": 2,
+      "itmedia": 3,
+      "maff": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 1,
+      "brief": 8
+    },
+    "feedFailureCount": 3
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories",
+    "農林水産省 報道発表資料"
+  ],
+  "articles": [
+    {
+      "id": "02e3025a4a0fcdd6",
+      "slug": "2026-12-15-12-02e3025a",
+      "publishedAt": "2026-12-15T08:00:00+09:00",
+      "updatedAt": "2026-12-16T07:26:21.748262+09:00",
+      "title": "イタリアからの乾燥熟成豚肉の輸入再開に係る家畜衛生条件の合意について",
+      "dek": "12月15日 08:00更新。プレスリリース イタリアにおいて、令和4年1月、アフリカ豚熱の発生が確認されたことから、我が国は、同国産豚肉及び豚肉製品の輸入を停止しています。",
+      "summary": "プレスリリース イタリアにおいて、令和4年1月、アフリカ豚熱の発生が確認されたことから、我が国は、同国産豚肉及び豚肉製品の輸入を停止しています。農林水産省は、令和4年2月、イタリア政府から、一定の処理を条件としたイタリア産乾燥熟成豚肉の輸入再開について要請があったことから、検疫当局間で輸入再開の条件について検疫協議を進めてきました。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "イタリアからの乾燥熟成豚肉の輸入再開に係る家畜衛生条件の合意について"
+      ],
+      "facts": [
+        "プレスリリース イタリアにおいて、令和4年1月、アフリカ豚熱の発生が確認されたことから、我が国は、同国産豚肉及び豚肉製品の輸入を停止しています。",
+        "農林水産省は、令和4年2月、イタリア政府から、一定の処理を条件としたイタリア産乾燥熟成豚肉の輸入再開について要請があったことから、検疫当局間で輸入再開の条件について検疫協議を進めてきました。",
+        "令和8年10月29日(木曜日)、食料・農業・農村政策審議会家畜衛生部会から、イタリア産乾燥熟成豚肉の輸入について、適切なリスク管理措置(※1)を講じることにより、我が国にアフリカ豚熱、豚熱及び口蹄疫が侵入するリスクは極めて低いとの答申を得ました。",
+        "その後、リスク評価の結果を踏まえてイタリア当局と協議を行い、家畜衛生条件(※2)について合意しました。",
+        "令和8年12月16日(水曜日)付けで発効となります。",
+        "なお、同国は現在もアフリカ豚熱が発生しているため、同国からの豚肉及び豚肉製品は、引き続き輸入を停止しており、日本が求めるアフリカ豚熱ウイルスを不活化する処理が行われた乾燥熟成豚肉及び加熱処理豚肉等に限り輸入が認められます。",
+        "また、今回の家畜衛生条件の合意によって、直ちにイタリアからの乾燥熟成豚肉の輸入が開始されるものではありません。",
+        "(※1)アフリカ豚熱、豚熱及び口蹄疫の発生がない地域で出荷前90日間飼養された豚に由来する豚肉を原料とし、400日以上の乾燥熟成を行うこと等によりこれらの疾病のウイルスを不活化すること。",
+        "(※2)動物や畜産物の輸入に際し、動物検疫の観点から、我が国が相手国に求める条件 消費・安全局動物衛生課 担当者:リスク分析班 代表:03-3502-8111(内線4584) ダイヤルイン:03-3502-8295。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "今後、日本政府が現地調査を実施し、家畜衛生条件を満たしていることが確認された乾燥熟成豚肉製造施設を指定した後、当該施設からの輸入が可能となります。"
+      ],
+      "body": [
+        "プレスリリース イタリアにおいて、令和4年1月、アフリカ豚熱の発生が確認されたことから、我が国は、同国産豚肉及び豚肉製品の輸入を停止しています。農林水産省は、令和4年2月、イタリア政府から、一定の処理を条件としたイタリア産乾燥熟成豚肉の輸入再開について要請があったことから、検疫当局間で輸入再開の条件について検疫協議を進めてきました。",
+        "今後、日本政府が現地調査を実施し、家畜衛生条件を満たしていることが確認された乾燥熟成豚肉製造施設を指定した後、当該施設からの輸入が可能となります。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プレスリリース イタリアにおいて、令和4年1月、アフリカ豚熱の発生が確認されたことから、我が国は、同国産豚肉及び豚肉製品の輸入を停止しています。",
+            "農林水産省は、令和4年2月、イタリア政府から、一定の処理を条件としたイタリア産乾燥熟成豚肉の輸入再開について要請があったことから、検疫当局間で輸入再開の条件について検疫協議を進めてきました。",
+            "令和8年10月29日(木曜日)、食料・農業・農村政策審議会家畜衛生部会から、イタリア産乾燥熟成豚肉の輸入について、適切なリスク管理措置(※1)を講じることにより、我が国にアフリカ豚熱、豚熱及び口蹄疫が侵入するリスクは極めて低いとの答申を得ました。",
+            "その後、リスク評価の結果を踏まえてイタリア当局と協議を行い、家畜衛生条件(※2)について合意しました。",
+            "令和8年12月16日(水曜日)付けで発効となります。",
+            "なお、同国は現在もアフリカ豚熱が発生しているため、同国からの豚肉及び豚肉製品は、引き続き輸入を停止しており、日本が求めるアフリカ豚熱ウイルスを不活化する処理が行われた乾燥熟成豚肉及び加熱処理豚肉等に限り輸入が認められます。",
+            "また、今回の家畜衛生条件の合意によって、直ちにイタリアからの乾燥熟成豚肉の輸入が開始されるものではありません。",
+            "(※1)アフリカ豚熱、豚熱及び口蹄疫の発生がない地域で出荷前90日間飼養された豚に由来する豚肉を原料とし、400日以上の乾燥熟成を行うこと等によりこれらの疾病のウイルスを不活化すること。",
+            "(※2)動物や畜産物の輸入に際し、動物検疫の観点から、我が国が相手国に求める条件 消費・安全局動物衛生課 担当者:リスク分析班 代表:03-3502-8111(内線4584) ダイヤルイン:03-3502-8295。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "今後、日本政府が現地調査を実施し、家畜衛生条件を満たしていることが確認された乾燥熟成豚肉製造施設を指定した後、当該施設からの輸入が可能となります。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T08:00:00+09:00",
+          "text": "農林水産省 報道発表資料の公開情報を確認",
+          "source": "農林水産省 報道発表資料"
+        },
+        {
+          "at": "2026-12-16T07:26:21.748262+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "農林水産省 報道発表資料",
+          "publisherId": "maff",
+          "links": [
+            {
+              "title": "イタリアからの乾燥熟成豚肉の輸入再開に係る家畜衛生条件の合意について",
+              "url": "https://www.maff.go.jp/j/press/syouan/douei/261215.html",
+              "publishedAt": "2026-12-15T08:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T08:00:00+09:00",
+          "keyPoints": [
+            "農林水産省 報道発表資料の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "b0c485e6f680eddb",
+      "slug": "2026-12-15-12-b0c485e6",
+      "publishedAt": "2026-12-15T11:42:27+09:00",
+      "updatedAt": "2026-12-16T07:26:21.748262+09:00",
+      "title": "G20会場 高市首相 トランプ大統領と短時間接触 執務室案内も",
+      "dek": "アメリカを訪問中の高市総理大臣はG20サミット＝主要20か国の首脳会議の会場となっているフロリダ州マイアミのゴルフリゾート施設でトランプ大統領と短時間、接触しました。",
+      "summary": "アメリカを訪問中の高市総理大臣はG20サミット＝主要20か国の首脳会議の会場となっているフロリダ州マイアミのゴルフリゾート施設でトランプ大統領と短時間、接触しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカを訪問中の高市総理大臣はG20サミット＝主要20か国の首脳会議の会場となっているフロリダ州マイアミのゴルフリゾート施設でトランプ大統領と短時間、接触しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカを訪問中の高市総理大臣はG20サミット＝主要20か国の首脳会議の会場となっているフロリダ州マイアミのゴルフリゾート施設でトランプ大統領と短時間、接触しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカを訪問中の高市総理大臣はG20サミット＝主要20か国の首脳会議の会場となっているフロリダ州マイアミのゴルフリゾート施設でトランプ大統領と短時間、接触しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T11:42:27+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-16T07:26:21.748262+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "G20会場 高市首相 トランプ大統領と短時間接触 執務室案内も",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91637",
+              "publishedAt": "2026-12-15T11:42:27+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T11:42:27+09:00",
+          "keyPoints": [
+            "アメリカを訪問中の高市総理大臣はG20サミット＝主要20か国の首脳会議の会場となっているフロリダ州マイアミのゴルフリゾート施設でトランプ大統領と短時間、接触しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "1cf7738b44ae8b44",
+      "slug": "2026-12-15-12-1cf7738b",
+      "publishedAt": "2026-12-15T11:16:51+09:00",
+      "updatedAt": "2026-12-16T07:26:21.748262+09:00",
+      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知 ユーザーに設定や監視の強化呼びかけ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T11:16:51+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-16T07:26:21.748262+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知 ユーザーに設定や監視の強化呼びかけ",
+              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004033",
+              "publishedAt": "2026-12-15T11:16:51+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T11:16:51+09:00",
+          "keyPoints": [
+            "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知 ユーザーに設定や監視の強化呼びかけ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "ee481560b6b5d94e",
+      "slug": "2026-12-15-12-ee481560",
+      "publishedAt": "2026-12-15T10:47:10+09:00",
+      "updatedAt": "2026-12-16T07:26:21.748262+09:00",
+      "title": "300万円でも売れる「トイレ個室の動画広告」 出稿企業なぜ増加",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T10:47:10+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-16T07:26:21.748262+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "300万円でも売れる「トイレ個室の動画広告」 出稿企業なぜ増加",
+              "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003965",
+              "publishedAt": "2026-12-15T10:47:10+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T10:47:10+09:00",
+          "keyPoints": [
+            "300万円でも売れる「トイレ個室の動画広告」 出稿企業なぜ増加"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "6ccd7ed1077a2d35",
+      "slug": "2026-12-15-12-6ccd7ed1",
+      "publishedAt": "2026-12-15T10:18:52+09:00",
+      "updatedAt": "2026-12-16T07:26:21.748262+09:00",
+      "title": "Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T10:18:52+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-16T07:26:21.748262+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供",
+              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004030",
+              "publishedAt": "2026-12-15T10:18:52+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T10:18:52+09:00",
+          "keyPoints": [
+            "Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "c993ccf80cb781dd",
+      "slug": "2026-12-15-12-c993ccf8",
+      "publishedAt": "2026-12-15T09:53:00+09:00",
+      "updatedAt": "2026-12-16T07:26:21.748262+09:00",
+      "title": "アマゾン保護など訴えた先住民族指導者が死去",
+      "dek": "アマゾンの熱帯雨林の保護や先住民族の権利擁護を訴えてきたブラジルの先住民族の指導者、ラオニ・メトゥティレ氏が14日、亡くなりました。",
+      "summary": "アマゾンの熱帯雨林の保護や先住民族の権利擁護を訴えてきたブラジルの先住民族の指導者、ラオニ・メトゥティレ氏が14日、亡くなりました。 94歳でした。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アマゾンの熱帯雨林の保護や先住民族の権利擁護を訴えてきたブラジルの先住民族の指導者、ラオニ・メトゥティレ氏が14日、亡くなりました。",
+        "94歳でした。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アマゾンの熱帯雨林の保護や先住民族の権利擁護を訴えてきたブラジルの先住民族の指導者、ラオニ・メトゥティレ氏が14日、亡くなりました。 94歳でした。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アマゾンの熱帯雨林の保護や先住民族の権利擁護を訴えてきたブラジルの先住民族の指導者、ラオニ・メトゥティレ氏が14日、亡くなりました。",
+            "94歳でした。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T09:53:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-16T07:26:21.748262+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "アマゾン保護など訴えた先住民族指導者が死去",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91589",
+              "publishedAt": "2026-12-15T09:53:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T09:53:00+09:00",
+          "keyPoints": [
+            "アマゾンの熱帯雨林の保護や先住民族の権利擁護を訴えてきたブラジルの先住民族の指導者、ラオニ・メトゥティレ氏が14日、亡くなりました。94歳でした。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "52ea4c25362dc434",
+      "slug": "2026-12-15-12-52ea4c25",
+      "publishedAt": "2026-12-15T08:04:00+09:00",
+      "updatedAt": "2026-12-16T07:26:21.748262+09:00",
+      "title": "ロシア 年末年始など停戦発表もウクライナ違反時には対抗措置",
+      "dek": "ロシア国防省は、年末年始などにウクライナとの一時的な停戦を行うと発表しました。",
+      "summary": "ロシア国防省は、年末年始などにウクライナとの一時的な停戦を行うと発表しました。 一方で、ウクライナ側が停戦に違反した場合は対抗措置をとるとしてけん制しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ロシア国防省は、年末年始などにウクライナとの一時的な停戦を行うと発表しました。",
+        "一方で、ウクライナ側が停戦に違反した場合は対抗措置をとるとしてけん制しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ロシア国防省は、年末年始などにウクライナとの一時的な停戦を行うと発表しました。 一方で、ウクライナ側が停戦に違反した場合は対抗措置をとるとしてけん制しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ロシア国防省は、年末年始などにウクライナとの一時的な停戦を行うと発表しました。",
+            "一方で、ウクライナ側が停戦に違反した場合は対抗措置をとるとしてけん制しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T08:04:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-16T07:26:21.748262+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ロシア 年末年始など停戦発表もウクライナ違反時には対抗措置",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91575",
+              "publishedAt": "2026-12-15T08:04:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T08:04:00+09:00",
+          "keyPoints": [
+            "ロシア国防省は、年末年始などにウクライナとの一時的な停戦を行うと発表しました。一方で、ウクライナ側が停戦に違反した場合は対抗措置をとるとしてけん制しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "f88f741ec99cd0af",
+      "slug": "2026-12-15-12-f88f741e",
+      "publishedAt": "2026-12-15T07:30:00+09:00",
+      "updatedAt": "2026-12-16T07:26:21.748262+09:00",
+      "title": "関東・東京地区の21世紀枠候補 秋に県16強の湘南 春の選抜野球",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T07:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-16T07:26:21.748262+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "関東・東京地区の21世紀枠候補 秋に県16強の湘南 春の選抜野球",
+              "url": "https://www.asahi.com/articles/ASVDG3SHRVDGULOB00XM.html",
+              "publishedAt": "2026-12-15T07:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T07:30:00+09:00",
+          "keyPoints": [
+            "関東・東京地区の21世紀枠候補 秋に県16強の湘南 春の選抜野球"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "5647b5ce22abc59e",
+      "slug": "2026-12-15-12-5647b5ce",
+      "publishedAt": "2026-12-15T06:00:00+09:00",
+      "updatedAt": "2026-12-16T07:26:21.748262+09:00",
+      "title": "新スタジアム整備「候補地」に遺跡 「保護の観点を」考古学者ら要望",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T06:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-16T07:26:21.748262+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "新スタジアム整備「候補地」に遺跡 「保護の観点を」考古学者ら要望",
+              "url": "https://www.asahi.com/articles/ASVDG31PNVDGPPZB001M.html",
+              "publishedAt": "2026-12-15T06:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T06:00:00+09:00",
+          "keyPoints": [
+            "新スタジアム整備「候補地」に遺跡 「保護の観点を」考古学者ら要望"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    }
+  ]
+}
