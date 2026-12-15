@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-14T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-14-18",
+  "lastCompletedEnd": "2026-12-15T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-15-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -34716,7 +34716,63 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDG12KJVDGUTQP009M.html"
       ]
+    },
+    {
+      "editionId": "2026-12-15-06",
+      "title": "イギリスロシア機関のサイバー攻撃関与ほぼ確実で制裁",
+      "publishedAt": "2026-12-15T05:59:55+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91562"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-06",
+      "title": "vivant",
+      "publishedAt": "2026-12-15T02:01:54+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261215/ddm/041/200/071000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-06",
+      "title": "nhk大河ドラマnhk大河ドラマ豊臣兄弟関東平均視聴率109",
+      "publishedAt": "2026-12-15T02:01:43+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261215/ddm/041/200/076000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-06",
+      "title": "続・リモコンの片隅から",
+      "publishedAt": "2026-12-15T02:00:52+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261215/ddm/018/200/024000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-06",
+      "title": "女性初の棋士になる西山朋佳女流四冠17歳・國井勝太四段に勝利",
+      "publishedAt": "2026-12-14T21:49:15+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDG43QSVDGUCVL017M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-06",
+      "title": "酒類販売ひとまいる129万余アカウントの個人情報漏えい",
+      "publishedAt": "2026-12-14T21:33:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91511"
+      ]
+    },
+    {
+      "editionId": "2026-12-15-06",
+      "title": "日本プロサッカー選手会設立30年を祝う式典",
+      "publishedAt": "2026-12-14T20:32:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91492"
+      ]
     }
   ],
-  "updatedAt": "2026-12-15T15:05:09.205825+09:00"
+  "updatedAt": "2026-12-16T00:09:08.768842+09:00"
 }

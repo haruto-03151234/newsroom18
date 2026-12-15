@@ -1,7 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+  "updatedAt": "2026-12-16T00:09:08.768842+09:00",
   "editions": [
+    {
+      "id": "2026-12-15-06",
+      "path": "data/editions/2026-12-15-06.json",
+      "dataUrl": "data/editions/2026-12-15-06.json",
+      "generatedAt": "2026-12-16T00:09:08.768842+09:00",
+      "date": "2026-12-15",
+      "time": "06:00",
+      "label": "朝6時版",
+      "coverageLabel": "12月14日 18:00〜12月15日 06:00",
+      "headline": "イギリス ロシア機関のサイバー攻撃関与「ほぼ確実」で制裁",
+      "articleCount": 7,
+      "categories": {
+        "海外": 1,
+        "エンタメ": 4,
+        "科学": 1,
+        "スポーツ": 1
+      }
+    },
     {
       "id": "2026-12-14-18",
       "path": "data/editions/2026-12-14-18.json",
