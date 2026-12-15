@@ -1,0 +1,1145 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-15T15:05:09.205825+09:00",
+  "summary": "対象時間帯の6配信元のニュースを15本に整理しました。うち重要ニュースは4本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-14-18",
+    "date": "2026-12-14",
+    "slot": "18:00",
+    "label": "夕方6時版"
+  },
+  "coverage": {
+    "from": "2026-12-14T12:00:00+09:00",
+    "to": "2026-12-14T18:00:00+09:00",
+    "start": "2026-12-14T12:00:00+09:00",
+    "end": "2026-12-14T18:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月14日 12:00〜12月14日 18:00"
+  },
+  "stats": {
+    "articleCount": 15,
+    "categoryCounts": {
+      "海外": 1,
+      "国内": 3,
+      "科学": 1,
+      "テクノロジー": 3,
+      "エンタメ": 4,
+      "スポーツ": 3
+    },
+    "sourceCount": 17,
+    "publisherCount": 6,
+    "publisherCounts": {
+      "asahi": 2,
+      "itmedia": 3,
+      "jma": 3,
+      "mainichi": 3,
+      "mofa": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 15
+    },
+    "feedFailureCount": 1
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース"
+  ],
+  "articles": [
+    {
+      "id": "9845dc401607dd0b",
+      "slug": "2026-12-14-18-9845dc40",
+      "publishedAt": "2026-12-14T16:43:35+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "ニューカレドニアの危険情報（継続）",
+      "dek": "●ニューカレドニア全域 レベル１：十分注意してください。",
+      "summary": "●ニューカレドニア全域 レベル１：十分注意してください。 《継続》 【ポイント】 ●2024年5月13日から数か月にわたり、独立派による抗議活動が激化し、道路の封鎖、略奪、建物・車両等への放火等が発生しました。 現在は治安情勢は比較的安定していますが、予期せぬ事態が発生する可能性は排除されませんので、十分注意してください。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "《継続》 【ポイント】 ●2024年5月13日から数か月にわたり、独立派による抗議活動が激化し、道路の封鎖、略奪、建物・車両等への放火等が発生しました。"
+      ],
+      "impactPoints": [
+        "●ニューカレドニア全域 レベル１：十分注意してください。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "現在は治安情勢は比較的安定していますが、予期せぬ事態が発生する可能性は排除されませんので、十分注意してください。"
+      ],
+      "body": [
+        "●ニューカレドニア全域 レベル１：十分注意してください。 《継続》 【ポイント】 ●2024年5月13日から数か月にわたり、独立派による抗議活動が激化し、道路の封鎖、略奪、建物・車両等への放火等が発生しました。 現在は治安情勢は比較的安定していますが、予期せぬ事態が発生する可能性は排除されませんので、十分注意してください。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "《継続》 【ポイント】 ●2024年5月13日から数か月にわたり、独立派による抗議活動が激化し、道路の封鎖、略奪、建物・車両等への放火等が発生しました。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "●ニューカレドニア全域 レベル１：十分注意してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "現在は治安情勢は比較的安定していますが、予期せぬ事態が発生する可能性は排除されませんので、十分注意してください。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T16:43:35+09:00",
+          "text": "外務省 海外安全情報の公開情報を確認",
+          "source": "外務省 海外安全情報"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "外務省 海外安全情報",
+          "publisherId": "mofa",
+          "links": [
+            {
+              "title": "ニューカレドニアの危険情報（継続）",
+              "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T101.html",
+              "publishedAt": "2026-12-14T16:43:35+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T16:43:35+09:00",
+          "keyPoints": [
+            "外務省 海外安全情報の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "53da683c46d4f511",
+      "slug": "2026-12-14-18-53da683c",
+      "publishedAt": "2026-12-14T16:00:30+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "火山名 桜島 火山の状況に関する解説情報",
+      "dek": "＜火口周辺警報（噴火警戒レベル３、入山規制）が継続＞ １２月１１日から１４日１５時までの桜島の活動状況をお知らせします。",
+      "summary": "＜火口周辺警報（噴火警戒レベル３、入山規制）が継続＞ １２月１１日から１４日１５時までの桜島の活動状況をお知らせします。 南岳山頂火口及び昭和火口から１ｋｍを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。 レベル３（入山規制）: 桜島。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [
+        "＜火口周辺警報（噴火警戒レベル３、入山規制）が継続＞ １２月１１日から１４日１５時までの桜島の活動状況をお知らせします。",
+        "レベル３（入山規制）: 桜島。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "南岳山頂火口及び昭和火口から１ｋｍを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。"
+      ],
+      "body": [
+        "＜火口周辺警報（噴火警戒レベル３、入山規制）が継続＞ １２月１１日から１４日１５時までの桜島の活動状況をお知らせします。 南岳山頂火口及び昭和火口から１ｋｍを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。 レベル３（入山規制）: 桜島。"
+      ],
+      "sections": [
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "＜火口周辺警報（噴火警戒レベル３、入山規制）が継続＞ １２月１１日から１４日１５時までの桜島の活動状況をお知らせします。",
+            "レベル３（入山規制）: 桜島。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "南岳山頂火口及び昭和火口から１ｋｍを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T16:00:30+09:00",
+          "text": "気象庁 防災情報（地震・津波・火山）の公開情報を確認",
+          "source": "気象庁 防災情報（地震・津波・火山）"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（地震・津波・火山）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "火山名 桜島 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261214070030_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-14T16:00:30+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T16:00:30+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（地震・津波・火山）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "97c131d71ca8f25d",
+      "slug": "2026-12-14-18-97c131d7",
+      "publishedAt": "2026-12-14T15:46:16+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "東京都気象解説情報（大雨・落雷・突風）",
+      "dek": "このため、暖かく湿った空気の影響が弱まり、伊豆諸島南部では大気の非常に不安定な状態は解消しました。",
+      "summary": "伊豆諸島南部では、警報級の大雨や落雷、竜巻などの激しい突風の可能性は低くなりました。 ［気象概況］ 低気圧が伊豆諸島の東へ通過し、前線が伊豆諸島の南に南下しました。 このため、暖かく湿った空気の影響が弱まり、伊豆諸島南部では大気の非常に不安定な状態は解消しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "［気象概況］ 低気圧が伊豆諸島の東へ通過し、前線が伊豆諸島の南に南下しました。"
+      ],
+      "impactPoints": [
+        "このため、暖かく湿った空気の影響が弱まり、伊豆諸島南部では大気の非常に不安定な状態は解消しました。",
+        "これで、「東京都気象解説情報（大雨・落雷・突風）」は終了します。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "伊豆諸島南部では、警報級の大雨や落雷、竜巻などの激しい突風の可能性は低くなりました。",
+        "［補足事項］ 今後発表する防災気象情報に留意してください。"
+      ],
+      "body": [
+        "伊豆諸島南部では、警報級の大雨や落雷、竜巻などの激しい突風の可能性は低くなりました。 ［気象概況］ 低気圧が伊豆諸島の東へ通過し、前線が伊豆諸島の南に南下しました。 このため、暖かく湿った空気の影響が弱まり、伊豆諸島南部では大気の非常に不安定な状態は解消しました。",
+        "これで、「東京都気象解説情報（大雨・落雷・突風）」は終了します。",
+        "［補足事項］ 今後発表する防災気象情報に留意してください。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "［気象概況］ 低気圧が伊豆諸島の東へ通過し、前線が伊豆諸島の南に南下しました。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "このため、暖かく湿った空気の影響が弱まり、伊豆諸島南部では大気の非常に不安定な状態は解消しました。",
+            "これで、「東京都気象解説情報（大雨・落雷・突風）」は終了します。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "伊豆諸島南部では、警報級の大雨や落雷、竜巻などの激しい突風の可能性は低くなりました。",
+            "［補足事項］ 今後発表する防災気象情報に留意してください。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T15:46:16+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "東京都気象解説情報（大雨・落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261214064617_0_VPFJ50_130000.xml",
+              "publishedAt": "2026-12-14T15:46:16+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T15:46:16+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "f23332e0288a005e",
+      "slug": "2026-12-14-18-f23332e0",
+      "publishedAt": "2026-12-14T15:36:26+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "沖縄本島地方気象解説情報（落雷・突風）",
+      "dek": "［補足事項］ これで「沖縄本島地方気象解説情報（落雷・突風）」は終了します。",
+      "summary": "沖縄本島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。 ［気象概況］ 発達した雨雲は沖縄本島の東の海上へ遠ざかっています。 ［防災事項］ 沖縄本島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "［気象概況］ 発達した雨雲は沖縄本島の東の海上へ遠ざかっています。"
+      ],
+      "impactPoints": [
+        "［補足事項］ これで「沖縄本島地方気象解説情報（落雷・突風）」は終了します。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "沖縄本島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。",
+        "［防災事項］ 沖縄本島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。"
+      ],
+      "body": [
+        "沖縄本島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。 ［気象概況］ 発達した雨雲は沖縄本島の東の海上へ遠ざかっています。 ［防災事項］ 沖縄本島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。",
+        "［補足事項］ これで「沖縄本島地方気象解説情報（落雷・突風）」は終了します。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "［気象概況］ 発達した雨雲は沖縄本島の東の海上へ遠ざかっています。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "［補足事項］ これで「沖縄本島地方気象解説情報（落雷・突風）」は終了します。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "沖縄本島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。",
+            "［防災事項］ 沖縄本島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T15:36:26+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "沖縄本島地方気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261214063627_0_VPFJ50_471000.xml",
+              "publishedAt": "2026-12-14T15:36:26+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T15:36:26+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "27ff3d3c693e12b9",
+      "slug": "2026-12-14-18-27ff3d3c",
+      "publishedAt": "2026-12-14T17:33:00+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "ウォンテッドリー 利用者の勤務先や氏名など流出",
+      "dek": "ビジネス向けのSNSなどを運営する「ウォンテッドリー」は不正アクセスを受け、利用者の勤務先や氏名、メールアドレスなどの個人情報が流出したと発表しました。",
+      "summary": "ビジネス向けのSNSなどを運営する「ウォンテッドリー」は不正アクセスを受け、利用者の勤務先や氏名、メールアドレスなどの個人情報が流出したと発表しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ビジネス向けのSNSなどを運営する「ウォンテッドリー」は不正アクセスを受け、利用者の勤務先や氏名、メールアドレスなどの個人情報が流出したと発表しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ビジネス向けのSNSなどを運営する「ウォンテッドリー」は不正アクセスを受け、利用者の勤務先や氏名、メールアドレスなどの個人情報が流出したと発表しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ビジネス向けのSNSなどを運営する「ウォンテッドリー」は不正アクセスを受け、利用者の勤務先や氏名、メールアドレスなどの個人情報が流出したと発表しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T17:33:00+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ウォンテッドリー 利用者の勤務先や氏名など流出",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91352",
+              "publishedAt": "2026-12-14T17:33:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T17:33:00+09:00",
+          "keyPoints": [
+            "ビジネス向けのSNSなどを運営する「ウォンテッドリー」は不正アクセスを受け、利用者の勤務先や氏名、メールアドレスなどの個人情報が流出したと発表しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "4d2916373124f838",
+      "slug": "2026-12-14-18-4d291637",
+      "publishedAt": "2026-12-14T17:22:37+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？ 同社に聞いた",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T17:22:37+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？ 同社に聞いた",
+              "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004016",
+              "publishedAt": "2026-12-14T17:22:37+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T17:22:37+09:00",
+          "keyPoints": [
+            "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？ 同社に聞いた"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "b0ddd59e878c67d0",
+      "slug": "2026-12-14-18-b0ddd59e",
+      "publishedAt": "2026-12-14T17:21:33+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "伊藤沙恵女流四段、4年ぶりタイトル 福間香奈女流王座「仕方ない」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T17:21:33+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "伊藤沙恵女流四段、4年ぶりタイトル 福間香奈女流王座「仕方ない」",
+              "url": "https://www.asahi.com/articles/ASVDG2QQJVDGUCVL027M.html",
+              "publishedAt": "2026-12-14T17:21:33+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T17:21:33+09:00",
+          "keyPoints": [
+            "伊藤沙恵女流四段、4年ぶりタイトル 福間香奈女流王座「仕方ない」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "302f925e891ee917",
+      "slug": "2026-12-14-18-302f925e",
+      "publishedAt": "2026-12-14T16:29:00+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "NBA八村 14得点もチームは延長で敗れ4連敗",
+      "dek": "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手はスパーズ戦で14得点をあげましたが、チームは延長戦で敗れ、4連敗となりました。",
+      "summary": "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手はスパーズ戦で14得点をあげましたが、チームは延長戦で敗れ、4連敗となりました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手はスパーズ戦で14得点をあげましたが、チームは延長戦で敗れ、4連敗となりました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手はスパーズ戦で14得点をあげましたが、チームは延長戦で敗れ、4連敗となりました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手はスパーズ戦で14得点をあげましたが、チームは延長戦で敗れ、4連敗となりました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T16:29:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "NBA八村 14得点もチームは延長で敗れ4連敗",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91293",
+              "publishedAt": "2026-12-14T16:29:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T16:29:00+09:00",
+          "keyPoints": [
+            "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手はスパーズ戦で14得点をあげましたが、チームは延長戦で敗れ、4連敗となりました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "a6ff9bca782df961",
+      "slug": "2026-12-14-18-a6ff9bca",
+      "publishedAt": "2026-12-14T16:09:00+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "巨人 松井監督がドラフト1位横浜高校の織田投手と面談",
+      "dek": "プロ野球、巨人の松井秀喜監督が横浜高校を訪れ、ドラフト1位で指名した織田翔希投手と面談を行いました。",
+      "summary": "プロ野球、巨人の松井秀喜監督が横浜高校を訪れ、ドラフト1位で指名した織田翔希投手と面談を行いました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プロ野球、巨人の松井秀喜監督が横浜高校を訪れ、ドラフト1位で指名した織田翔希投手と面談を行いました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プロ野球、巨人の松井秀喜監督が横浜高校を訪れ、ドラフト1位で指名した織田翔希投手と面談を行いました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プロ野球、巨人の松井秀喜監督が横浜高校を訪れ、ドラフト1位で指名した織田翔希投手と面談を行いました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T16:09:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "巨人 松井監督がドラフト1位横浜高校の織田投手と面談",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91113",
+              "publishedAt": "2026-12-14T16:09:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T16:09:00+09:00",
+          "keyPoints": [
+            "プロ野球、巨人の松井秀喜監督が横浜高校を訪れ、ドラフト1位で指名した織田翔希投手と面談を行いました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "1756c014a48421c9",
+      "slug": "2026-12-14-18-1756c014",
+      "publishedAt": "2026-12-14T15:18:39+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性（復旧）",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T15:18:39+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性（復旧）",
+              "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003989",
+              "publishedAt": "2026-12-14T15:18:39+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T15:18:39+09:00",
+          "keyPoints": [
+            "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性（復旧）"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "85a2313c197e43de",
+      "slug": "2026-12-14-18-85a2313c",
+      "publishedAt": "2026-12-14T15:16:05+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T15:16:05+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中",
+              "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007",
+              "publishedAt": "2026-12-14T15:16:05+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T15:16:05+09:00",
+          "keyPoints": [
+            "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "1cb38b6ac0f8627e",
+      "slug": "2026-12-14-18-1cb38b6a",
+      "publishedAt": "2026-12-14T13:52:41+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "「好きで好きで一緒に」 宮川花子さん通夜 夫の大助さん語る",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T13:52:41+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "「好きで好きで一緒に」 宮川花子さん通夜 夫の大助さん語る",
+              "url": "https://mainichi.jp/articles/20261214/dde/041/200/020000c",
+              "publishedAt": "2026-12-14T13:52:41+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T13:52:41+09:00",
+          "keyPoints": [
+            "「好きで好きで一緒に」 宮川花子さん通夜 夫の大助さん語る"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "2ee10e2320c03d42",
+      "slug": "2026-12-14-18-2ee10e23",
+      "publishedAt": "2026-12-14T13:16:39+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "特集ワイド:♪門戸広く開放 第二の青春謳歌… オトナの音大事情 少子化のあおり「経営判断」 憧れの場所で学び直し",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T13:16:39+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "特集ワイド:♪門戸広く開放 第二の青春謳歌… オトナの音大事情 少子化のあおり「経営判断」 憧れの場所で学び直し",
+              "url": "https://mainichi.jp/articles/20261214/dde/012/100/018000c",
+              "publishedAt": "2026-12-14T13:16:39+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T13:16:39+09:00",
+          "keyPoints": [
+            "特集ワイド:♪門戸広く開放 第二の青春謳歌… オトナの音大事情 少子化のあおり「経営判断」 憧れの場所で学び直し"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "4bc1273b972a768e",
+      "slug": "2026-12-14-18-4bc1273b",
+      "publishedAt": "2026-12-14T13:06:22+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "この１年:現代演劇 ミュージカルの活況続く",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T13:23:32+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "この１年:伝統芸能 歌舞伎、世代またぐ役代わり",
+              "url": "https://mainichi.jp/articles/20261214/dde/012/200/005000c",
+              "publishedAt": "2026-12-14T13:06:22+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "この１年:関西演劇 松竹座、アイホールが閉館",
+              "url": "https://mainichi.jp/articles/20261214/dde/012/200/003000c",
+              "publishedAt": "2026-12-14T13:23:15+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "この１年:現代演劇 ミュージカルの活況続く",
+              "url": "https://mainichi.jp/articles/20261214/dde/012/200/004000c",
+              "publishedAt": "2026-12-14T13:23:32+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T13:23:32+09:00",
+          "keyPoints": [
+            "この１年:伝統芸能 歌舞伎、世代またぐ役代わり",
+            "この１年:関西演劇 松竹座、アイホールが閉館",
+            "この１年:現代演劇 ミュージカルの活況続く"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 3,
+      "freshSourceCount": 3,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "bc3f0dd7c5077a39",
+      "slug": "2026-12-14-18-bc3f0dd7",
+      "publishedAt": "2026-12-14T12:45:00+09:00",
+      "updatedAt": "2026-12-15T15:05:09.205825+09:00",
+      "title": "巨人・松井監督がドラフト1位指名の織田と初面談 笑顔に「希望」も",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-14T12:45:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-15T15:05:09.205825+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "巨人・松井監督がドラフト1位指名の織田と初面談 笑顔に「希望」も",
+              "url": "https://www.asahi.com/articles/ASVDG12KJVDGUTQP009M.html",
+              "publishedAt": "2026-12-14T12:45:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-14T12:45:00+09:00",
+          "keyPoints": [
+            "巨人・松井監督がドラフト1位指名の織田と初面談 笑顔に「希望」も"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    }
+  ]
+}

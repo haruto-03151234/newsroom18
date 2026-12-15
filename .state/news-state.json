@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-14T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-14-12",
+  "lastCompletedEnd": "2026-12-14T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-14-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -34594,7 +34594,129 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDF2R50VDFPTQP004M.html"
       ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "ニューカレドニアの危険情報継続",
+      "publishedAt": "2026-12-14T16:43:35+09:00",
+      "urls": [
+        "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T101.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "火山名桜島火山の状況に関する解説情報",
+      "publishedAt": "2026-12-14T16:00:30+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261214070030_0_VFVO51_400000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "東京都気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-14T15:46:16+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261214064617_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "沖縄本島地方気象解説情報落雷・突風",
+      "publishedAt": "2026-12-14T15:36:26+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261214063627_0_VPFJ50_471000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "ウォンテッドリー利用者の勤務先や氏名など流出",
+      "publishedAt": "2026-12-14T17:33:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91352"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "wantedly不正アクセス勤務先・役職6156件など流出名刺管理アプリの情報は同社に聞いた",
+      "publishedAt": "2026-12-14T17:22:37+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/14/2000004016"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "伊藤沙恵女流四段4年ぶりタイトル福間香奈女流王座仕方ない",
+      "publishedAt": "2026-12-14T17:21:33+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDG2QQJVDGUCVL027M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "nba八村14得点もチームは延長で敗れ4連敗",
+      "publishedAt": "2026-12-14T16:29:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91293"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "巨人松井監督がドラフト1位横浜高校の織田投手と面談",
+      "publishedAt": "2026-12-14T16:09:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261214de91113"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "microsoftazureで大規模障害日本にも影響ソフトウェア更新に起因する可能性復旧",
+      "publishedAt": "2026-12-14T15:18:39+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/14/2000003989"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "microsoftazureの大規模障害約11時間で復旧根本原因は引き続き調査中",
+      "publishedAt": "2026-12-14T15:16:05+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/14/2000004007"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "好きで好きで一緒に宮川花子さん通夜夫の大助さん語る",
+      "publishedAt": "2026-12-14T13:52:41+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261214/dde/041/200/020000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "特集ワイド門戸広く開放第二の青春謳歌オトナの音大事情少子化のあおり経営判断憧れの場所で学び直し",
+      "publishedAt": "2026-12-14T13:16:39+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261214/dde/012/100/018000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "この1年",
+      "publishedAt": "2026-12-14T13:06:22+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261214/dde/012/200/003000c",
+        "https://mainichi.jp/articles/20261214/dde/012/200/004000c",
+        "https://mainichi.jp/articles/20261214/dde/012/200/005000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-14-18",
+      "title": "巨人・松井監督がドラフト1位指名の織田と初面談笑顔に希望も",
+      "publishedAt": "2026-12-14T12:45:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDG12KJVDGUTQP009M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-15T03:14:56.916592+09:00"
+  "updatedAt": "2026-12-15T15:05:09.205825+09:00"
 }
