@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-16T18:21:59.423024+09:00",
+  "summary": "対象時間帯の3配信元の主なニュースを7本に整理しました。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-16-06",
+    "date": "2026-12-16",
+    "slot": "06:00",
+    "label": "朝6時版"
+  },
+  "coverage": {
+    "from": "2026-12-15T18:00:00+09:00",
+    "to": "2026-12-16T06:00:00+09:00",
+    "start": "2026-12-15T18:00:00+09:00",
+    "end": "2026-12-16T06:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月15日 18:00〜12月16日 06:00"
+  },
+  "stats": {
+    "articleCount": 7,
+    "categoryCounts": {
+      "海外": 1,
+      "スポーツ": 3,
+      "エンタメ": 1,
+      "国内": 1,
+      "科学": 1
+    },
+    "sourceCount": 7,
+    "publisherCount": 3,
+    "publisherCounts": {
+      "asahi": 3,
+      "mainichi": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 7
+    },
+    "feedFailureCount": 3
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories",
+    "農林水産省 報道発表資料"
+  ],
+  "articles": [
+    {
+      "id": "238104b9e5a80276",
+      "slug": "2026-12-16-06-238104b9",
+      "publishedAt": "2026-12-16T05:50:00+09:00",
+      "updatedAt": "2026-12-16T18:21:59.423024+09:00",
+      "title": "ロシアとウクライナが500人ずつ捕虜を交換",
+      "dek": "ロシアとウクライナは新たに500人ずつ捕虜を交換し、先にアメリカのトランプ大統領が仲介した大規模な捕虜交換に関する合意の一環とみられます。",
+      "summary": "ロシアとウクライナは新たに500人ずつ捕虜を交換し、先にアメリカのトランプ大統領が仲介した大規模な捕虜交換に関する合意の一環とみられます。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ロシアとウクライナは新たに500人ずつ捕虜を交換し、先にアメリカのトランプ大統領が仲介した大規模な捕虜交換に関する合意の一環とみられます。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ロシアとウクライナは新たに500人ずつ捕虜を交換し、先にアメリカのトランプ大統領が仲介した大規模な捕虜交換に関する合意の一環とみられます。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ロシアとウクライナは新たに500人ずつ捕虜を交換し、先にアメリカのトランプ大統領が仲介した大規模な捕虜交換に関する合意の一環とみられます。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-16T05:50:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-16T18:21:59.423024+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ロシアとウクライナが500人ずつ捕虜を交換",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92183",
+              "publishedAt": "2026-12-16T05:50:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T05:50:00+09:00",
+          "keyPoints": [
+            "ロシアとウクライナは新たに500人ずつ捕虜を交換し、先にアメリカのトランプ大統領が仲介した大規模な捕虜交換に関する合意の一環とみられます。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "b2386ebc0efca42b",
+      "slug": "2026-12-16-06-b2386ebc",
+      "publishedAt": "2026-12-16T05:31:00+09:00",
+      "updatedAt": "2026-12-16T18:21:59.423024+09:00",
+      "title": "2032年五輪 馬術 ゴルフなど実施競技から外れる可能性【詳報】",
+      "dek": "IOC＝国際オリンピック委員会は、2032年にオーストラリアのブリスベンで行われるオリンピックで実施する競技について、馬術やゴルフなどが外れる可能性がある一方、野球・ソフトボールやフットサルなどが採用…。",
+      "summary": "IOC＝国際オリンピック委員会は、2032年にオーストラリアのブリスベンで行われるオリンピックで実施する競技について、馬術やゴルフなどが外れる可能性がある一方、野球・ソフトボールやフットサルなどが採用…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "IOC＝国際オリンピック委員会は、2032年にオーストラリアのブリスベンで行われるオリンピックで実施する競技について、馬術やゴルフなどが外れる可能性がある一方、野球・ソフトボールやフットサルなどが採用…。"
+      ],
+      "body": [
+        "IOC＝国際オリンピック委員会は、2032年にオーストラリアのブリスベンで行われるオリンピックで実施する競技について、馬術やゴルフなどが外れる可能性がある一方、野球・ソフトボールやフットサルなどが採用…。"
+      ],
+      "sections": [
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "IOC＝国際オリンピック委員会は、2032年にオーストラリアのブリスベンで行われるオリンピックで実施する競技について、馬術やゴルフなどが外れる可能性がある一方、野球・ソフトボールやフットサルなどが採用…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-16T05:31:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-16T18:21:59.423024+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "2032年五輪 馬術 ゴルフなど実施競技から外れる可能性【詳報】",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92181",
+              "publishedAt": "2026-12-16T05:31:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T05:31:00+09:00",
+          "keyPoints": [
+            "IOC＝国際オリンピック委員会は、2032年にオーストラリアのブリスベンで行われるオリンピックで実施する競技について、馬術やゴルフなどが外れる可能性がある一方、野球・ソフトボールやフットサルなどが採用…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "731c9bdd839e6705",
+      "slug": "2026-12-16-06-731c9bdd",
+      "publishedAt": "2026-12-16T02:01:37+09:00",
+      "updatedAt": "2026-12-16T18:21:59.423024+09:00",
+      "title": "視聴室:漫画クリスタル",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-16T02:01:37+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-16T18:21:59.423024+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "視聴室:漫画クリスタル",
+              "url": "https://mainichi.jp/articles/20261216/ddm/018/200/011000c",
+              "publishedAt": "2026-12-16T02:01:37+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T02:01:37+09:00",
+          "keyPoints": [
+            "視聴室:漫画クリスタル"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "bffab0cd936fe84a",
+      "slug": "2026-12-16-06-bffab0cd",
+      "publishedAt": "2026-12-16T01:41:52+09:00",
+      "updatedAt": "2026-12-16T18:21:59.423024+09:00",
+      "title": "ゴルフや馬術などブリスベン五輪から除外危機 フットサルが候補に",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-16T01:41:52+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-16T18:21:59.423024+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "ゴルフや馬術などブリスベン五輪から除外危機 フットサルが候補に",
+              "url": "https://www.asahi.com/articles/ASVDH5FDYVDHUTQP01TM.html",
+              "publishedAt": "2026-12-16T01:41:52+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T01:41:52+09:00",
+          "keyPoints": [
+            "ゴルフや馬術などブリスベン五輪から除外危機 フットサルが候補に"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "c9b59c827a2a0db6",
+      "slug": "2026-12-16-06-c9b59c82",
+      "publishedAt": "2026-12-15T20:50:00+09:00",
+      "updatedAt": "2026-12-16T18:21:59.423024+09:00",
+      "title": "「最高の旅に」リーグ連覇の阪神がハワイへ 米移籍の佐藤輝明も参加",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T20:50:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-16T18:21:59.423024+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "「最高の旅に」リーグ連覇の阪神がハワイへ 米移籍の佐藤輝明も参加",
+              "url": "https://www.asahi.com/articles/ASVDH3PSTVDHOXIE01BM.html",
+              "publishedAt": "2026-12-15T20:50:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T20:50:00+09:00",
+          "keyPoints": [
+            "「最高の旅に」リーグ連覇の阪神がハワイへ 米移籍の佐藤輝明も参加"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "8269da0e4bcc7a46",
+      "slug": "2026-12-16-06-8269da0e",
+      "publishedAt": "2026-12-15T18:40:03+09:00",
+      "updatedAt": "2026-12-16T18:21:59.423024+09:00",
+      "title": "蓮池透さん死去、71歳 拉致被害者の薫さんの兄 家族会元事務局長",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T18:40:03+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-16T18:21:59.423024+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "蓮池透さん死去、71歳 拉致被害者の薫さんの兄 家族会元事務局長",
+              "url": "https://www.asahi.com/articles/ASVDH32JHVDHULZU00KM.html",
+              "publishedAt": "2026-12-15T18:40:03+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T18:40:03+09:00",
+          "keyPoints": [
+            "蓮池透さん死去、71歳 拉致被害者の薫さんの兄 家族会元事務局長"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "06b44b1a038ac8e8",
+      "slug": "2026-12-16-06-06b44b1a",
+      "publishedAt": "2026-12-15T18:35:00+09:00",
+      "updatedAt": "2026-12-16T18:21:59.423024+09:00",
+      "title": "囲碁天元戦 挑戦者の井山碁聖が奪還 一力天元は無冠に",
+      "dek": "囲碁の七大タイトルの1つ、「天元戦」の五番勝負の第5局が徳島市で行われ、挑戦者の井山裕太碁聖（37）がタイトルを持つ※一力遼天元（29）に勝って天元のタイトルを獲得し、二冠となりました。",
+      "summary": "囲碁の七大タイトルの1つ、「天元戦」の五番勝負の第5局が徳島市で行われ、挑戦者の井山裕太碁聖（37）がタイトルを持つ※一力遼天元（29）に勝って天元のタイトルを獲得し、二冠となりました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "囲碁の七大タイトルの1つ、「天元戦」の五番勝負の第5局が徳島市で行われ、挑戦者の井山裕太碁聖（37）がタイトルを持つ※一力遼天元（29）に勝って天元のタイトルを獲得し、二冠となりました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "囲碁の七大タイトルの1つ、「天元戦」の五番勝負の第5局が徳島市で行われ、挑戦者の井山裕太碁聖（37）がタイトルを持つ※一力遼天元（29）に勝って天元のタイトルを獲得し、二冠となりました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "囲碁の七大タイトルの1つ、「天元戦」の五番勝負の第5局が徳島市で行われ、挑戦者の井山裕太碁聖（37）がタイトルを持つ※一力遼天元（29）に勝って天元のタイトルを獲得し、二冠となりました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T18:35:00+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-16T18:21:59.423024+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "囲碁天元戦 挑戦者の井山碁聖が奪還 一力天元は無冠に",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91959",
+              "publishedAt": "2026-12-15T18:35:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T18:35:00+09:00",
+          "keyPoints": [
+            "囲碁の七大タイトルの1つ、「天元戦」の五番勝負の第5局が徳島市で行われ、挑戦者の井山裕太碁聖（37）がタイトルを持つ※一力遼天元（29）に勝って天元のタイトルを獲得し、二冠となりました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    }
+  ]
+}

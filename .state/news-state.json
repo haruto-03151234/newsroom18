@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-15T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-15-18",
+  "lastCompletedEnd": "2026-12-16T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-16-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -34924,7 +34924,63 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/15/2000003856"
       ]
+    },
+    {
+      "editionId": "2026-12-16-06",
+      "title": "ロシアとウクライナが500人ずつ捕虜を交換",
+      "publishedAt": "2026-12-16T05:50:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92183"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-06",
+      "title": "2032年五輪馬術ゴルフなど実施競技から外れる可能性詳報",
+      "publishedAt": "2026-12-16T05:31:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92181"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-06",
+      "title": "視聴室",
+      "publishedAt": "2026-12-16T02:01:37+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261216/ddm/018/200/011000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-06",
+      "title": "ゴルフや馬術などブリスベン五輪から除外危機フットサルが候補に",
+      "publishedAt": "2026-12-16T01:41:52+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDH5FDYVDHUTQP01TM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-06",
+      "title": "最高の旅にリーグ連覇の阪神がハワイへ米移籍の佐藤輝明も参加",
+      "publishedAt": "2026-12-15T20:50:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDH3PSTVDHOXIE01BM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-06",
+      "title": "蓮池透さん死去71歳拉致被害者の薫さんの兄家族会元事務局長",
+      "publishedAt": "2026-12-15T18:40:03+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDH32JHVDHULZU00KM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-06",
+      "title": "囲碁天元戦挑戦者の井山碁聖が奪還一力天元は無冠に",
+      "publishedAt": "2026-12-15T18:35:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de91959"
+      ]
     }
   ],
-  "updatedAt": "2026-12-16T13:05:18.430836+09:00"
+  "updatedAt": "2026-12-16T18:21:59.423024+09:00"
 }
