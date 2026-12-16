@@ -1,0 +1,779 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-16T13:05:18.430836+09:00",
+  "summary": "対象時間帯の5配信元のニュースを10本に整理しました。うち重要ニュースは2本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-15-18",
+    "date": "2026-12-15",
+    "slot": "18:00",
+    "label": "夕方6時版"
+  },
+  "coverage": {
+    "from": "2026-12-15T12:00:00+09:00",
+    "to": "2026-12-15T18:00:00+09:00",
+    "start": "2026-12-15T12:00:00+09:00",
+    "end": "2026-12-15T18:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月15日 12:00〜12月15日 18:00"
+  },
+  "stats": {
+    "articleCount": 10,
+    "categoryCounts": {
+      "経済": 2,
+      "スポーツ": 1,
+      "海外": 2,
+      "テクノロジー": 1,
+      "エンタメ": 3,
+      "科学": 1
+    },
+    "sourceCount": 10,
+    "publisherCount": 5,
+    "publisherCounts": {
+      "itmedia": 2,
+      "maff": 1,
+      "mainichi": 3,
+      "mof": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 2,
+      "brief": 8
+    },
+    "feedFailureCount": 3
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories",
+    "農林水産省 報道発表資料"
+  ],
+  "articles": [
+    {
+      "id": "716b774cd88ee8f6",
+      "slug": "2026-12-15-18-716b774c",
+      "publishedAt": "2026-12-15T14:00:00+09:00",
+      "updatedAt": "2026-12-16T13:05:18.430836+09:00",
+      "title": "「第4回高校生とつながる！ つなげる！ ジーニアス農業遺産ふーどコンテスト」の表彰式を開催します",
+      "dek": "12月15日 14:00更新。プレスリリース 〇高校生による、農業遺産地域の産品を使った食品・料理の受賞アイデアが決定。",
+      "summary": "プレスリリース 〇高校生による、農業遺産地域の産品を使った食品・料理の受賞アイデアが決定。〇表彰式を令和8年12月24日(木曜日)にオンラインにて開催。つなげる!を令和8年7月1日(水曜日)から9月30日(水曜日)まで開催しました。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "第4回高校生とつながるつなげるジーニアス農業遺産ふーどコンテストの表彰式を開催します"
+      ],
+      "facts": [
+        "プレスリリース 〇高校生による、農業遺産地域の産品を使った食品・料理の受賞アイデアが決定。",
+        "〇表彰式を令和8年12月24日(木曜日)にオンラインにて開催。",
+        "つなげる!",
+        "を令和8年7月1日(水曜日)から9月30日(水曜日)まで開催しました。",
+        "この度、有識者による審査を経て、89件のご応募の中から5つの受賞アイデアを決定しましたので、オンライン表彰式を行います。",
+        "ゴールド賞受賞アイデアは、期間限定で東京都内のレストランでメニューとして提供し、受賞者をメニュー提供レストランも訪れる「東京2日間の旅」にご招待します。",
+        "また、シルバー賞、農業遺産地域特別賞の受賞者には、副賞として農業遺産地域の特産品詰め合わせを贈呈します。",
+        "(1)日時 令和8年12月24日(木曜日)14時00分から16時00分まで(オンライン開催) (2)内容 受賞者表彰、受賞者によるアイデアの発表、審査員による講評、他 (3)視聴方法 YouTube にてライブ配信を行いますので、視聴をご希望の方は、次のURLより視聴をお願いします。",
+        "コンテストの詳細は、次のサイトでご確認ください。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "各賞の受賞者には、表彰状を授与するとともに、受賞アイデアは農林水産省のWEB サイト内「世界農業遺産・日本農業遺産」で公開するほか、農林水産省のSNSやイベント等でもPRする予定です。",
+        "https://www.youtube.com/live/RxLL9PIjmiU (外部リンク) 後日、アーカイブ配信も予定しています。"
+      ],
+      "body": [
+        "プレスリリース 〇高校生による、農業遺産地域の産品を使った食品・料理の受賞アイデアが決定。〇表彰式を令和8年12月24日(木曜日)にオンラインにて開催。つなげる!を令和8年7月1日(水曜日)から9月30日(水曜日)まで開催しました。",
+        "各賞の受賞者には、表彰状を授与するとともに、受賞アイデアは農林水産省のWEB サイト内「世界農業遺産・日本農業遺産」で公開するほか、農林水産省のSNSやイベント等でもPRする予定です。",
+        "https://www.youtube.com/live/RxLL9PIjmiU (外部リンク) 後日、アーカイブ配信も予定しています。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プレスリリース 〇高校生による、農業遺産地域の産品を使った食品・料理の受賞アイデアが決定。",
+            "〇表彰式を令和8年12月24日(木曜日)にオンラインにて開催。",
+            "つなげる!",
+            "を令和8年7月1日(水曜日)から9月30日(水曜日)まで開催しました。",
+            "この度、有識者による審査を経て、89件のご応募の中から5つの受賞アイデアを決定しましたので、オンライン表彰式を行います。",
+            "ゴールド賞受賞アイデアは、期間限定で東京都内のレストランでメニューとして提供し、受賞者をメニュー提供レストランも訪れる「東京2日間の旅」にご招待します。",
+            "また、シルバー賞、農業遺産地域特別賞の受賞者には、副賞として農業遺産地域の特産品詰め合わせを贈呈します。",
+            "(1)日時 令和8年12月24日(木曜日)14時00分から16時00分まで(オンライン開催) (2)内容 受賞者表彰、受賞者によるアイデアの発表、審査員による講評、他 (3)視聴方法 YouTube にてライブ配信を行いますので、視聴をご希望の方は、次のURLより視聴をお願いします。",
+            "コンテストの詳細は、次のサイトでご確認ください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "各賞の受賞者には、表彰状を授与するとともに、受賞アイデアは農林水産省のWEB サイト内「世界農業遺産・日本農業遺産」で公開するほか、農林水産省のSNSやイベント等でもPRする予定です。",
+            "https://www.youtube.com/live/RxLL9PIjmiU (外部リンク) 後日、アーカイブ配信も予定しています。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T14:00:00+09:00",
+          "text": "農林水産省 報道発表資料の公開情報を確認",
+          "source": "農林水産省 報道発表資料"
+        },
+        {
+          "at": "2026-12-16T13:05:18.430836+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "農林水産省 報道発表資料",
+          "publisherId": "maff",
+          "links": [
+            {
+              "title": "「第4回高校生とつながる！つなげる！ ジーニアス農業遺産ふーどコンテスト」の表彰式を開催します",
+              "url": "https://www.maff.go.jp/j/press/nousin/kantai/261215.html",
+              "publishedAt": "2026-12-15T14:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T14:00:00+09:00",
+          "keyPoints": [
+            "農林水産省 報道発表資料の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "1f54c36d88491134",
+      "slug": "2026-12-15-18-1f54c36d",
+      "publishedAt": "2026-12-15T13:00:00+09:00",
+      "updatedAt": "2026-12-16T13:05:18.430836+09:00",
+      "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催（令和8年12月15日）",
+      "dek": "12月15日 13:00更新。令和8年12月15日 財務省 本日、日米政府による戦略的投資イニシアティブに関し、協議委員会の会合をオンラインで開催しました。",
+      "summary": "令和8年12月15日 財務省 本日、日米政府による戦略的投資イニシアティブに関し、協議委員会の会合をオンラインで開催しました。日本から外務省、財務省、経済産業省に加え、株式会社国際協力銀行(JBIC)、株式会社日本貿易保険(NEXI)、米国からは商務省が参加しました。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催令和8年12月15日"
+      ],
+      "facts": [
+        "令和8年12月15日 財務省 本日、日米政府による戦略的投資イニシアティブに関し、協議委員会の会合をオンラインで開催しました。",
+        "日本から外務省、財務省、経済産業省に加え、株式会社国際協力銀行(JBIC)、株式会社日本貿易保険(NEXI)、米国からは商務省が参加しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "両国は、これまでに発表されたプロジェクトの進展や、今後のプロジェクトの組成などについて協議するとともに、引き続き緊密に連携していくことを確認しました。"
+      ],
+      "body": [
+        "令和8年12月15日 財務省 本日、日米政府による戦略的投資イニシアティブに関し、協議委員会の会合をオンラインで開催しました。日本から外務省、財務省、経済産業省に加え、株式会社国際協力銀行(JBIC)、株式会社日本貿易保険(NEXI)、米国からは商務省が参加しました。",
+        "両国は、これまでに発表されたプロジェクトの進展や、今後のプロジェクトの組成などについて協議するとともに、引き続き緊密に連携していくことを確認しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "令和8年12月15日 財務省 本日、日米政府による戦略的投資イニシアティブに関し、協議委員会の会合をオンラインで開催しました。",
+            "日本から外務省、財務省、経済産業省に加え、株式会社国際協力銀行(JBIC)、株式会社日本貿易保険(NEXI)、米国からは商務省が参加しました。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "両国は、これまでに発表されたプロジェクトの進展や、今後のプロジェクトの組成などについて協議するとともに、引き続き緊密に連携していくことを確認しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T13:00:00+09:00",
+          "text": "財務省 政策・経済発表の公開情報を確認",
+          "source": "財務省 政策・経済発表"
+        },
+        {
+          "at": "2026-12-16T13:05:18.430836+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "財務省 政策・経済発表",
+          "publisherId": "mof",
+          "links": [
+            {
+              "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催（令和8年12月15日）",
+              "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261214223437.html",
+              "publishedAt": "2026-12-15T13:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T13:00:00+09:00",
+          "keyPoints": [
+            "財務省 政策・経済発表の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "b8a545af74b5f5a5",
+      "slug": "2026-12-15-18-b8a545af",
+      "publishedAt": "2026-12-15T17:54:00+09:00",
+      "updatedAt": "2026-12-16T13:05:18.430836+09:00",
+      "title": "ゴルフ国内女子 年間最優秀選手賞に桑木志帆",
+      "dek": "女子ゴルフの国内ツアーで最も活躍した選手に贈られる年間最優秀選手賞に、今シーズン5勝を挙げ全英女子オープンを制した桑木志帆選手が選ばれました。",
+      "summary": "女子ゴルフの国内ツアーで最も活躍した選手に贈られる年間最優秀選手賞に、今シーズン5勝を挙げ全英女子オープンを制した桑木志帆選手が選ばれました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "女子ゴルフの国内ツアーで最も活躍した選手に贈られる年間最優秀選手賞に、今シーズン5勝を挙げ全英女子オープンを制した桑木志帆選手が選ばれました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "女子ゴルフの国内ツアーで最も活躍した選手に贈られる年間最優秀選手賞に、今シーズン5勝を挙げ全英女子オープンを制した桑木志帆選手が選ばれました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "女子ゴルフの国内ツアーで最も活躍した選手に贈られる年間最優秀選手賞に、今シーズン5勝を挙げ全英女子オープンを制した桑木志帆選手が選ばれました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T17:54:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-16T13:05:18.430836+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ゴルフ国内女子 年間最優秀選手賞に桑木志帆",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91988",
+              "publishedAt": "2026-12-15T17:54:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T17:54:00+09:00",
+          "keyPoints": [
+            "女子ゴルフの国内ツアーで最も活躍した選手に贈られる年間最優秀選手賞に、今シーズン5勝を挙げ全英女子オープンを制した桑木志帆選手が選ばれました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "21c53f9f41a4fabb",
+      "slug": "2026-12-15-18-21c53f9f",
+      "publishedAt": "2026-12-15T17:16:42+09:00",
+      "updatedAt": "2026-12-16T13:05:18.430836+09:00",
+      "title": "G20開幕 高市首相“中東地域安定化 自由で公正な国際秩序を”",
+      "dek": "G20サミットがアメリカで開幕しました。",
+      "summary": "G20サミットがアメリカで開幕しました。 高市総理大臣は、経済成長などをテーマにした最初の会合で、中東地域全体の早期の安定化が不可欠だと強調するとともに、ルールに基づく自由で公正な国際経済秩序の重要…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "G20サミットがアメリカで開幕しました。",
+        "高市総理大臣は、経済成長などをテーマにした最初の会合で、中東地域全体の早期の安定化が不可欠だと強調するとともに、ルールに基づく自由で公正な国際経済秩序の重要…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "G20サミットがアメリカで開幕しました。 高市総理大臣は、経済成長などをテーマにした最初の会合で、中東地域全体の早期の安定化が不可欠だと強調するとともに、ルールに基づく自由で公正な国際経済秩序の重要…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "G20サミットがアメリカで開幕しました。",
+            "高市総理大臣は、経済成長などをテーマにした最初の会合で、中東地域全体の早期の安定化が不可欠だと強調するとともに、ルールに基づく自由で公正な国際経済秩序の重要…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T17:16:42+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-16T13:05:18.430836+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "G20開幕 高市首相“中東地域安定化 自由で公正な国際秩序を”",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91554",
+              "publishedAt": "2026-12-15T17:16:42+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T17:16:42+09:00",
+          "keyPoints": [
+            "G20サミットがアメリカで開幕しました。高市総理大臣は、経済成長などをテーマにした最初の会合で、中東地域全体の早期の安定化が不可欠だと強調するとともに、ルールに基づく自由で公正な国際経済秩序の重要…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "104bea7f5b458373",
+      "slug": "2026-12-15-18-104bea7f",
+      "publishedAt": "2026-12-15T16:14:41+09:00",
+      "updatedAt": "2026-12-16T13:05:18.430836+09:00",
+      "title": "国民・玉木氏、フロンティアAIは「人間の手に負えない」 核物質と同様の国際管理を提唱",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T16:14:41+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-16T13:05:18.430836+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "国民・玉木氏、フロンティアAIは「人間の手に負えない」 核物質と同様の国際管理を提唱",
+              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004048",
+              "publishedAt": "2026-12-15T16:14:41+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T16:14:41+09:00",
+          "keyPoints": [
+            "国民・玉木氏、フロンティアAIは「人間の手に負えない」 核物質と同様の国際管理を提唱"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "4862c9d6a7369ea7",
+      "slug": "2026-12-15-18-4862c9d6",
+      "publishedAt": "2026-12-15T16:05:00+09:00",
+      "updatedAt": "2026-12-16T13:05:18.430836+09:00",
+      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月15日の動き）",
+      "dek": "ロシアによるウクライナに対する軍事侵攻が続いています。",
+      "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ロシアによるウクライナに対する軍事侵攻が続いています。",
+        "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ロシアによるウクライナに対する軍事侵攻が続いています。",
+            "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T16:05:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-16T13:05:18.430836+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月15日の動き）",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261111de74043",
+              "publishedAt": "2026-12-15T16:05:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T16:05:00+09:00",
+          "keyPoints": [
+            "ロシアによるウクライナに対する軍事侵攻が続いています。ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "0331375421a54bf1",
+      "slug": "2026-12-15-18-03313754",
+      "publishedAt": "2026-12-15T13:46:23+09:00",
+      "updatedAt": "2026-12-16T13:05:18.430836+09:00",
+      "title": "この１年:放送界激動、取捨選択の時 5局4K撤退、コスト削減急務、話題のドラマVSネット配信",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T13:46:23+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-16T13:05:18.430836+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "この１年:放送界激動、取捨選択の時 5局4K撤退、コスト削減急務、話題のドラマVSネット配信",
+              "url": "https://mainichi.jp/articles/20261215/dde/012/200/002000c",
+              "publishedAt": "2026-12-15T13:46:23+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T13:46:23+09:00",
+          "keyPoints": [
+            "この１年:放送界激動、取捨選択の時 5局4K撤退、コスト削減急務、話題のドラマVSネット配信"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "e1f0f7077486f1db",
+      "slug": "2026-12-15-18-e1f0f707",
+      "publishedAt": "2026-12-15T13:43:59+09:00",
+      "updatedAt": "2026-12-16T13:05:18.430836+09:00",
+      "title": "フォーカス:駒木根葵汰 時代劇「鬼平犯科帳 密告」伏屋の紋蔵役 芝居が深みくれるから",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T13:43:59+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-16T13:05:18.430836+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "フォーカス:駒木根葵汰 時代劇「鬼平犯科帳 密告」伏屋の紋蔵役 芝居が深みくれるから",
+              "url": "https://mainichi.jp/articles/20261215/dde/012/200/004000c",
+              "publishedAt": "2026-12-15T13:43:59+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T13:43:59+09:00",
+          "keyPoints": [
+            "フォーカス:駒木根葵汰 時代劇「鬼平犯科帳 密告」伏屋の紋蔵役 芝居が深みくれるから"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "e2cfb84eee7de491",
+      "slug": "2026-12-15-18-e2cfb84e",
+      "publishedAt": "2026-12-15T13:14:27+09:00",
+      "updatedAt": "2026-12-16T13:05:18.430836+09:00",
+      "title": "ＭｅｄｉａＮＯＷ！ :福岡国際マラソン中止 テレビ中継穴埋め、がっくり＝やくみつる",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T13:14:27+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-16T13:05:18.430836+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "ＭｅｄｉａＮＯＷ！:福岡国際マラソン中止 テレビ中継穴埋め、がっくり＝やくみつる",
+              "url": "https://mainichi.jp/articles/20261215/dde/012/070/003000c",
+              "publishedAt": "2026-12-15T13:14:27+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T13:14:27+09:00",
+          "keyPoints": [
+            "ＭｅｄｉａＮＯＷ！ :福岡国際マラソン中止 テレビ中継穴埋め、がっくり＝やくみつる"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "2741f218eebf95fe",
+      "slug": "2026-12-15-18-2741f218",
+      "publishedAt": "2026-12-15T12:00:00+09:00",
+      "updatedAt": "2026-12-16T13:05:18.430836+09:00",
+      "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増 約1万人で抜き打ち実験 米研究PNAS掲載",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-15T12:00:00+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-16T13:05:18.430836+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増 約1万人で抜き打ち実験 米研究PNAS掲載",
+              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000003856",
+              "publishedAt": "2026-12-15T12:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-15T12:00:00+09:00",
+          "keyPoints": [
+            "睡眠が40分減る→フィッシングメールを踏む人が13%増 約1万人で抜き打ち実験 米研究PNAS掲載"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    }
+  ]
+}
