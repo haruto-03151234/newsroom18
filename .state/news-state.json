@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-16T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-16-12",
+  "lastCompletedEnd": "2026-12-16T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-16-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -35044,7 +35044,95 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDG15MKVDGUTPB00KM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-16-18",
+      "title": "東京都気象解説情報落雷・突風",
+      "publishedAt": "2026-12-16T16:31:06+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261216073106_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-18",
+      "title": "詳細ロシアウクライナに軍事侵攻12月16日の動き",
+      "publishedAt": "2026-12-16T17:43:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de74044"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-18",
+      "title": "鹿児島・さつま町の弾薬庫10棟可能防衛省が地元住民に説明",
+      "publishedAt": "2026-12-16T17:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDJ2HCMVDJTLTB004M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-18",
+      "title": "兵庫明石歩道のアーケード崩れる巻き込まれた3人けが",
+      "publishedAt": "2026-12-16T17:06:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92441"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-18",
+      "title": "競馬g1制した前川調教師jra女性初ほっとした",
+      "publishedAt": "2026-12-16T16:46:32+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92459"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-18",
+      "title": "特薦盤",
+      "publishedAt": "2026-12-16T13:52:55+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261216/dde/012/070/004000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-18",
+      "title": "フォートナーグラミー賞ノミネート",
+      "publishedAt": "2026-12-16T13:50:32+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261216/dde/012/200/006000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-18",
+      "title": "yoasobi11cityasiaoceaniatour夢乗せて俺たちずっと旅続ける",
+      "publishedAt": "2026-12-16T13:49:54+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261216/dde/012/200/007000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-18",
+      "title": "chatgptplusaiエージェントdotへのメールでの仕事依頼が可能に読み上げ音声も改善",
+      "publishedAt": "2026-12-16T12:29:50+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/16/2000004074"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-18",
+      "title": "年賀状離れ加速か2027年は企業の約7割が出さない個人情報リスク懸念も",
+      "publishedAt": "2026-12-16T12:08:12+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/16/2000004073"
+      ]
+    },
+    {
+      "editionId": "2026-12-16-18",
+      "title": "プログラミング経験ゼロの税理士がaiで業務ツール自作待っていたのは月100時間の保守地獄一体何が起きた",
+      "publishedAt": "2026-12-16T12:01:15+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/16/2000004051"
+      ]
     }
   ],
-  "updatedAt": "2026-12-16T22:51:28.702333+09:00"
+  "updatedAt": "2026-12-17T04:15:51.651042+09:00"
 }

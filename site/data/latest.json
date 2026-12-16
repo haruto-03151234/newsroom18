@@ -5,42 +5,46 @@
     "tagline": "事実をつなぎ、背景まで伝える。",
     "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
   },
-  "generatedAt": "2026-12-16T22:51:28.702333+09:00",
-  "summary": "対象時間帯の3配信元の主なニュースを8本に整理しました。",
+  "generatedAt": "2026-12-17T04:15:51.651042+09:00",
+  "summary": "対象時間帯の5配信元のニュースを11本に整理しました。うち重要ニュースは1本です。",
   "generationMode": "structured",
   "edition": {
-    "id": "2026-12-16-12",
+    "id": "2026-12-16-18",
     "date": "2026-12-16",
-    "slot": "12:00",
-    "label": "昼12時版"
+    "slot": "18:00",
+    "label": "夕方6時版"
   },
   "coverage": {
-    "from": "2026-12-16T06:00:00+09:00",
-    "to": "2026-12-16T12:00:00+09:00",
-    "start": "2026-12-16T06:00:00+09:00",
-    "end": "2026-12-16T12:00:00+09:00",
+    "from": "2026-12-16T12:00:00+09:00",
+    "to": "2026-12-16T18:00:00+09:00",
+    "start": "2026-12-16T12:00:00+09:00",
+    "end": "2026-12-16T18:00:00+09:00",
     "timezone": "Asia/Tokyo",
-    "label": "12月16日 06:00〜12月16日 12:00"
+    "label": "12月16日 12:00〜12月16日 18:00"
   },
   "stats": {
-    "articleCount": 8,
+    "articleCount": 11,
     "categoryCounts": {
-      "科学": 1,
-      "テクノロジー": 2,
-      "海外": 2,
+      "国内": 2,
+      "海外": 1,
+      "社会": 1,
       "スポーツ": 1,
-      "エンタメ": 1,
-      "社会": 1
+      "エンタメ": 3,
+      "テクノロジー": 2,
+      "経済": 1
     },
-    "sourceCount": 8,
-    "publisherCount": 3,
+    "sourceCount": 11,
+    "publisherCount": 5,
     "publisherCounts": {
-      "asahi": 2,
+      "asahi": 1,
       "itmedia": 3,
+      "jma": 1,
+      "mainichi": 3,
       "nhk": 3
     },
     "articleTypeCounts": {
-      "brief": 8
+      "feature": 1,
+      "brief": 10
     },
     "feedFailureCount": 3
   },
@@ -51,67 +55,96 @@
   ],
   "articles": [
     {
-      "id": "2c4edf71f02df05c",
-      "slug": "2026-12-16-12-2c4edf71",
-      "publishedAt": "2026-12-16T11:58:02+09:00",
-      "updatedAt": "2026-12-16T22:51:28.702333+09:00",
-      "title": "【発表】紅白歌合戦 ゲスト審査員8人決まる",
-      "dek": "大みそかに放送されるNHK紅白歌合戦のゲスト審査員に、フィギュアスケート“りくりゅう”ペアの三浦璃来さんと木原龍一さんなど、ことし、文化やスポーツの分野で活躍した以下の8人が選ばれました。",
-      "summary": "大みそかに放送されるNHK紅白歌合戦のゲスト審査員に、フィギュアスケート“りくりゅう”ペアの三浦璃来さんと木原龍一さんなど、ことし、文化やスポーツの分野で活躍した以下の8人が選ばれました。",
+      "id": "fe0ebbc72cc8f87f",
+      "slug": "2026-12-16-18-fe0ebbc7",
+      "publishedAt": "2026-12-16T16:31:06+09:00",
+      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "title": "東京都気象解説情報（落雷・突風）",
+      "dek": "12月16日 16:31更新。伊豆諸島では、17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+      "summary": "伊豆諸島では、17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 17日は、前線が本州の南岸を東北東へ進む見込みです。前線に向かって暖かく湿った空気が流れ込むため、伊豆諸島では17日昼前から夜のはじめ頃にかけて、大気の状態が非常に不安定となるでしょう。",
       "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "大みそかに放送されるNHK紅白歌合戦のゲスト審査員に、フィギュアスケート“りくりゅう”ペアの三浦璃来さんと木原龍一さんなど、ことし、文化やスポーツの分野で活躍した以下の8人が選ばれました。"
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "東京都気象解説情報落雷突風"
       ],
-      "impactPoints": [],
+      "facts": [
+        "前線に向かって暖かく湿った空気が流れ込むため、伊豆諸島では17日昼前から夜のはじめ頃にかけて、大気の状態が非常に不安定となるでしょう。",
+        "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど安全確保に努めてください。"
+      ],
+      "impactPoints": [
+        "伊豆諸島では、17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "[防災事項] 伊豆諸島北部では17日昼前から夕方にかけて、伊豆諸島南部では17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。"
+      ],
       "background": "",
-      "watchPoints": [],
+      "watchPoints": [
+        "[気象概況] 17日は、前線が本州の南岸を東北東へ進む見込みです。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "次の「東京都気象解説情報(落雷・突風)」は、17日6時頃に発表する予定です。"
+      ],
       "body": [
-        "大みそかに放送されるNHK紅白歌合戦のゲスト審査員に、フィギュアスケート“りくりゅう”ペアの三浦璃来さんと木原龍一さんなど、ことし、文化やスポーツの分野で活躍した以下の8人が選ばれました。"
+        "伊豆諸島では、17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 17日は、前線が本州の南岸を東北東へ進む見込みです。前線に向かって暖かく湿った空気が流れ込むため、伊豆諸島では17日昼前から夜のはじめ頃にかけて、大気の状態が非常に不安定となるでしょう。",
+        "[防災事項] 伊豆諸島北部では17日昼前から夕方にかけて、伊豆諸島南部では17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "次の「東京都気象解説情報(落雷・突風)」は、17日6時頃に発表する予定です。"
       ],
       "sections": [
         {
           "heading": "確認できた事実",
           "paragraphs": [
-            "大みそかに放送されるNHK紅白歌合戦のゲスト審査員に、フィギュアスケート“りくりゅう”ペアの三浦璃来さんと木原龍一さんなど、ことし、文化やスポーツの分野で活躍した以下の8人が選ばれました。"
+            "前線に向かって暖かく湿った空気が流れ込むため、伊豆諸島では17日昼前から夜のはじめ頃にかけて、大気の状態が非常に不安定となるでしょう。",
+            "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど安全確保に努めてください。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "伊豆諸島では、17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "[防災事項] 伊豆諸島北部では17日昼前から夕方にかけて、伊豆諸島南部では17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "[気象概況] 17日は、前線が本州の南岸を東北東へ進む見込みです。",
+            "[補足事項] 今後発表する防災気象情報に留意してください。",
+            "次の「東京都気象解説情報(落雷・突風)」は、17日6時頃に発表する予定です。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-16T11:58:02+09:00",
-          "text": "NHK ONE 科学・文化の公開情報を確認",
-          "source": "NHK ONE 科学・文化"
+          "at": "2026-12-16T16:31:06+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
         },
         {
-          "at": "2026-12-16T22:51:28.702333+09:00",
+          "at": "2026-12-17T04:15:51.651042+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
-      "category": "科学",
-      "importance": 3,
+      "category": "国内",
+      "importance": 5,
       "sources": [
         {
-          "name": "NHK ONE 科学・文化",
-          "publisherId": "nhk",
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
           "links": [
             {
-              "title": "【発表】紅白歌合戦 ゲスト審査員8人決まる",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92229",
-              "publishedAt": "2026-12-16T11:58:02+09:00",
+              "title": "東京都気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261216073106_0_VPFJ50_130000.xml",
+              "publishedAt": "2026-12-16T16:31:06+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-16T11:58:02+09:00",
+          "publishedAt": "2026-12-16T16:31:06+09:00",
           "keyPoints": [
-            "大みそかに放送されるNHK紅白歌合戦のゲスト審査員に、フィギュアスケート“りくりゅう”ペアの三浦璃来さんと木原龍一さんなど、ことし、文化やスポーツの分野で活躍した以下の8人が選ばれました。"
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
           ],
-          "type": "報道",
-          "isPrimary": false
+          "type": "一次情報",
+          "isPrimary": true
         }
       ],
       "sourceCount": 1,
@@ -120,170 +153,48 @@
       "continuationOrigins": [],
       "publisherCount": 1,
       "tags": [
-        "科学"
+        "国内"
       ]
     },
     {
-      "id": "b4c0cf167dbf9dee",
-      "slug": "2026-12-16-12-b4c0cf16",
-      "publishedAt": "2026-12-16T11:28:23+09:00",
-      "updatedAt": "2026-12-16T22:51:28.702333+09:00",
-      "title": "セキュリティ対策で通販サイト閉店→全面刷新へ ホームセンターのDCM「現行システムは老朽化」",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-16T11:28:23+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-16T22:51:28.702333+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "テクノロジー",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
-          "links": [
-            {
-              "title": "セキュリティ対策で通販サイト閉店→全面刷新へ ホームセンターのDCM「現行システムは老朽化」",
-              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004071",
-              "publishedAt": "2026-12-16T11:28:23+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-16T11:28:23+09:00",
-          "keyPoints": [
-            "セキュリティ対策で通販サイト閉店→全面刷新へ ホームセンターのDCM「現行システムは老朽化」"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "id": "bde4d34a468b0abe",
-      "slug": "2026-12-16-12-bde4d34a",
-      "publishedAt": "2026-12-16T11:22:44+09:00",
-      "updatedAt": "2026-12-16T22:51:28.702333+09:00",
-      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-16T11:22:44+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-16T22:51:28.702333+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "テクノロジー",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
-          "links": [
-            {
-              "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070",
-              "publishedAt": "2026-12-16T11:22:44+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-16T11:22:44+09:00",
-          "keyPoints": [
-            "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "id": "6c0f4504580c8f14",
-      "slug": "2026-12-16-12-6c0f4504",
-      "publishedAt": "2026-12-16T11:14:02+09:00",
-      "updatedAt": "2026-12-16T22:51:28.702333+09:00",
-      "title": "高市首相 トランプ大統領と会談“近く国家安保戦略発表”",
-      "dek": "アメリカを訪れた高市総理大臣は、日本時間の16日朝にトランプ大統領と会談し、揺るぎない日米同盟をあらためて確認しました。",
-      "summary": "アメリカを訪れた高市総理大臣は、日本時間の16日朝にトランプ大統領と会談し、揺るぎない日米同盟をあらためて確認しました。",
+      "id": "1906529c286bcdb9",
+      "slug": "2026-12-16-18-1906529c",
+      "publishedAt": "2026-12-16T17:43:00+09:00",
+      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "title": "【詳細】ロシア ウクライナに軍事侵攻（12月16日の動き）",
+      "dek": "ロシアによるウクライナに対する軍事侵攻が続いています。",
+      "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
       "eventKeys": [],
       "facts": [
-        "アメリカを訪れた高市総理大臣は、日本時間の16日朝にトランプ大統領と会談し、揺るぎない日米同盟をあらためて確認しました。"
+        "ロシアによるウクライナに対する軍事侵攻が続いています。",
+        "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
       ],
       "impactPoints": [],
       "background": "",
       "watchPoints": [],
       "body": [
-        "アメリカを訪れた高市総理大臣は、日本時間の16日朝にトランプ大統領と会談し、揺るぎない日米同盟をあらためて確認しました。"
+        "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
       ],
       "sections": [
         {
           "heading": "確認できた事実",
           "paragraphs": [
-            "アメリカを訪れた高市総理大臣は、日本時間の16日朝にトランプ大統領と会談し、揺るぎない日米同盟をあらためて確認しました。"
+            "ロシアによるウクライナに対する軍事侵攻が続いています。",
+            "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-16T11:14:02+09:00",
+          "at": "2026-12-16T17:43:00+09:00",
           "text": "NHK ONE 国際の公開情報を確認",
           "source": "NHK ONE 国際"
         },
         {
-          "at": "2026-12-16T22:51:28.702333+09:00",
+          "at": "2026-12-17T04:15:51.651042+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -296,16 +207,16 @@
           "publisherId": "nhk",
           "links": [
             {
-              "title": "高市首相 トランプ大統領と会談“近く国家安保戦略発表”",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92201",
-              "publishedAt": "2026-12-16T11:14:02+09:00",
+              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月16日の動き）",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261111de74044",
+              "publishedAt": "2026-12-16T17:43:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-16T11:14:02+09:00",
+          "publishedAt": "2026-12-16T17:43:00+09:00",
           "keyPoints": [
-            "アメリカを訪れた高市総理大臣は、日本時間の16日朝にトランプ大統領と会談し、揺るぎない日米同盟をあらためて確認しました。"
+            "ロシアによるウクライナに対する軍事侵攻が続いています。ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -321,11 +232,11 @@
       ]
     },
     {
-      "id": "11d2d0c14a8b6ace",
-      "slug": "2026-12-16-12-11d2d0c1",
-      "publishedAt": "2026-12-16T08:44:20+09:00",
-      "updatedAt": "2026-12-16T22:51:28.702333+09:00",
-      "title": "りくりゅうが結婚発表 三浦璃来さん木原龍一さん「支え合いながら」",
+      "id": "7a836ec6897c9eb5",
+      "slug": "2026-12-16-18-7a836ec6",
+      "publishedAt": "2026-12-16T17:30:00+09:00",
+      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "title": "鹿児島・さつま町の弾薬庫「10棟可能」 防衛省が地元住民に説明",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -340,12 +251,158 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-16T08:44:20+09:00",
+          "at": "2026-12-16T17:30:00+09:00",
           "text": "朝日新聞 最新ニュースの公開情報を確認",
           "source": "朝日新聞 最新ニュース"
         },
         {
-          "at": "2026-12-16T22:51:28.702333+09:00",
+          "at": "2026-12-17T04:15:51.651042+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "鹿児島・さつま町の弾薬庫「10棟可能」 防衛省が地元住民に説明",
+              "url": "https://www.asahi.com/articles/ASVDJ2HCMVDJTLTB004M.html",
+              "publishedAt": "2026-12-16T17:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T17:30:00+09:00",
+          "keyPoints": [
+            "鹿児島・さつま町の弾薬庫「10棟可能」 防衛省が地元住民に説明"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "8c184c8d55cc2527",
+      "slug": "2026-12-16-18-8c184c8d",
+      "publishedAt": "2026-12-16T17:06:00+09:00",
+      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "title": "兵庫 明石 歩道のアーケード崩れる 巻き込まれた3人けが",
+      "dek": "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。",
+      "summary": "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-16T17:06:00+09:00",
+          "text": "NHK ONE 主要ニュースの公開情報を確認",
+          "source": "NHK ONE 主要ニュース"
+        },
+        {
+          "at": "2026-12-17T04:15:51.651042+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 主要ニュース",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "兵庫 明石 歩道のアーケード崩れる 巻き込まれた3人けが",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92441",
+              "publishedAt": "2026-12-16T17:06:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T17:06:00+09:00",
+          "keyPoints": [
+            "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "e9a7abfa0c09e6c1",
+      "slug": "2026-12-16-18-e9a7abfa",
+      "publishedAt": "2026-12-16T16:46:32+09:00",
+      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "title": "競馬G1制した前川調教師 JRA女性初「ほっとした」",
+      "dek": "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。",
+      "summary": "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-16T16:46:32+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-17T04:15:51.651042+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -354,20 +411,20 @@
       "importance": 3,
       "sources": [
         {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
           "links": [
             {
-              "title": "りくりゅうが結婚発表 三浦璃来さん木原龍一さん「支え合いながら」",
-              "url": "https://www.asahi.com/articles/ASVDH7TD9VDHPTQP001M.html",
-              "publishedAt": "2026-12-16T08:44:20+09:00",
+              "title": "競馬G1制した前川調教師 JRA女性初「ほっとした」",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92459",
+              "publishedAt": "2026-12-16T16:46:32+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-16T08:44:20+09:00",
+          "publishedAt": "2026-12-16T16:46:32+09:00",
           "keyPoints": [
-            "りくりゅうが結婚発表 三浦璃来さん木原龍一さん「支え合いながら」"
+            "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -383,11 +440,11 @@
       ]
     },
     {
-      "id": "bd6114ed9793e9d1",
-      "slug": "2026-12-16-12-bd6114ed",
-      "publishedAt": "2026-12-16T08:22:48+09:00",
-      "updatedAt": "2026-12-16T22:51:28.702333+09:00",
-      "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+      "id": "fc9750ca16377ac5",
+      "slug": "2026-12-16-18-fc9750ca",
+      "publishedAt": "2026-12-16T13:52:55+09:00",
+      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "title": "特薦盤:歌謡曲・ポップス 富澤一誠・選",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -402,12 +459,12 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-16T08:22:48+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
+          "at": "2026-12-16T13:52:55+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
         },
         {
-          "at": "2026-12-16T22:51:28.702333+09:00",
+          "at": "2026-12-17T04:15:51.651042+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -416,20 +473,20 @@
       "importance": 3,
       "sources": [
         {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
           "links": [
             {
-              "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
-              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064",
-              "publishedAt": "2026-12-16T08:22:48+09:00",
+              "title": "特薦盤:歌謡曲・ポップス 富澤一誠・選",
+              "url": "https://mainichi.jp/articles/20261216/dde/012/070/004000c",
+              "publishedAt": "2026-12-16T13:52:55+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-16T08:22:48+09:00",
+          "publishedAt": "2026-12-16T13:52:55+09:00",
           "keyPoints": [
-            "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に"
+            "特薦盤:歌謡曲・ポップス 富澤一誠・選"
           ],
           "type": "報道",
           "isPrimary": false
@@ -445,84 +502,11 @@
       ]
     },
     {
-      "id": "fa630af5921412e6",
-      "slug": "2026-12-16-12-fa630af5",
-      "publishedAt": "2026-12-16T08:15:18+09:00",
-      "updatedAt": "2026-12-16T22:51:28.702333+09:00",
-      "title": "ブラジル カナダ メキシコ 貿易拡大などで新たな枠組み",
-      "dek": "ブラジルのルーラ大統領は、ブラジルとカナダ、それにメキシコの3か国で貿易をはじめ幅広い分野を対象にした新たな協力の枠組みを立ち上げたと明らかにしました。",
-      "summary": "ブラジルのルーラ大統領は、ブラジルとカナダ、それにメキシコの3か国で貿易をはじめ幅広い分野を対象にした新たな協力の枠組みを立ち上げたと明らかにしました。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "ブラジルのルーラ大統領は、ブラジルとカナダ、それにメキシコの3か国で貿易をはじめ幅広い分野を対象にした新たな協力の枠組みを立ち上げたと明らかにしました。"
-      ],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [
-        "ブラジルのルーラ大統領は、ブラジルとカナダ、それにメキシコの3か国で貿易をはじめ幅広い分野を対象にした新たな協力の枠組みを立ち上げたと明らかにしました。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "ブラジルのルーラ大統領は、ブラジルとカナダ、それにメキシコの3か国で貿易をはじめ幅広い分野を対象にした新たな協力の枠組みを立ち上げたと明らかにしました。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-16T08:15:18+09:00",
-          "text": "NHK ONE 国際の公開情報を確認",
-          "source": "NHK ONE 国際"
-        },
-        {
-          "at": "2026-12-16T22:51:28.702333+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "海外",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "NHK ONE 国際",
-          "publisherId": "nhk",
-          "links": [
-            {
-              "title": "ブラジル カナダ メキシコ 貿易拡大などで新たな枠組み",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92206",
-              "publishedAt": "2026-12-16T08:15:18+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-16T08:15:18+09:00",
-          "keyPoints": [
-            "ブラジルのルーラ大統領は、ブラジルとカナダ、それにメキシコの3か国で貿易をはじめ幅広い分野を対象にした新たな協力の枠組みを立ち上げたと明らかにしました。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "海外"
-      ]
-    },
-    {
-      "id": "1c9748da5951b2b6",
-      "slug": "2026-12-16-12-1c9748da",
-      "publishedAt": "2026-12-16T07:00:00+09:00",
-      "updatedAt": "2026-12-16T22:51:28.702333+09:00",
-      "title": "レアアース採鉱も 地球の謎に挑む「ちきゅう」、拠点の清水港で公開",
+      "id": "0219aca703775c2c",
+      "slug": "2026-12-16-18-0219aca7",
+      "publishedAt": "2026-12-16T13:50:32+09:00",
+      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "title": "フォートナー、グラミー賞ノミネート",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -537,34 +521,34 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-16T07:00:00+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
+          "at": "2026-12-16T13:50:32+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
         },
         {
-          "at": "2026-12-16T22:51:28.702333+09:00",
+          "at": "2026-12-17T04:15:51.651042+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
-      "category": "社会",
+      "category": "エンタメ",
       "importance": 3,
       "sources": [
         {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
           "links": [
             {
-              "title": "レアアース採鉱も 地球の謎に挑む「ちきゅう」、拠点の清水港で公開",
-              "url": "https://www.asahi.com/articles/ASVDG15MKVDGUTPB00KM.html",
-              "publishedAt": "2026-12-16T07:00:00+09:00",
+              "title": "フォートナー、グラミー賞ノミネート",
+              "url": "https://mainichi.jp/articles/20261216/dde/012/200/006000c",
+              "publishedAt": "2026-12-16T13:50:32+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-16T07:00:00+09:00",
+          "publishedAt": "2026-12-16T13:50:32+09:00",
           "keyPoints": [
-            "レアアース採鉱も 地球の謎に挑む「ちきゅう」、拠点の清水港で公開"
+            "フォートナー、グラミー賞ノミネート"
           ],
           "type": "報道",
           "isPrimary": false
@@ -576,7 +560,255 @@
       "continuationOrigins": [],
       "publisherCount": 1,
       "tags": [
-        "社会"
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "41ff3969365ec253",
+      "slug": "2026-12-16-18-41ff3969",
+      "publishedAt": "2026-12-16T13:49:54+09:00",
+      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "title": "YOASOBI 11−CITY ASIA−OCEANIA TOUR 夢乗せて「俺たちずっと旅続ける」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-16T13:49:54+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-17T04:15:51.651042+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "YOASOBI 11−CITY ASIA−OCEANIA TOUR 夢乗せて「俺たちずっと旅続ける」",
+              "url": "https://mainichi.jp/articles/20261216/dde/012/200/007000c",
+              "publishedAt": "2026-12-16T13:49:54+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T13:49:54+09:00",
+          "keyPoints": [
+            "YOASOBI 11−CITY ASIA−OCEANIA TOUR 夢乗せて「俺たちずっと旅続ける」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "77d46849022bdff8",
+      "slug": "2026-12-16-18-77d46849",
+      "publishedAt": "2026-12-16T12:29:50+09:00",
+      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-16T12:29:50+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-17T04:15:51.651042+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074",
+              "publishedAt": "2026-12-16T12:29:50+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T12:29:50+09:00",
+          "keyPoints": [
+            "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "0fe7b2ef2b61f73e",
+      "slug": "2026-12-16-18-0fe7b2ef",
+      "publishedAt": "2026-12-16T12:08:12+09:00",
+      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "title": "「年賀状離れ」加速か 2027年は企業の約7割が「出さない」 個人情報リスク懸念も",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-16T12:08:12+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-17T04:15:51.651042+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "「年賀状離れ」加速か 2027年は企業の約7割が「出さない」 個人情報リスク懸念も",
+              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004073",
+              "publishedAt": "2026-12-16T12:08:12+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T12:08:12+09:00",
+          "keyPoints": [
+            "「年賀状離れ」加速か 2027年は企業の約7割が「出さない」 個人情報リスク懸念も"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "73d788a8b39ca0c4",
+      "slug": "2026-12-16-18-73d788a8",
+      "publishedAt": "2026-12-16T12:01:15+09:00",
+      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-16T12:01:15+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-17T04:15:51.651042+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
+              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051",
+              "publishedAt": "2026-12-16T12:01:15+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T12:01:15+09:00",
+          "keyPoints": [
+            "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
       ]
     }
   ]
