@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-17T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-17-12",
+  "lastCompletedEnd": "2026-12-17T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-17-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -35284,7 +35284,135 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDJ55WXVDJOXIE036M.html"
       ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "日本ネイチャーポジティブコンソーシアムの設立と会員募集及び設立総会の開催について",
+      "publishedAt": "2026-12-17T17:30:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/kanbo/b_kankyo/261217.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "東京都気象解説情報落雷・突風",
+      "publishedAt": "2026-12-17T16:35:05+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261217073505_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "上川・留萌地方気象解説情報暴風雪",
+      "publishedAt": "2026-12-17T16:31:17+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261217073118_0_VPFJ50_012000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "青森県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-12-17T16:21:40+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261217072141_0_VPFJ50_020000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "令和9年度畜産物価格の決定について",
+      "publishedAt": "2026-12-17T15:30:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/chikusan/suisin/261217.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "三菱自パジェロでアフリカレース参加へダカール・ラリー復帰も",
+      "publishedAt": "2026-12-17T17:06:05+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDK2D6NVDKULFA00SM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "nba八村塁トレードでクリッパーズからナゲッツに移籍",
+      "publishedAt": "2026-12-17T16:08:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93078"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "随時更新ロシアウクライナに軍事侵攻12月17日の動き",
+      "publishedAt": "2026-12-17T16:06:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de74045"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "戦力外からロッテ移籍の小園海斗一からスタートの気持ちで",
+      "publishedAt": "2026-12-17T15:41:24+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDK22KTVDKUTQP00BM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "オリックス西川龍馬推定4億8000万円で更改リーグ最多安打",
+      "publishedAt": "2026-12-17T14:42:33+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93027"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "評演劇scotシラノ・ド・ベルジュラック批評性と構成美で圧倒評・濱田元子",
+      "publishedAt": "2026-12-17T14:07:22+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261217/dde/018/200/008000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "芸歴60年今なお新作落語続桂文枝aiと競ってもっと面白く",
+      "publishedAt": "2026-12-17T14:06:19+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261217/dde/018/200/010000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "免震構造の弱点どう克服するビル戸建てで進む最新の技術開発",
+      "publishedAt": "2026-12-17T14:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDJ13WBVDJUTFL00HM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "phpにまた緊急脆弱性17日夜修正版公開へサポート中の全バージョンに影響",
+      "publishedAt": "2026-12-17T13:52:50+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/17/2000004135"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "米4州米中のai大手を提訴核兵器開発競争になぞらえ十分な安全確保を要求",
+      "publishedAt": "2026-12-17T13:32:43+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/17/2000004133"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-18",
+      "title": "ピザハット顧客データ407万件漏えいカード番号の下4桁と有効期限も",
+      "publishedAt": "2026-12-17T13:22:34+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/17/2000004131"
+      ]
     }
   ],
-  "updatedAt": "2026-12-17T18:04:56.148367+09:00"
+  "updatedAt": "2026-12-18T00:36:01.072397+09:00"
 }

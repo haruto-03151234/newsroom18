@@ -1,0 +1,1231 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-18T00:36:01.072397+09:00",
+  "summary": "対象時間帯の6配信元のニュースを16本に整理しました。うち重要ニュースは5本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-17-18",
+    "date": "2026-12-17",
+    "slot": "18:00",
+    "label": "夕方6時版"
+  },
+  "coverage": {
+    "from": "2026-12-17T12:00:00+09:00",
+    "to": "2026-12-17T18:00:00+09:00",
+    "start": "2026-12-17T12:00:00+09:00",
+    "end": "2026-12-17T18:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月17日 12:00〜12月17日 18:00"
+  },
+  "stats": {
+    "articleCount": 16,
+    "categoryCounts": {
+      "経済": 3,
+      "国内": 3,
+      "スポーツ": 3,
+      "海外": 1,
+      "エンタメ": 2,
+      "科学": 1,
+      "テクノロジー": 3
+    },
+    "sourceCount": 16,
+    "publisherCount": 6,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 3,
+      "jma": 3,
+      "maff": 2,
+      "mainichi": 2,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 14,
+      "feature": 2
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories"
+  ],
+  "articles": [
+    {
+      "id": "14e426447a7fe87c",
+      "slug": "2026-12-17-18-14e42644",
+      "publishedAt": "2026-12-17T17:30:00+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "「日本ネイチャーポジティブコンソーシアム」の設立と会員募集及び設立総会の開催について",
+      "dek": "プレスリリース ○国内投資や事業形成を拡大し、ネイチャーポジティブの実現を加速。",
+      "summary": "プレスリリース ○国内投資や事業形成を拡大し、ネイチャーポジティブの実現を加速。 ○コンソーシアム設立趣旨に賛同していただける会員を募集。 ○令和9年1月20日（水曜日）に設立総会を開催。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プレスリリース ○国内投資や事業形成を拡大し、ネイチャーポジティブの実現を加速。",
+        "○コンソーシアム設立趣旨に賛同していただける会員を募集。",
+        "○令和9年1月20日（水曜日）に設立総会を開催。",
+        "大臣官房みどりの食料システム戦略グループ地球環境対策室 担当者：保全対策班 代表：03-3502-8111（内線3297） ダイヤルイン：03-6744-2017。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プレスリリース ○国内投資や事業形成を拡大し、ネイチャーポジティブの実現を加速。 ○コンソーシアム設立趣旨に賛同していただける会員を募集。 ○令和9年1月20日（水曜日）に設立総会を開催。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プレスリリース ○国内投資や事業形成を拡大し、ネイチャーポジティブの実現を加速。",
+            "○コンソーシアム設立趣旨に賛同していただける会員を募集。",
+            "○令和9年1月20日（水曜日）に設立総会を開催。",
+            "大臣官房みどりの食料システム戦略グループ地球環境対策室 担当者：保全対策班 代表：03-3502-8111（内線3297） ダイヤルイン：03-6744-2017。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T17:30:00+09:00",
+          "text": "農林水産省 報道発表資料の公開情報を確認",
+          "source": "農林水産省 報道発表資料"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "農林水産省 報道発表資料",
+          "publisherId": "maff",
+          "links": [
+            {
+              "title": "「日本ネイチャーポジティブコンソーシアム」の設立と会員募集及び設立総会の開催について",
+              "url": "https://www.maff.go.jp/j/press/kanbo/b_kankyo/261217.html",
+              "publishedAt": "2026-12-17T17:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T17:30:00+09:00",
+          "keyPoints": [
+            "農林水産省 報道発表資料の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "d5a7b48a1ea0cbc9",
+      "slug": "2026-12-17-18-d5a7b48a",
+      "publishedAt": "2026-12-17T16:35:05+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "東京都気象解説情報（落雷・突風）",
+      "dek": "12月17日 16:35更新。伊豆諸島では、17日夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+      "summary": "伊豆諸島では、17日夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 関東の東には前線を伴った低気圧があって、北東へ進んでいます。前線は17日夜にかけて伊豆諸島付近を通過する見込みです。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "東京都気象解説情報落雷突風"
+      ],
+      "facts": [
+        "[気象概況] 関東の東には前線を伴った低気圧があって、北東へ進んでいます。",
+        "前線に向かって暖かく湿った空気が流れ込むため、伊豆諸島では17日夜のはじめ頃にかけて、大気の状態が非常に不安定となるでしょう。",
+        "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど安全確保に努めてください。"
+      ],
+      "impactPoints": [
+        "伊豆諸島では、17日夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "[防災事項] 伊豆諸島では17日夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "これで、「東京都気象解説情報(落雷・突風)」は終了します。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "前線は17日夜にかけて伊豆諸島付近を通過する見込みです。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。"
+      ],
+      "body": [
+        "伊豆諸島では、17日夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 関東の東には前線を伴った低気圧があって、北東へ進んでいます。前線は17日夜にかけて伊豆諸島付近を通過する見込みです。",
+        "[防災事項] 伊豆諸島では17日夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+        "これで、「東京都気象解説情報(落雷・突風)」は終了します。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "[気象概況] 関東の東には前線を伴った低気圧があって、北東へ進んでいます。",
+            "前線に向かって暖かく湿った空気が流れ込むため、伊豆諸島では17日夜のはじめ頃にかけて、大気の状態が非常に不安定となるでしょう。",
+            "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど安全確保に努めてください。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "伊豆諸島では、17日夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "[防災事項] 伊豆諸島では17日夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+            "これで、「東京都気象解説情報(落雷・突風)」は終了します。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "前線は17日夜にかけて伊豆諸島付近を通過する見込みです。",
+            "[補足事項] 今後発表する防災気象情報に留意してください。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T16:35:05+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "東京都気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261217073505_0_VPFJ50_130000.xml",
+              "publishedAt": "2026-12-17T16:35:05+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T16:35:05+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "f5e14b299b53e311",
+      "slug": "2026-12-17-18-f5e14b29",
+      "publishedAt": "2026-12-17T16:31:17+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "上川・留萌地方気象解説情報（暴風雪）",
+      "dek": "留萌地方では、１８日夜のはじめ頃から１９日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。",
+      "summary": "留萌地方では、１８日夜のはじめ頃から１９日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。 ［気象概況］ 三陸沖を北上する低気圧と日本海を北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。 その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "［気象概況］ 三陸沖を北上する低気圧と日本海を北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。"
+      ],
+      "impactPoints": [
+        "留萌地方では、１８日夜のはじめ頃から１９日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。"
+      ],
+      "body": [
+        "留萌地方では、１８日夜のはじめ頃から１９日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。 ［気象概況］ 三陸沖を北上する低気圧と日本海を北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。 その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "［気象概況］ 三陸沖を北上する低気圧と日本海を北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "留萌地方では、１８日夜のはじめ頃から１９日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T16:31:17+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "上川・留萌地方気象解説情報（暴風雪）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261217073118_0_VPFJ50_012000.xml",
+              "publishedAt": "2026-12-17T16:31:17+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T16:31:17+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "94596a1472592efa",
+      "slug": "2026-12-17-18-94596a14",
+      "publishedAt": "2026-12-17T16:21:40+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "青森県気象解説情報（落雷・突風・降ひょう）",
+      "dek": "12月17日 16:21更新。青森県では、17日夜遅くから18日昼前にかけて、大気の状態が非常に不安定となる見込みです。",
+      "summary": "青森県では、17日夜遅くから18日昼前にかけて、大気の状態が非常に不安定となる見込みです。竜巻などの激しい突風や落雷、降ひょうに注意してください。[気象概況] 低気圧が日本海にあって、発達しながら北東へ進んでおり、18日にかけて千島近海に進むでしょう。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "青森県気象解説情報落雷突風降ひょう"
+      ],
+      "facts": [
+        "[気象概況] 低気圧が日本海にあって、発達しながら北東へ進んでおり、18日にかけて千島近海に進むでしょう。",
+        "このため、青森県では積乱雲が発達し、雷の発生する所があるでしょう。",
+        "発達した積乱雲の近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。"
+      ],
+      "impactPoints": [
+        "竜巻などの激しい突風や落雷、降ひょうに注意してください。",
+        "[防災事項] 青森県では、17日夜遅くから18日昼前にかけて、竜巻などの激しい突風や落雷、降ひょうによる農作物や農業施設等への被害に注意してください。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "青森県では、17日夜遅くから18日昼前にかけて、大気の状態が非常に不安定となる見込みです。",
+        "また、東北地方の上空約5500メートルに氷点下33度以下の寒気が流れ込むため、大気の状態が非常に不安定となる見込みです。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "次の「青森県気象解説情報(落雷・突風・降ひょう)」は、18日6時頃に発表する予定です。"
+      ],
+      "body": [
+        "青森県では、17日夜遅くから18日昼前にかけて、大気の状態が非常に不安定となる見込みです。竜巻などの激しい突風や落雷、降ひょうに注意してください。[気象概況] 低気圧が日本海にあって、発達しながら北東へ進んでおり、18日にかけて千島近海に進むでしょう。",
+        "[防災事項] 青森県では、17日夜遅くから18日昼前にかけて、竜巻などの激しい突風や落雷、降ひょうによる農作物や農業施設等への被害に注意してください。",
+        "また、東北地方の上空約5500メートルに氷点下33度以下の寒気が流れ込むため、大気の状態が非常に不安定となる見込みです。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "次の「青森県気象解説情報(落雷・突風・降ひょう)」は、18日6時頃に発表する予定です。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "[気象概況] 低気圧が日本海にあって、発達しながら北東へ進んでおり、18日にかけて千島近海に進むでしょう。",
+            "このため、青森県では積乱雲が発達し、雷の発生する所があるでしょう。",
+            "発達した積乱雲の近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "竜巻などの激しい突風や落雷、降ひょうに注意してください。",
+            "[防災事項] 青森県では、17日夜遅くから18日昼前にかけて、竜巻などの激しい突風や落雷、降ひょうによる農作物や農業施設等への被害に注意してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "青森県では、17日夜遅くから18日昼前にかけて、大気の状態が非常に不安定となる見込みです。",
+            "また、東北地方の上空約5500メートルに氷点下33度以下の寒気が流れ込むため、大気の状態が非常に不安定となる見込みです。",
+            "[補足事項] 今後発表する防災気象情報に留意してください。",
+            "次の「青森県気象解説情報(落雷・突風・降ひょう)」は、18日6時頃に発表する予定です。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T16:21:40+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "青森県気象解説情報（落雷・突風・降ひょう）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261217072141_0_VPFJ50_020000.xml",
+              "publishedAt": "2026-12-17T16:21:40+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T16:21:40+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "ae20c76ab03c1d04",
+      "slug": "2026-12-17-18-ae20c76a",
+      "publishedAt": "2026-12-17T15:30:00+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "令和9年度畜産物価格の決定について",
+      "dek": "プレスリリース 〇農林水産省は、本日、令和9年度畜産物価格を決定。",
+      "summary": "プレスリリース 〇農林水産省は、本日、令和9年度畜産物価格を決定。 本日、農林水産省は食料・農業・農村政策審議会に対し、令和9年度畜産物価格について諮問を行い、その答申を受けました。 これを踏まえ、令和9年度畜産物価格を決定しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プレスリリース 〇農林水産省は、本日、令和9年度畜産物価格を決定。",
+        "本日、農林水産省は食料・農業・農村政策審議会に対し、令和9年度畜産物価格について諮問を行い、その答申を受けました。",
+        "これを踏まえ、令和9年度畜産物価格を決定しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プレスリリース 〇農林水産省は、本日、令和9年度畜産物価格を決定。 本日、農林水産省は食料・農業・農村政策審議会に対し、令和9年度畜産物価格について諮問を行い、その答申を受けました。 これを踏まえ、令和9年度畜産物価格を決定しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プレスリリース 〇農林水産省は、本日、令和9年度畜産物価格を決定。",
+            "本日、農林水産省は食料・農業・農村政策審議会に対し、令和9年度畜産物価格について諮問を行い、その答申を受けました。",
+            "これを踏まえ、令和9年度畜産物価格を決定しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T15:30:00+09:00",
+          "text": "農林水産省 報道発表資料の公開情報を確認",
+          "source": "農林水産省 報道発表資料"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "農林水産省 報道発表資料",
+          "publisherId": "maff",
+          "links": [
+            {
+              "title": "令和9年度畜産物価格の決定について",
+              "url": "https://www.maff.go.jp/j/press/chikusan/suisin/261217.html",
+              "publishedAt": "2026-12-17T15:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T15:30:00+09:00",
+          "keyPoints": [
+            "農林水産省 報道発表資料の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "6078aadc5a5b3535",
+      "slug": "2026-12-17-18-6078aadc",
+      "publishedAt": "2026-12-17T17:06:05+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "三菱自、パジェロでアフリカレース参加へ ダカール・ラリー復帰も？",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T17:06:05+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "三菱自、パジェロでアフリカレース参加へ ダカール・ラリー復帰も？",
+              "url": "https://www.asahi.com/articles/ASVDK2D6NVDKULFA00SM.html",
+              "publishedAt": "2026-12-17T17:06:05+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T17:06:05+09:00",
+          "keyPoints": [
+            "三菱自、パジェロでアフリカレース参加へ ダカール・ラリー復帰も？"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "223dc4e6903a6888",
+      "slug": "2026-12-17-18-223dc4e6",
+      "publishedAt": "2026-12-17T16:08:00+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "NBA 八村塁 トレードでクリッパーズからナゲッツに移籍",
+      "dek": "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手がトレードでナゲッツに移籍することになりました。",
+      "summary": "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手がトレードでナゲッツに移籍することになりました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手がトレードでナゲッツに移籍することになりました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手がトレードでナゲッツに移籍することになりました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手がトレードでナゲッツに移籍することになりました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T16:08:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "NBA 八村塁 トレードでクリッパーズからナゲッツに移籍",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de93078",
+              "publishedAt": "2026-12-17T16:08:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T16:08:00+09:00",
+          "keyPoints": [
+            "NBA＝アメリカプロバスケットボール、クリッパーズの八村塁選手がトレードでナゲッツに移籍することになりました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "7d79d48bb8f2f513",
+      "slug": "2026-12-17-18-7d79d48b",
+      "publishedAt": "2026-12-17T16:06:00+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月17日の動き）",
+      "dek": "ロシアによるウクライナに対する軍事侵攻が続いています。",
+      "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "ロシアによるウクライナに対する軍事侵攻が続いています。",
+        "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "ロシアによるウクライナに対する軍事侵攻が続いています。",
+            "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T16:06:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月17日の動き）",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261111de74045",
+              "publishedAt": "2026-12-17T16:06:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T16:06:00+09:00",
+          "keyPoints": [
+            "ロシアによるウクライナに対する軍事侵攻が続いています。ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "2308cc1ecdb63b8e",
+      "slug": "2026-12-17-18-2308cc1e",
+      "publishedAt": "2026-12-17T15:41:24+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "戦力外からロッテ移籍の小園海斗、「一からスタートの気持ちで」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T15:41:24+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "戦力外からロッテ移籍の小園海斗、「一からスタートの気持ちで」",
+              "url": "https://www.asahi.com/articles/ASVDK22KTVDKUTQP00BM.html",
+              "publishedAt": "2026-12-17T15:41:24+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T15:41:24+09:00",
+          "keyPoints": [
+            "戦力外からロッテ移籍の小園海斗、「一からスタートの気持ちで」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "190f640f8a35919d",
+      "slug": "2026-12-17-18-190f640f",
+      "publishedAt": "2026-12-17T14:42:33+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "オリックス 西川龍馬 推定4億8000万円で更改 リーグ最多安打",
+      "dek": "プロ野球、パ・リーグで最多安打のタイトルを獲得したオリックスの西川龍馬選手が、いずれも推定で8000万円アップとなる年俸4億8000万円で、来シーズンの契約を更改しました。",
+      "summary": "プロ野球、パ・リーグで最多安打のタイトルを獲得したオリックスの西川龍馬選手が、いずれも推定で8000万円アップとなる年俸4億8000万円で、来シーズンの契約を更改しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プロ野球、パ・リーグで最多安打のタイトルを獲得したオリックスの西川龍馬選手が、いずれも推定で8000万円アップとなる年俸4億8000万円で、来シーズンの契約を更改しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プロ野球、パ・リーグで最多安打のタイトルを獲得したオリックスの西川龍馬選手が、いずれも推定で8000万円アップとなる年俸4億8000万円で、来シーズンの契約を更改しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プロ野球、パ・リーグで最多安打のタイトルを獲得したオリックスの西川龍馬選手が、いずれも推定で8000万円アップとなる年俸4億8000万円で、来シーズンの契約を更改しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T14:42:33+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "オリックス 西川龍馬 推定4億8000万円で更改 リーグ最多安打",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de93027",
+              "publishedAt": "2026-12-17T14:42:33+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T14:42:33+09:00",
+          "keyPoints": [
+            "プロ野球、パ・リーグで最多安打のタイトルを獲得したオリックスの西川龍馬選手が、いずれも推定で8000万円アップとなる年俸4億8000万円で、来シーズンの契約を更改しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "cee2bbc0500cdae9",
+      "slug": "2026-12-17-18-cee2bbc0",
+      "publishedAt": "2026-12-17T14:07:22+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "評:演劇 SCOT「シラノ・ド・ベルジュラック」 批評性と構成美で圧倒＝評・濱田元子",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T14:07:22+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "評:演劇 SCOT「シラノ・ド・ベルジュラック」 批評性と構成美で圧倒＝評・濱田元子",
+              "url": "https://mainichi.jp/articles/20261217/dde/018/200/008000c",
+              "publishedAt": "2026-12-17T14:07:22+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T14:07:22+09:00",
+          "keyPoints": [
+            "評:演劇 SCOT「シラノ・ド・ベルジュラック」 批評性と構成美で圧倒＝評・濱田元子"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "88d6ac5cae9789d6",
+      "slug": "2026-12-17-18-88d6ac5c",
+      "publishedAt": "2026-12-17T14:06:19+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "芸歴60年、今なお新作落語続々 桂文枝 AIと競ってもっと面白く",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T14:06:19+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "芸歴60年、今なお新作落語続々 桂文枝 AIと競ってもっと面白く",
+              "url": "https://mainichi.jp/articles/20261217/dde/018/200/010000c",
+              "publishedAt": "2026-12-17T14:06:19+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T14:06:19+09:00",
+          "keyPoints": [
+            "芸歴60年、今なお新作落語続々 桂文枝 AIと競ってもっと面白く"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "1934609295c31c11",
+      "slug": "2026-12-17-18-19346092",
+      "publishedAt": "2026-12-17T14:00:00+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "免震構造の弱点、どう克服する？ ビル、戸建てで進む最新の技術開発",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T14:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "免震構造の弱点、どう克服する？ ビル、戸建てで進む最新の技術開発",
+              "url": "https://www.asahi.com/articles/ASVDJ13WBVDJUTFL00HM.html",
+              "publishedAt": "2026-12-17T14:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T14:00:00+09:00",
+          "keyPoints": [
+            "免震構造の弱点、どう克服する？ ビル、戸建てで進む最新の技術開発"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "49f911e99da37c82",
+      "slug": "2026-12-17-18-49f911e9",
+      "publishedAt": "2026-12-17T13:52:50+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T13:52:50+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響",
+              "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004135",
+              "publishedAt": "2026-12-17T13:52:50+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T13:52:50+09:00",
+          "keyPoints": [
+            "PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "0667df8e55bc9ef4",
+      "slug": "2026-12-17-18-0667df8e",
+      "publishedAt": "2026-12-17T13:32:43+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "米4州、米中のAI大手を提訴 「核兵器開発競争」になぞらえ 十分な安全確保を要求",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T13:32:43+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "米4州、米中のAI大手を提訴 「核兵器開発競争」になぞらえ 十分な安全確保を要求",
+              "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004133",
+              "publishedAt": "2026-12-17T13:32:43+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T13:32:43+09:00",
+          "keyPoints": [
+            "米4州、米中のAI大手を提訴 「核兵器開発競争」になぞらえ 十分な安全確保を要求"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "7fdf44cc9ef7a410",
+      "slug": "2026-12-17-18-7fdf44cc",
+      "publishedAt": "2026-12-17T13:22:34+09:00",
+      "updatedAt": "2026-12-18T00:36:01.072397+09:00",
+      "title": "ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T13:22:34+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-18T00:36:01.072397+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も",
+              "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004131",
+              "publishedAt": "2026-12-17T13:22:34+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T13:22:34+09:00",
+          "keyPoints": [
+            "ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    }
+  ]
+}
