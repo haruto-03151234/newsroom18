@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-16T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-16-18",
+  "lastCompletedEnd": "2026-12-17T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-17-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -35132,7 +35132,71 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/16/2000004051"
       ]
+    },
+    {
+      "editionId": "2026-12-17-06",
+      "title": "青森県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-12-17T05:40:20+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261216204021_0_VPFJ50_020000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-06",
+      "title": "東京都気象解説情報落雷・突風",
+      "publishedAt": "2026-12-17T05:06:29+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261216200630_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-06",
+      "title": "ウクライナ仏など開発の防空システム来年早期に試験開始方針",
+      "publishedAt": "2026-12-17T05:51:02+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de92774"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-06",
+      "title": "野党陸自私的訓練事件で情報共有のあり方などただす方針",
+      "publishedAt": "2026-12-17T05:09:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de92769"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-06",
+      "title": "日銀が金融政策決定会合利上げを最終判断の見通し",
+      "publishedAt": "2026-12-17T04:09:07+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92721"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-06",
+      "title": "starto社河合郁人さんとの契約を解除重大なコンプラ違反",
+      "publishedAt": "2026-12-17T01:45:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDJ5GJ5VDJUCVL049M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-06",
+      "title": "異常細胞を排除する仕組み周囲や育つ環境に影響受け病気と関連も",
+      "publishedAt": "2026-12-16T19:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDH12S1VDHUTFL00BM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-06",
+      "title": "作家の深沢潮さんが一部勝訴will側に賠償命令新潮コラム発端",
+      "publishedAt": "2026-12-16T18:58:58+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDJ2SX9VDJUTIL009M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-17T04:15:51.651042+09:00"
+  "updatedAt": "2026-12-17T10:38:46.954327+09:00"
 }

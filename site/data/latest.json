@@ -5,62 +5,168 @@
     "tagline": "事実をつなぎ、背景まで伝える。",
     "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
   },
-  "generatedAt": "2026-12-17T04:15:51.651042+09:00",
-  "summary": "対象時間帯の5配信元のニュースを11本に整理しました。うち重要ニュースは1本です。",
+  "generatedAt": "2026-12-17T10:38:46.954327+09:00",
+  "summary": "対象時間帯の3配信元のニュースを8本に整理しました。うち重要ニュースは2本です。",
   "generationMode": "structured",
   "edition": {
-    "id": "2026-12-16-18",
-    "date": "2026-12-16",
-    "slot": "18:00",
-    "label": "夕方6時版"
+    "id": "2026-12-17-06",
+    "date": "2026-12-17",
+    "slot": "06:00",
+    "label": "朝6時版"
   },
   "coverage": {
-    "from": "2026-12-16T12:00:00+09:00",
-    "to": "2026-12-16T18:00:00+09:00",
-    "start": "2026-12-16T12:00:00+09:00",
-    "end": "2026-12-16T18:00:00+09:00",
+    "from": "2026-12-16T18:00:00+09:00",
+    "to": "2026-12-17T06:00:00+09:00",
+    "start": "2026-12-16T18:00:00+09:00",
+    "end": "2026-12-17T06:00:00+09:00",
     "timezone": "Asia/Tokyo",
-    "label": "12月16日 12:00〜12月16日 18:00"
+    "label": "12月16日 18:00〜12月17日 06:00"
   },
   "stats": {
-    "articleCount": 11,
+    "articleCount": 8,
     "categoryCounts": {
       "国内": 2,
       "海外": 1,
-      "社会": 1,
       "スポーツ": 1,
-      "エンタメ": 3,
-      "テクノロジー": 2,
-      "経済": 1
+      "経済": 1,
+      "エンタメ": 1,
+      "科学": 1,
+      "社会": 1
     },
-    "sourceCount": 11,
-    "publisherCount": 5,
+    "sourceCount": 8,
+    "publisherCount": 3,
     "publisherCounts": {
-      "asahi": 1,
-      "itmedia": 3,
-      "jma": 1,
-      "mainichi": 3,
+      "asahi": 3,
+      "jma": 2,
       "nhk": 3
     },
     "articleTypeCounts": {
-      "feature": 1,
-      "brief": 10
+      "feature": 2,
+      "brief": 6
     },
-    "feedFailureCount": 3
+    "feedFailureCount": 2
   },
   "feedFailures": [
     "経済産業省 ニュースリリース",
-    "CISA Cybersecurity Advisories",
-    "農林水産省 報道発表資料"
+    "CISA Cybersecurity Advisories"
   ],
   "articles": [
     {
-      "id": "fe0ebbc72cc8f87f",
-      "slug": "2026-12-16-18-fe0ebbc7",
-      "publishedAt": "2026-12-16T16:31:06+09:00",
-      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
+      "id": "332cc859e7aa572f",
+      "slug": "2026-12-17-06-332cc859",
+      "publishedAt": "2026-12-17T05:40:20+09:00",
+      "updatedAt": "2026-12-17T10:38:46.954327+09:00",
+      "title": "青森県気象解説情報（落雷・突風・降ひょう）",
+      "dek": "12月17日 05:40更新。青森県では、17日夜遅くから18日昼前にかけて、大気の状態が非常に不安定となる見込みです。",
+      "summary": "青森県では、17日夜遅くから18日昼前にかけて、大気の状態が非常に不安定となる見込みです。竜巻などの激しい突風や落雷、急な強い雨、降ひょうに注意してください。[気象概況] 低気圧が対馬近海にあって、北東へ進んでいます。この低気圧は、18日にかけて発達しながら千島近海に進むでしょう。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "青森県気象解説情報落雷突風降ひょう"
+      ],
+      "facts": [
+        "[気象概況] 低気圧が対馬近海にあって、北東へ進んでいます。",
+        "この低気圧は、18日にかけて発達しながら千島近海に進むでしょう。",
+        "このため、青森県では積乱雲が発達し、雷の発生する所があるでしょう。",
+        "発達した積乱雲の近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。"
+      ],
+      "impactPoints": [
+        "竜巻などの激しい突風や落雷、急な強い雨、降ひょうに注意してください。",
+        "[防災事項] 青森県では、17日夜遅くから18日昼前にかけて、竜巻などの激しい突風や落雷、急な強い雨、降ひょうによる農作物や農業施設等への被害に注意してください。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "青森県では、17日夜遅くから18日昼前にかけて、大気の状態が非常に不安定となる見込みです。",
+        "また、東北地方の上空約5500メートルには氷点下30度以下の寒気が流れ込むため、大気の状態が非常に不安定となる見込みです。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "次の「青森県気象解説情報(落雷・突風・降ひょう)」は、17日16時30分頃に発表する予定です。"
+      ],
+      "body": [
+        "青森県では、17日夜遅くから18日昼前にかけて、大気の状態が非常に不安定となる見込みです。竜巻などの激しい突風や落雷、急な強い雨、降ひょうに注意してください。[気象概況] 低気圧が対馬近海にあって、北東へ進んでいます。この低気圧は、18日にかけて発達しながら千島近海に進むでしょう。",
+        "[防災事項] 青森県では、17日夜遅くから18日昼前にかけて、竜巻などの激しい突風や落雷、急な強い雨、降ひょうによる農作物や農業施設等への被害に注意してください。",
+        "また、東北地方の上空約5500メートルには氷点下30度以下の寒気が流れ込むため、大気の状態が非常に不安定となる見込みです。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "次の「青森県気象解説情報(落雷・突風・降ひょう)」は、17日16時30分頃に発表する予定です。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "[気象概況] 低気圧が対馬近海にあって、北東へ進んでいます。",
+            "この低気圧は、18日にかけて発達しながら千島近海に進むでしょう。",
+            "このため、青森県では積乱雲が発達し、雷の発生する所があるでしょう。",
+            "発達した積乱雲の近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "竜巻などの激しい突風や落雷、急な強い雨、降ひょうに注意してください。",
+            "[防災事項] 青森県では、17日夜遅くから18日昼前にかけて、竜巻などの激しい突風や落雷、急な強い雨、降ひょうによる農作物や農業施設等への被害に注意してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "青森県では、17日夜遅くから18日昼前にかけて、大気の状態が非常に不安定となる見込みです。",
+            "また、東北地方の上空約5500メートルには氷点下30度以下の寒気が流れ込むため、大気の状態が非常に不安定となる見込みです。",
+            "[補足事項] 今後発表する防災気象情報に留意してください。",
+            "次の「青森県気象解説情報(落雷・突風・降ひょう)」は、17日16時30分頃に発表する予定です。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T05:40:20+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-17T10:38:46.954327+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "青森県気象解説情報（落雷・突風・降ひょう）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261216204021_0_VPFJ50_020000.xml",
+              "publishedAt": "2026-12-17T05:40:20+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T05:40:20+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "f34b27c88184e172",
+      "slug": "2026-12-17-06-f34b27c8",
+      "publishedAt": "2026-12-17T05:06:29+09:00",
+      "updatedAt": "2026-12-17T10:38:46.954327+09:00",
       "title": "東京都気象解説情報（落雷・突風）",
-      "dek": "12月16日 16:31更新。伊豆諸島では、17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
+      "dek": "12月17日 05:06更新。伊豆諸島では、17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
       "summary": "伊豆諸島では、17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 17日は、前線が本州の南岸を東北東へ進む見込みです。前線に向かって暖かく湿った空気が流れ込むため、伊豆諸島では17日昼前から夜のはじめ頃にかけて、大気の状態が非常に不安定となるでしょう。",
       "whyItMatters": "",
       "articleType": "feature",
@@ -80,13 +186,13 @@
       "watchPoints": [
         "[気象概況] 17日は、前線が本州の南岸を東北東へ進む見込みです。",
         "[補足事項] 今後発表する防災気象情報に留意してください。",
-        "次の「東京都気象解説情報(落雷・突風)」は、17日6時頃に発表する予定です。"
+        "次の「東京都気象解説情報(落雷・突風)」は、17日17時頃に発表する予定です。"
       ],
       "body": [
         "伊豆諸島では、17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。[気象概況] 17日は、前線が本州の南岸を東北東へ進む見込みです。前線に向かって暖かく湿った空気が流れ込むため、伊豆諸島では17日昼前から夜のはじめ頃にかけて、大気の状態が非常に不安定となるでしょう。",
         "[防災事項] 伊豆諸島北部では17日昼前から夕方にかけて、伊豆諸島南部では17日昼前から夜のはじめ頃にかけて、落雷や竜巻などの激しい突風、急な強い雨に注意してください。",
         "[補足事項] 今後発表する防災気象情報に留意してください。",
-        "次の「東京都気象解説情報(落雷・突風)」は、17日6時頃に発表する予定です。"
+        "次の「東京都気象解説情報(落雷・突風)」は、17日17時頃に発表する予定です。"
       ],
       "sections": [
         {
@@ -108,18 +214,18 @@
           "paragraphs": [
             "[気象概況] 17日は、前線が本州の南岸を東北東へ進む見込みです。",
             "[補足事項] 今後発表する防災気象情報に留意してください。",
-            "次の「東京都気象解説情報(落雷・突風)」は、17日6時頃に発表する予定です。"
+            "次の「東京都気象解説情報(落雷・突風)」は、17日17時頃に発表する予定です。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-16T16:31:06+09:00",
+          "at": "2026-12-17T05:06:29+09:00",
           "text": "気象庁 防災情報（気象）の公開情報を確認",
           "source": "気象庁 防災情報（気象）"
         },
         {
-          "at": "2026-12-17T04:15:51.651042+09:00",
+          "at": "2026-12-17T10:38:46.954327+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -133,13 +239,13 @@
           "links": [
             {
               "title": "東京都気象解説情報（落雷・突風）",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261216073106_0_VPFJ50_130000.xml",
-              "publishedAt": "2026-12-16T16:31:06+09:00",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261216200630_0_VPFJ50_130000.xml",
+              "publishedAt": "2026-12-17T05:06:29+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-16T16:31:06+09:00",
+          "publishedAt": "2026-12-17T05:06:29+09:00",
           "keyPoints": [
             "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
           ],
@@ -157,44 +263,42 @@
       ]
     },
     {
-      "id": "1906529c286bcdb9",
-      "slug": "2026-12-16-18-1906529c",
-      "publishedAt": "2026-12-16T17:43:00+09:00",
-      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
-      "title": "【詳細】ロシア ウクライナに軍事侵攻（12月16日の動き）",
-      "dek": "ロシアによるウクライナに対する軍事侵攻が続いています。",
-      "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。",
+      "id": "31a0e6a5d424b2be",
+      "slug": "2026-12-17-06-31a0e6a5",
+      "publishedAt": "2026-12-17T05:51:02+09:00",
+      "updatedAt": "2026-12-17T10:38:46.954327+09:00",
+      "title": "ウクライナ 仏など開発の防空システム 来年早期に試験開始方針",
+      "dek": "フランスのマクロン大統領は、ロシアの弾道ミサイルに対応するために、ウクライナがヨーロッパ諸国などと共同で開発を進めているミサイル防衛システムについて、来年の早い時期に試験を始めると明らかにしました。",
+      "summary": "フランスのマクロン大統領は、ロシアの弾道ミサイルに対応するために、ウクライナがヨーロッパ諸国などと共同で開発を進めているミサイル防衛システムについて、来年の早い時期に試験を始めると明らかにしました。",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
       "eventKeys": [],
       "facts": [
-        "ロシアによるウクライナに対する軍事侵攻が続いています。",
-        "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+        "フランスのマクロン大統領は、ロシアの弾道ミサイルに対応するために、ウクライナがヨーロッパ諸国などと共同で開発を進めているミサイル防衛システムについて、来年の早い時期に試験を始めると明らかにしました。"
       ],
       "impactPoints": [],
       "background": "",
       "watchPoints": [],
       "body": [
-        "ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+        "フランスのマクロン大統領は、ロシアの弾道ミサイルに対応するために、ウクライナがヨーロッパ諸国などと共同で開発を進めているミサイル防衛システムについて、来年の早い時期に試験を始めると明らかにしました。"
       ],
       "sections": [
         {
           "heading": "確認できた事実",
           "paragraphs": [
-            "ロシアによるウクライナに対する軍事侵攻が続いています。",
-            "ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+            "フランスのマクロン大統領は、ロシアの弾道ミサイルに対応するために、ウクライナがヨーロッパ諸国などと共同で開発を進めているミサイル防衛システムについて、来年の早い時期に試験を始めると明らかにしました。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-16T17:43:00+09:00",
+          "at": "2026-12-17T05:51:02+09:00",
           "text": "NHK ONE 国際の公開情報を確認",
           "source": "NHK ONE 国際"
         },
         {
-          "at": "2026-12-17T04:15:51.651042+09:00",
+          "at": "2026-12-17T10:38:46.954327+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -207,16 +311,16 @@
           "publisherId": "nhk",
           "links": [
             {
-              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月16日の動き）",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261111de74044",
-              "publishedAt": "2026-12-16T17:43:00+09:00",
+              "title": "ウクライナ 仏など開発の防空システム 来年早期に試験開始方針",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92774",
+              "publishedAt": "2026-12-17T05:51:02+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-16T17:43:00+09:00",
+          "publishedAt": "2026-12-17T05:51:02+09:00",
           "keyPoints": [
-            "ロシアによるウクライナに対する軍事侵攻が続いています。ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。"
+            "フランスのマクロン大統領は、ロシアの弾道ミサイルに対応するために、ウクライナがヨーロッパ諸国などと共同で開発を進めているミサイル防衛システムについて、来年の早い時期に試験を始めると明らかにしました。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -232,177 +336,42 @@
       ]
     },
     {
-      "id": "7a836ec6897c9eb5",
-      "slug": "2026-12-16-18-7a836ec6",
-      "publishedAt": "2026-12-16T17:30:00+09:00",
-      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
-      "title": "鹿児島・さつま町の弾薬庫「10棟可能」 防衛省が地元住民に説明",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-16T17:30:00+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
-        },
-        {
-          "at": "2026-12-17T04:15:51.651042+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "国内",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
-          "links": [
-            {
-              "title": "鹿児島・さつま町の弾薬庫「10棟可能」 防衛省が地元住民に説明",
-              "url": "https://www.asahi.com/articles/ASVDJ2HCMVDJTLTB004M.html",
-              "publishedAt": "2026-12-16T17:30:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-16T17:30:00+09:00",
-          "keyPoints": [
-            "鹿児島・さつま町の弾薬庫「10棟可能」 防衛省が地元住民に説明"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "国内"
-      ]
-    },
-    {
-      "id": "8c184c8d55cc2527",
-      "slug": "2026-12-16-18-8c184c8d",
-      "publishedAt": "2026-12-16T17:06:00+09:00",
-      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
-      "title": "兵庫 明石 歩道のアーケード崩れる 巻き込まれた3人けが",
-      "dek": "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。",
-      "summary": "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。",
+      "id": "35693dcfe349efda",
+      "slug": "2026-12-17-06-35693dcf",
+      "publishedAt": "2026-12-17T05:09:00+09:00",
+      "updatedAt": "2026-12-17T10:38:46.954327+09:00",
+      "title": "野党 陸自“私的訓練”事件で情報共有のあり方などただす方針",
+      "dek": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では17日、参議院の委員会で野党が小泉防衛大臣らに対し政府内での情報共有のあり方などをただす方針です。",
+      "summary": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では17日、参議院の委員会で野党が小泉防衛大臣らに対し政府内での情報共有のあり方などをただす方針です。",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
       "eventKeys": [],
       "facts": [
-        "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。"
+        "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では17日、参議院の委員会で野党が小泉防衛大臣らに対し政府内での情報共有のあり方などをただす方針です。"
       ],
       "impactPoints": [],
       "background": "",
       "watchPoints": [],
       "body": [
-        "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。"
+        "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では17日、参議院の委員会で野党が小泉防衛大臣らに対し政府内での情報共有のあり方などをただす方針です。"
       ],
       "sections": [
         {
           "heading": "確認できた事実",
           "paragraphs": [
-            "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。"
+            "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では17日、参議院の委員会で野党が小泉防衛大臣らに対し政府内での情報共有のあり方などをただす方針です。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-16T17:06:00+09:00",
+          "at": "2026-12-17T05:09:00+09:00",
           "text": "NHK ONE 主要ニュースの公開情報を確認",
           "source": "NHK ONE 主要ニュース"
         },
         {
-          "at": "2026-12-17T04:15:51.651042+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "社会",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "NHK ONE 主要ニュース",
-          "publisherId": "nhk",
-          "links": [
-            {
-              "title": "兵庫 明石 歩道のアーケード崩れる 巻き込まれた3人けが",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92441",
-              "publishedAt": "2026-12-16T17:06:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-16T17:06:00+09:00",
-          "keyPoints": [
-            "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "社会"
-      ]
-    },
-    {
-      "id": "e9a7abfa0c09e6c1",
-      "slug": "2026-12-16-18-e9a7abfa",
-      "publishedAt": "2026-12-16T16:46:32+09:00",
-      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
-      "title": "競馬G1制した前川調教師 JRA女性初「ほっとした」",
-      "dek": "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。",
-      "summary": "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。"
-      ],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [
-        "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-16T16:46:32+09:00",
-          "text": "NHK ONE スポーツの公開情報を確認",
-          "source": "NHK ONE スポーツ"
-        },
-        {
-          "at": "2026-12-17T04:15:51.651042+09:00",
+          "at": "2026-12-17T10:38:46.954327+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -411,20 +380,20 @@
       "importance": 3,
       "sources": [
         {
-          "name": "NHK ONE スポーツ",
+          "name": "NHK ONE 主要ニュース",
           "publisherId": "nhk",
           "links": [
             {
-              "title": "競馬G1制した前川調教師 JRA女性初「ほっとした」",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92459",
-              "publishedAt": "2026-12-16T16:46:32+09:00",
+              "title": "野党 陸自“私的訓練”事件で情報共有のあり方などただす方針",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92769",
+              "publishedAt": "2026-12-17T05:09:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-16T16:46:32+09:00",
+          "publishedAt": "2026-12-17T05:09:00+09:00",
           "keyPoints": [
-            "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。"
+            "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では17日、参議院の委員会で野党が小泉防衛大臣らに対し政府内での情報共有のあり方などをただす方針です。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -440,279 +409,48 @@
       ]
     },
     {
-      "id": "fc9750ca16377ac5",
-      "slug": "2026-12-16-18-fc9750ca",
-      "publishedAt": "2026-12-16T13:52:55+09:00",
-      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
-      "title": "特薦盤:歌謡曲・ポップス 富澤一誠・選",
-      "dek": "",
-      "summary": "",
+      "id": "f6df68171c7e3099",
+      "slug": "2026-12-17-06-f6df6817",
+      "publishedAt": "2026-12-17T04:09:07+09:00",
+      "updatedAt": "2026-12-17T10:38:46.954327+09:00",
+      "title": "日銀が金融政策決定会合 利上げを最終判断の見通し",
+      "dek": "日銀は、きょうから金融政策決定会合を開きます。",
+      "summary": "日銀は、きょうから金融政策決定会合を開きます。 前回の会合で基調的な物価上昇率が目標とする2％に達したと判断しましたが、金融環境は依然として緩和的で物価を押し上げる圧力がかかっているとして、政策金利…。",
       "whyItMatters": "",
       "articleType": "brief",
       "deskLens": "",
       "eventKeys": [],
-      "facts": [],
+      "facts": [
+        "日銀は、きょうから金融政策決定会合を開きます。"
+      ],
       "impactPoints": [],
-      "background": "",
+      "background": "前回の会合で基調的な物価上昇率が目標とする2％に達したと判断しましたが、金融環境は依然として緩和的で物価を押し上げる圧力がかかっているとして、政策金利…。",
       "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
+      "body": [
+        "日銀は、きょうから金融政策決定会合を開きます。 前回の会合で基調的な物価上昇率が目標とする2％に達したと判断しましたが、金融環境は依然として緩和的で物価を押し上げる圧力がかかっているとして、政策金利…。"
+      ],
+      "sections": [
         {
-          "at": "2026-12-16T13:52:55+09:00",
-          "text": "毎日新聞 エンタメの公開情報を確認",
-          "source": "毎日新聞 エンタメ"
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "日銀は、きょうから金融政策決定会合を開きます。"
+          ]
         },
         {
-          "at": "2026-12-17T04:15:51.651042+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
+          "heading": "背景",
+          "paragraphs": [
+            "前回の会合で基調的な物価上昇率が目標とする2％に達したと判断しましたが、金融環境は依然として緩和的で物価を押し上げる圧力がかかっているとして、政策金利…。"
+          ]
         }
       ],
-      "category": "エンタメ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 エンタメ",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "特薦盤:歌謡曲・ポップス 富澤一誠・選",
-              "url": "https://mainichi.jp/articles/20261216/dde/012/070/004000c",
-              "publishedAt": "2026-12-16T13:52:55+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-16T13:52:55+09:00",
-          "keyPoints": [
-            "特薦盤:歌謡曲・ポップス 富澤一誠・選"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "id": "0219aca703775c2c",
-      "slug": "2026-12-16-18-0219aca7",
-      "publishedAt": "2026-12-16T13:50:32+09:00",
-      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
-      "title": "フォートナー、グラミー賞ノミネート",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
       "updates": [
         {
-          "at": "2026-12-16T13:50:32+09:00",
-          "text": "毎日新聞 エンタメの公開情報を確認",
-          "source": "毎日新聞 エンタメ"
+          "at": "2026-12-17T04:09:07+09:00",
+          "text": "NHK ONE 主要ニュースの公開情報を確認",
+          "source": "NHK ONE 主要ニュース"
         },
         {
-          "at": "2026-12-17T04:15:51.651042+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "エンタメ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 エンタメ",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "フォートナー、グラミー賞ノミネート",
-              "url": "https://mainichi.jp/articles/20261216/dde/012/200/006000c",
-              "publishedAt": "2026-12-16T13:50:32+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-16T13:50:32+09:00",
-          "keyPoints": [
-            "フォートナー、グラミー賞ノミネート"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "id": "41ff3969365ec253",
-      "slug": "2026-12-16-18-41ff3969",
-      "publishedAt": "2026-12-16T13:49:54+09:00",
-      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
-      "title": "YOASOBI 11−CITY ASIA−OCEANIA TOUR 夢乗せて「俺たちずっと旅続ける」",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-16T13:49:54+09:00",
-          "text": "毎日新聞 エンタメの公開情報を確認",
-          "source": "毎日新聞 エンタメ"
-        },
-        {
-          "at": "2026-12-17T04:15:51.651042+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "エンタメ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 エンタメ",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "YOASOBI 11−CITY ASIA−OCEANIA TOUR 夢乗せて「俺たちずっと旅続ける」",
-              "url": "https://mainichi.jp/articles/20261216/dde/012/200/007000c",
-              "publishedAt": "2026-12-16T13:49:54+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-16T13:49:54+09:00",
-          "keyPoints": [
-            "YOASOBI 11−CITY ASIA−OCEANIA TOUR 夢乗せて「俺たちずっと旅続ける」"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "id": "77d46849022bdff8",
-      "slug": "2026-12-16-18-77d46849",
-      "publishedAt": "2026-12-16T12:29:50+09:00",
-      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
-      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-16T12:29:50+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-17T04:15:51.651042+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "テクノロジー",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
-          "links": [
-            {
-              "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
-              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074",
-              "publishedAt": "2026-12-16T12:29:50+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-16T12:29:50+09:00",
-          "keyPoints": [
-            "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "id": "0fe7b2ef2b61f73e",
-      "slug": "2026-12-16-18-0fe7b2ef",
-      "publishedAt": "2026-12-16T12:08:12+09:00",
-      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
-      "title": "「年賀状離れ」加速か 2027年は企業の約7割が「出さない」 個人情報リスク懸念も",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-16T12:08:12+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
-        },
-        {
-          "at": "2026-12-17T04:15:51.651042+09:00",
+          "at": "2026-12-17T10:38:46.954327+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -721,20 +459,20 @@
       "importance": 3,
       "sources": [
         {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
+          "name": "NHK ONE 主要ニュース",
+          "publisherId": "nhk",
           "links": [
             {
-              "title": "「年賀状離れ」加速か 2027年は企業の約7割が「出さない」 個人情報リスク懸念も",
-              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004073",
-              "publishedAt": "2026-12-16T12:08:12+09:00",
+              "title": "日銀が金融政策決定会合 利上げを最終判断の見通し",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
+              "publishedAt": "2026-12-17T04:09:07+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-16T12:08:12+09:00",
+          "publishedAt": "2026-12-17T04:09:07+09:00",
           "keyPoints": [
-            "「年賀状離れ」加速か 2027年は企業の約7割が「出さない」 個人情報リスク懸念も"
+            "日銀は、きょうから金融政策決定会合を開きます。前回の会合で基調的な物価上昇率が目標とする2％に達したと判断しましたが、金融環境は依然として緩和的で物価を押し上げる圧力がかかっているとして、政策金利…。"
           ],
           "type": "報道",
           "isPrimary": false
@@ -750,11 +488,11 @@
       ]
     },
     {
-      "id": "73d788a8b39ca0c4",
-      "slug": "2026-12-16-18-73d788a8",
-      "publishedAt": "2026-12-16T12:01:15+09:00",
-      "updatedAt": "2026-12-17T04:15:51.651042+09:00",
-      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
+      "id": "2fbfbe3a634abfb9",
+      "slug": "2026-12-17-06-2fbfbe3a",
+      "publishedAt": "2026-12-17T01:45:00+09:00",
+      "updatedAt": "2026-12-17T10:38:46.954327+09:00",
+      "title": "STARTO社、河合郁人さんとの契約を解除「重大なコンプラ違反」",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -769,34 +507,34 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-16T12:01:15+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
+          "at": "2026-12-17T01:45:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
         },
         {
-          "at": "2026-12-17T04:15:51.651042+09:00",
+          "at": "2026-12-17T10:38:46.954327+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
-      "category": "テクノロジー",
+      "category": "エンタメ",
       "importance": 3,
       "sources": [
         {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
           "links": [
             {
-              "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
-              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051",
-              "publishedAt": "2026-12-16T12:01:15+09:00",
+              "title": "STARTO社、河合郁人さんとの契約を解除「重大なコンプラ違反」",
+              "url": "https://www.asahi.com/articles/ASVDJ5GJ5VDJUCVL049M.html",
+              "publishedAt": "2026-12-17T01:45:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-16T12:01:15+09:00",
+          "publishedAt": "2026-12-17T01:45:00+09:00",
           "keyPoints": [
-            "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？"
+            "STARTO社、河合郁人さんとの契約を解除「重大なコンプラ違反」"
           ],
           "type": "報道",
           "isPrimary": false
@@ -808,7 +546,131 @@
       "continuationOrigins": [],
       "publisherCount": 1,
       "tags": [
-        "テクノロジー"
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "c6bbb6f306a88efd",
+      "slug": "2026-12-17-06-c6bbb6f3",
+      "publishedAt": "2026-12-16T19:00:00+09:00",
+      "updatedAt": "2026-12-17T10:38:46.954327+09:00",
+      "title": "異常細胞を排除する仕組み 周囲や育つ環境に影響受け、病気と関連も",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-16T19:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-17T10:38:46.954327+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "異常細胞を排除する仕組み 周囲や育つ環境に影響受け、病気と関連も",
+              "url": "https://www.asahi.com/articles/ASVDH12S1VDHUTFL00BM.html",
+              "publishedAt": "2026-12-16T19:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T19:00:00+09:00",
+          "keyPoints": [
+            "異常細胞を排除する仕組み 周囲や育つ環境に影響受け、病気と関連も"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "c038bbdf43c232b7",
+      "slug": "2026-12-17-06-c038bbdf",
+      "publishedAt": "2026-12-16T18:58:58+09:00",
+      "updatedAt": "2026-12-17T10:38:46.954327+09:00",
+      "title": "作家の深沢潮さんが一部勝訴、WiLL側に賠償命令 新潮コラム発端",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-16T18:58:58+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-17T10:38:46.954327+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "作家の深沢潮さんが一部勝訴、WiLL側に賠償命令 新潮コラム発端",
+              "url": "https://www.asahi.com/articles/ASVDJ2SX9VDJUTIL009M.html",
+              "publishedAt": "2026-12-16T18:58:58+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-16T18:58:58+09:00",
+          "keyPoints": [
+            "作家の深沢潮さんが一部勝訴、WiLL側に賠償命令 新潮コラム発端"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
       ]
     }
   ]
