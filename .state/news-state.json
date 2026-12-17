@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-17T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-17-18",
+  "lastCompletedEnd": "2026-12-18T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-18-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -35412,7 +35412,135 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/17/2000004131"
       ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "青森県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-12-18T05:41:17+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261217204117_0_VPFJ50_020000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "石川県気象解説情報高波・落雷・突風",
+      "publishedAt": "2026-12-18T05:37:18+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261217203718_0_VPFJ50_170000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "北海道地方気象解説情報暴風雪・高波",
+      "publishedAt": "2026-12-18T05:15:46+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261217201547_0_VPCJ50_016000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "秋田県気象防災速報竜巻注意",
+      "publishedAt": "2026-12-18T05:03:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261217200308_0_VPHW50_050000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "日本国連加盟70年旧敵国条項削除実現に努める",
+      "publishedAt": "2026-12-18T05:23:03+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de93369"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "短歌は生活の支え房総文園年間賞受賞者の喜びの声",
+      "publishedAt": "2026-12-18T05:15:07+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261215/k00/00m/310/082000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "陸自私的訓練事件野党きょうも国会質疑で追及へ",
+      "publishedAt": "2026-12-18T05:02:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93424"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "読む政治首相の下請けではない安保で歯止め役徹した自民政権と溝",
+      "publishedAt": "2026-12-18T05:01:08+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261217/k00/00m/010/312000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "核ごみ調査説明会の質疑公開求める請願採択茨城・常陸大宮市議会",
+      "publishedAt": "2026-12-18T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDK2VDMVDKUJHB008M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "陸自3尉死亡逮捕者2人の松本駐屯地20代の隊員ショック",
+      "publishedAt": "2026-12-18T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDK4SM6VDKUTIL03KM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "スマホのデータ提出拒否起訴を一律取り消しへ検察が方針固める",
+      "publishedAt": "2026-12-18T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDK4HP3VDKUTIL038M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "二酸化炭素を使ってプラスチックをつくる新技術理研など",
+      "publishedAt": "2026-12-18T04:27:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93410"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "第81回毎日映画コンクール第81回毎日映画コンクール日本映画大賞候補作決まる粒ぞろいあなたの今年の一本は",
+      "publishedAt": "2026-12-18T02:33:50+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261218/ddm/010/200/009000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "バッファロー外付けssd最大6割値下げ半導体バブルの最中になぜ",
+      "publishedAt": "2026-12-17T19:03:13+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/17/2000004155"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい顧客システムに侵入試みた形跡も",
+      "publishedAt": "2026-12-17T18:48:23+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/17/2000004154"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-06",
+      "title": "ソニー銀行に不正アクセス121人分の口座番号が漏えい氏名や住所も",
+      "publishedAt": "2026-12-17T18:39:01+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/17/2000004153"
+      ]
     }
   ],
-  "updatedAt": "2026-12-18T00:36:01.072397+09:00"
+  "updatedAt": "2026-12-18T08:58:32.921625+09:00"
 }
