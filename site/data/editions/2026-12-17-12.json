@@ -1,0 +1,830 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-17T18:04:56.148367+09:00",
+  "summary": "対象時間帯の4配信元のニュースを11本に整理しました。うち重要ニュースは2本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-17-12",
+    "date": "2026-12-17",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-17T06:00:00+09:00",
+    "to": "2026-12-17T12:00:00+09:00",
+    "start": "2026-12-17T06:00:00+09:00",
+    "end": "2026-12-17T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月17日 06:00〜12月17日 12:00"
+  },
+  "stats": {
+    "articleCount": 11,
+    "categoryCounts": {
+      "国内": 2,
+      "海外": 4,
+      "スポーツ": 1,
+      "エンタメ": 1,
+      "テクノロジー": 2,
+      "経済": 1
+    },
+    "sourceCount": 11,
+    "publisherCount": 4,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 3,
+      "jma": 2,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 11
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories"
+  ],
+  "articles": [
+    {
+      "id": "0cf53cac82850076",
+      "slug": "2026-12-17-12-0cf53cac",
+      "publishedAt": "2026-12-17T11:19:37+09:00",
+      "updatedAt": "2026-12-17T18:04:56.148367+09:00",
+      "title": "上川・留萌地方気象解説情報（暴風雪）",
+      "dek": "留萌地方では、１８日夜のはじめ頃から１９日にかけて、猛ふぶきや吹きだまりによる交通障害に警戒してください。",
+      "summary": "留萌地方では、１８日夜のはじめ頃から１９日にかけて、猛ふぶきや吹きだまりによる交通障害に警戒してください。 ［気象概況］ 三陸沖を北上する低気圧と日本海を東北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。 その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "［気象概況］ 三陸沖を北上する低気圧と日本海を東北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。"
+      ],
+      "impactPoints": [
+        "留萌地方では、１８日夜のはじめ頃から１９日にかけて、猛ふぶきや吹きだまりによる交通障害に警戒してください。",
+        "猛ふぶきや吹きだまりによる交通障害に警戒し、強風。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。"
+      ],
+      "body": [
+        "留萌地方では、１８日夜のはじめ頃から１９日にかけて、猛ふぶきや吹きだまりによる交通障害に警戒してください。 ［気象概況］ 三陸沖を北上する低気圧と日本海を東北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。 その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。",
+        "猛ふぶきや吹きだまりによる交通障害に警戒し、強風。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "［気象概況］ 三陸沖を北上する低気圧と日本海を東北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "留萌地方では、１８日夜のはじめ頃から１９日にかけて、猛ふぶきや吹きだまりによる交通障害に警戒してください。",
+            "猛ふぶきや吹きだまりによる交通障害に警戒し、強風。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T11:19:37+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-17T18:04:56.148367+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "上川・留萌地方気象解説情報（暴風雪）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261217021938_0_VPFJ50_012000.xml",
+              "publishedAt": "2026-12-17T11:19:37+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T11:19:37+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "69e34769c1e10940",
+      "slug": "2026-12-17-12-69e34769",
+      "publishedAt": "2026-12-17T11:01:44+09:00",
+      "updatedAt": "2026-12-17T18:04:56.148367+09:00",
+      "title": "北海道地方気象解説情報（暴風雪・高波）",
+      "dek": "日本海側と太平洋側西部では、１８日明け方から１９日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。",
+      "summary": "日本海側と太平洋側西部では、１８日明け方から１９日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。 ［気象概況］ 三陸沖を北上する低気圧と日本海を東北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。 その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "［気象概況］ 三陸沖を北上する低気圧と日本海を東北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。"
+      ],
+      "impactPoints": [
+        "日本海側と太平洋側西部では、１８日明け方から１９日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。"
+      ],
+      "body": [
+        "日本海側と太平洋側西部では、１８日明け方から１９日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。 ［気象概況］ 三陸沖を北上する低気圧と日本海を東北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。 その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "［気象概況］ 三陸沖を北上する低気圧と日本海を東北東進する低気圧が１８日朝にかけて千島近海に進むでしょう。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "日本海側と太平洋側西部では、１８日明け方から１９日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "その後、１９日にかけて低気圧は急速に発達し、北海道付近は冬型の気圧配置が強まる見込みです。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T11:01:44+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-17T18:04:56.148367+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "北海道地方気象解説情報（暴風雪・高波）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261217020144_0_VPCJ50_016000.xml",
+              "publishedAt": "2026-12-17T11:01:44+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T11:01:44+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "3e6721f935c748d3",
+      "slug": "2026-12-17-12-3e6721f9",
+      "publishedAt": "2026-12-17T11:34:06+09:00",
+      "updatedAt": "2026-12-17T18:04:56.148367+09:00",
+      "title": "AppleとMicron、米国製メモリで提携拡大 自社製5Gモデム向け、85億ドル規模",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T11:34:06+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-17T18:04:56.148367+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "AppleとMicron、米国製メモリで提携拡大 自社製5Gモデム向け、85億ドル規模",
+              "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004123",
+              "publishedAt": "2026-12-17T11:34:06+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T11:34:06+09:00",
+          "keyPoints": [
+            "AppleとMicron、米国製メモリで提携拡大 自社製5Gモデム向け、85億ドル規模"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "1372dc7b47197db4",
+      "slug": "2026-12-17-12-1372dc7b",
+      "publishedAt": "2026-12-17T11:30:00+09:00",
+      "updatedAt": "2026-12-17T18:04:56.148367+09:00",
+      "title": "北朝鮮キム・ジョンウン総書記 軍需工場を視察し生産拡大指示",
+      "dek": "北朝鮮のキム・ジョンウン（金正恩）総書記は、軍需工場を視察し、生産拡大を指示しました。",
+      "summary": "北朝鮮のキム・ジョンウン（金正恩）総書記は、軍需工場を視察し、生産拡大を指示しました。 韓国の専門家からは、研究や実験を終えた兵器が、実戦配備や輸出に向けて大量生産の段階に入ったことを意味するとの見…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "北朝鮮のキム・ジョンウン（金正恩）総書記は、軍需工場を視察し、生産拡大を指示しました。",
+        "韓国の専門家からは、研究や実験を終えた兵器が、実戦配備や輸出に向けて大量生産の段階に入ったことを意味するとの見…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "北朝鮮のキム・ジョンウン（金正恩）総書記は、軍需工場を視察し、生産拡大を指示しました。 韓国の専門家からは、研究や実験を終えた兵器が、実戦配備や輸出に向けて大量生産の段階に入ったことを意味するとの見…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "北朝鮮のキム・ジョンウン（金正恩）総書記は、軍需工場を視察し、生産拡大を指示しました。",
+            "韓国の専門家からは、研究や実験を終えた兵器が、実戦配備や輸出に向けて大量生産の段階に入ったことを意味するとの見…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T11:30:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-17T18:04:56.148367+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "北朝鮮キム・ジョンウン総書記 軍需工場を視察し生産拡大指示",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92863",
+              "publishedAt": "2026-12-17T11:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T11:30:00+09:00",
+          "keyPoints": [
+            "北朝鮮のキム・ジョンウン（金正恩）総書記は、軍需工場を視察し、生産拡大を指示しました。韓国の専門家からは、研究や実験を終えた兵器が、実戦配備や輸出に向けて大量生産の段階に入ったことを意味するとの見…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "a01b850b914f7539",
+      "slug": "2026-12-17-12-a01b850b",
+      "publishedAt": "2026-12-17T11:30:00+09:00",
+      "updatedAt": "2026-12-17T18:04:56.148367+09:00",
+      "title": "織田翔希、急転の巨人入り 「不可抗力」は球歴彩る1ページになるか",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T11:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-17T18:04:56.148367+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "織田翔希、急転の巨人入り 「不可抗力」は球歴彩る1ページになるか",
+              "url": "https://www.asahi.com/articles/ASVDC21GYVDCUTQP01LM.html",
+              "publishedAt": "2026-12-17T11:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T11:30:00+09:00",
+          "keyPoints": [
+            "織田翔希、急転の巨人入り 「不可抗力」は球歴彩る1ページになるか"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "9f86d0529263c965",
+      "slug": "2026-12-17-12-9f86d052",
+      "publishedAt": "2026-12-17T11:00:00+09:00",
+      "updatedAt": "2026-12-17T18:04:56.148367+09:00",
+      "title": "時を超えた愛情、映画「ラスト・ソング・フォー・ユー 邂逅の浜辺」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T11:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-17T18:04:56.148367+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "時を超えた愛情、映画「ラスト・ソング・フォー・ユー 邂逅の浜辺」",
+              "url": "https://www.asahi.com/articles/ASVDG7GN1VDGUHBI01GM.html",
+              "publishedAt": "2026-12-17T11:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T11:00:00+09:00",
+          "keyPoints": [
+            "時を超えた愛情、映画「ラスト・ソング・フォー・ユー 邂逅の浜辺」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "d924eb5809439484",
+      "slug": "2026-12-17-12-d924eb58",
+      "publishedAt": "2026-12-17T10:57:52+09:00",
+      "updatedAt": "2026-12-17T18:04:56.148367+09:00",
+      "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T10:57:52+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-17T18:04:56.148367+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+              "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110",
+              "publishedAt": "2026-12-17T10:57:52+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T10:57:52+09:00",
+          "keyPoints": [
+            "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "94bf06d6e781342d",
+      "slug": "2026-12-17-12-94bf06d6",
+      "publishedAt": "2026-12-17T10:53:00+09:00",
+      "updatedAt": "2026-12-17T18:04:56.148367+09:00",
+      "title": "トランプ大統領“習氏とAIや半導体など協議”ロイター通信",
+      "dek": "アメリカのトランプ大統領は、15日に行った中国の習近平国家主席との首脳会談でAIの安全対策を協議したと明らかにしたほか、最先端ではない半導体分野で協力する考えを示したとロイター通信が伝えました。",
+      "summary": "アメリカのトランプ大統領は、15日に行った中国の習近平国家主席との首脳会談でAIの安全対策を協議したと明らかにしたほか、最先端ではない半導体分野で協力する考えを示したとロイター通信が伝えました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカのトランプ大統領は、15日に行った中国の習近平国家主席との首脳会談でAIの安全対策を協議したと明らかにしたほか、最先端ではない半導体分野で協力する考えを示したとロイター通信が伝えました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカのトランプ大統領は、15日に行った中国の習近平国家主席との首脳会談でAIの安全対策を協議したと明らかにしたほか、最先端ではない半導体分野で協力する考えを示したとロイター通信が伝えました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカのトランプ大統領は、15日に行った中国の習近平国家主席との首脳会談でAIの安全対策を協議したと明らかにしたほか、最先端ではない半導体分野で協力する考えを示したとロイター通信が伝えました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T10:53:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-17T18:04:56.148367+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "トランプ大統領“習氏とAIや半導体など協議”ロイター通信",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92825",
+              "publishedAt": "2026-12-17T10:53:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T10:53:00+09:00",
+          "keyPoints": [
+            "アメリカのトランプ大統領は、15日に行った中国の習近平国家主席との首脳会談でAIの安全対策を協議したと明らかにしたほか、最先端ではない半導体分野で協力する考えを示したとロイター通信が伝えました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "2f744bfe682304fe",
+      "slug": "2026-12-17-12-2f744bfe",
+      "publishedAt": "2026-12-17T10:50:35+09:00",
+      "updatedAt": "2026-12-17T18:04:56.148367+09:00",
+      "title": "国連事務総長選 11回投票も決まらず 年明けに事務総長不在も",
+      "dek": "国連のグテーレス事務総長の任期満了が年末に迫るなか、後任の事務総長選びは安全保障理事会による11回目の投票でも選出には至りませんでした。",
+      "summary": "国連のグテーレス事務総長の任期満了が年末に迫るなか、後任の事務総長選びは安全保障理事会による11回目の投票でも選出には至りませんでした。 年明けに事務総長が不在となる事態も懸念されます。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "国連のグテーレス事務総長の任期満了が年末に迫るなか、後任の事務総長選びは安全保障理事会による11回目の投票でも選出には至りませんでした。",
+        "年明けに事務総長が不在となる事態も懸念されます。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "国連のグテーレス事務総長の任期満了が年末に迫るなか、後任の事務総長選びは安全保障理事会による11回目の投票でも選出には至りませんでした。 年明けに事務総長が不在となる事態も懸念されます。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "国連のグテーレス事務総長の任期満了が年末に迫るなか、後任の事務総長選びは安全保障理事会による11回目の投票でも選出には至りませんでした。",
+            "年明けに事務総長が不在となる事態も懸念されます。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-17T10:50:35+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-17T18:04:56.148367+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "国連事務総長選 11回投票も決まらず 年明けに事務総長不在も",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92822",
+              "publishedAt": "2026-12-17T10:50:35+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T10:50:35+09:00",
+          "keyPoints": [
+            "国連のグテーレス事務総長の任期満了が年末に迫るなか、後任の事務総長選びは安全保障理事会による11回目の投票でも選出には至りませんでした。年明けに事務総長が不在となる事態も懸念されます。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "8925cffe627c043e",
+      "slug": "2026-12-17-12-8925cffe",
+      "publishedAt": "2026-12-17T10:32:25+09:00",
+      "updatedAt": "2026-12-17T18:04:56.148367+09:00",
+      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T10:32:25+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-17T18:04:56.148367+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導",
+              "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102",
+              "publishedAt": "2026-12-17T10:32:25+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T10:32:25+09:00",
+          "keyPoints": [
+            "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "7c811fb8342c7804",
+      "slug": "2026-12-17-12-7c811fb8",
+      "publishedAt": "2026-12-17T07:00:00+09:00",
+      "updatedAt": "2026-12-17T18:04:56.148367+09:00",
+      "title": "税の偏在是正、「勝敗ライン」は 都庁内でささやかれる三つの条件",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-17T07:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-17T18:04:56.148367+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "税の偏在是正、「勝敗ライン」は 都庁内でささやかれる三つの条件",
+              "url": "https://www.asahi.com/articles/ASVDJ55WXVDJOXIE036M.html",
+              "publishedAt": "2026-12-17T07:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-17T07:00:00+09:00",
+          "keyPoints": [
+            "税の偏在是正、「勝敗ライン」は 都庁内でささやかれる三つの条件"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    }
+  ]
+}

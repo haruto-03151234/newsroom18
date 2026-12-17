@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-17T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-17-06",
+  "lastCompletedEnd": "2026-12-17T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-17-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -35196,7 +35196,95 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDJ2SX9VDJUTIL009M.html"
       ]
+    },
+    {
+      "editionId": "2026-12-17-12",
+      "title": "上川・留萌地方気象解説情報暴風雪",
+      "publishedAt": "2026-12-17T11:19:37+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261217021938_0_VPFJ50_012000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-12",
+      "title": "北海道地方気象解説情報暴風雪・高波",
+      "publishedAt": "2026-12-17T11:01:44+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261217020144_0_VPCJ50_016000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-12",
+      "title": "appleとmicron米国製メモリで提携拡大自社製5gモデム向け85億ドル規模",
+      "publishedAt": "2026-12-17T11:34:06+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/17/2000004123"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-12",
+      "title": "北朝鮮キム・ジョンウン総書記軍需工場を視察し生産拡大指示",
+      "publishedAt": "2026-12-17T11:30:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de92863"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-12",
+      "title": "織田翔希急転の巨人入り不可抗力は球歴彩る1ページになるか",
+      "publishedAt": "2026-12-17T11:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDC21GYVDCUTQP01LM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-12",
+      "title": "時を超えた愛情映画ラスト・ソング・フォー・ユー邂逅の浜辺",
+      "publishedAt": "2026-12-17T11:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDG7GN1VDGUHBI01GM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-12",
+      "title": "adobephotoshopとlightroomに生成ai機能を一括でオフにする設定を追加",
+      "publishedAt": "2026-12-17T10:57:52+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/17/2000004110"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-12",
+      "title": "トランプ大統領習氏とaiや半導体など協議ロイター通信",
+      "publishedAt": "2026-12-17T10:53:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de92825"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-12",
+      "title": "国連事務総長選11回投票も決まらず年明けに事務総長不在も",
+      "publishedAt": "2026-12-17T10:50:35+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de92822"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-12",
+      "title": "タイムズカー漏えいサポート終了フレームワークの脆弱性を4年放置診断中lowで後回し個情委が指導",
+      "publishedAt": "2026-12-17T10:32:25+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/17/2000004102"
+      ]
+    },
+    {
+      "editionId": "2026-12-17-12",
+      "title": "税の偏在是正勝敗ラインは都庁内でささやかれる三つの条件",
+      "publishedAt": "2026-12-17T07:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDJ55WXVDJOXIE036M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-17T10:38:46.954327+09:00"
+  "updatedAt": "2026-12-17T18:04:56.148367+09:00"
 }
