@@ -1,0 +1,839 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-18T18:00:14.729043+09:00",
+  "summary": "対象時間帯の4配信元のニュースを11本に整理しました。うち重要ニュースは2本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-18-12",
+    "date": "2026-12-18",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-18T06:00:00+09:00",
+    "to": "2026-12-18T12:00:00+09:00",
+    "start": "2026-12-18T06:00:00+09:00",
+    "end": "2026-12-18T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月18日 06:00〜12月18日 12:00"
+  },
+  "stats": {
+    "articleCount": 11,
+    "categoryCounts": {
+      "国内": 2,
+      "スポーツ": 1,
+      "海外": 4,
+      "社会": 1,
+      "テクノロジー": 2,
+      "エンタメ": 1
+    },
+    "sourceCount": 11,
+    "publisherCount": 4,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 3,
+      "jma": 2,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 10,
+      "feature": 1
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories"
+  ],
+  "articles": [
+    {
+      "id": "3a2a47e154e92a4b",
+      "slug": "2026-12-18-12-3a2a47e1",
+      "publishedAt": "2026-12-18T06:14:45+09:00",
+      "updatedAt": "2026-12-18T18:00:14.729043+09:00",
+      "title": "上川・留萌地方気象解説情報（暴風雪）",
+      "dek": "留萌地方では、１８日夜のはじめ頃から１９日夜遅くにかけて、猛ふぶきや吹きだまりによる交通障害に警戒してください。",
+      "summary": "留萌地方では、１８日夜のはじめ頃から１９日夜遅くにかけて、猛ふぶきや吹きだまりによる交通障害に警戒してください。 ［気象概況］ 日本の東と渡島半島付近の低気圧が急速に発達しながら一つにまとまり、１８日朝には千島近海へ進むでしょう。 その後、北海道付近は１９日にかけて冬型の気圧配置が強まる見込みです。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "［気象概況］ 日本の東と渡島半島付近の低気圧が急速に発達しながら一つにまとまり、１８日朝には千島近海へ進むでしょう。"
+      ],
+      "impactPoints": [
+        "留萌地方では、１８日夜のはじめ頃から１９日夜遅くにかけて、猛ふぶきや吹きだまりによる交通障害に警戒してください。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "その後、北海道付近は１９日にかけて冬型の気圧配置が強まる見込みです。"
+      ],
+      "body": [
+        "留萌地方では、１８日夜のはじめ頃から１９日夜遅くにかけて、猛ふぶきや吹きだまりによる交通障害に警戒してください。 ［気象概況］ 日本の東と渡島半島付近の低気圧が急速に発達しながら一つにまとまり、１８日朝には千島近海へ進むでしょう。 その後、北海道付近は１９日にかけて冬型の気圧配置が強まる見込みです。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "［気象概況］ 日本の東と渡島半島付近の低気圧が急速に発達しながら一つにまとまり、１８日朝には千島近海へ進むでしょう。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "留萌地方では、１８日夜のはじめ頃から１９日夜遅くにかけて、猛ふぶきや吹きだまりによる交通障害に警戒してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "その後、北海道付近は１９日にかけて冬型の気圧配置が強まる見込みです。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-18T06:14:45+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-18T18:00:14.729043+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "上川・留萌地方気象解説情報（暴風雪）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261217211446_0_VPFJ50_012000.xml",
+              "publishedAt": "2026-12-18T06:14:45+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-18T06:14:45+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "fc6059ce7831dca0",
+      "slug": "2026-12-18-12-fc6059ce",
+      "publishedAt": "2026-12-18T06:02:00+09:00",
+      "updatedAt": "2026-12-18T18:00:14.729043+09:00",
+      "title": "秋田県気象防災速報（竜巻注意）",
+      "dek": "12月18日 06:02更新。秋田県沿岸、内陸は、竜巻などの激しい突風が発生しやすい気象状況になっています。",
+      "summary": "秋田県沿岸、内陸は、竜巻などの激しい突風が発生しやすい気象状況になっています。空の様子に注意してください。雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "秋田県気象防災速報竜巻注意"
+      ],
+      "facts": [
+        "雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。",
+        "竜巻注意情報: 秋田県。",
+        "竜巻注意情報: 沿岸。",
+        "竜巻注意情報: 内陸。",
+        "竜巻注意情報: 秋田中央地域。",
+        "竜巻注意情報: 能代山本地域。",
+        "竜巻注意情報: 本荘由利地域。",
+        "竜巻注意情報: 北秋鹿角地域。",
+        "竜巻注意情報: 仙北平鹿地域。"
+      ],
+      "impactPoints": [
+        "秋田県沿岸、内陸は、竜巻などの激しい突風が発生しやすい気象状況になっています。",
+        "空の様子に注意してください。",
+        "落雷、ひょう、急な強い雨にも注意してください。"
+      ],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "秋田県沿岸、内陸は、竜巻などの激しい突風が発生しやすい気象状況になっています。空の様子に注意してください。雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。",
+        "落雷、ひょう、急な強い雨にも注意してください。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。",
+            "竜巻注意情報: 秋田県。",
+            "竜巻注意情報: 沿岸。",
+            "竜巻注意情報: 内陸。",
+            "竜巻注意情報: 秋田中央地域。",
+            "竜巻注意情報: 能代山本地域。",
+            "竜巻注意情報: 本荘由利地域。",
+            "竜巻注意情報: 北秋鹿角地域。",
+            "竜巻注意情報: 仙北平鹿地域。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "秋田県沿岸、内陸は、竜巻などの激しい突風が発生しやすい気象状況になっています。",
+            "空の様子に注意してください。",
+            "落雷、ひょう、急な強い雨にも注意してください。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-18T06:02:00+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-18T18:00:14.729043+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "秋田県気象防災速報（竜巻注意）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261217210259_0_VPHW50_050000.xml",
+              "publishedAt": "2026-12-18T06:02:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-18T06:02:00+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "52050dcda8e5507d",
+      "slug": "2026-12-18-12-52050dcd",
+      "publishedAt": "2026-12-18T11:28:07+09:00",
+      "updatedAt": "2026-12-18T18:00:14.729043+09:00",
+      "title": "横浜高・織田翔希、巨人入り表明 「松井監督のもとで野球がしたい」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-18T11:28:07+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-18T18:00:14.729043+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "横浜高・織田翔希、巨人入り表明 「松井監督のもとで野球がしたい」",
+              "url": "https://www.asahi.com/articles/ASVDL0Q56VDLUTQP01ZM.html",
+              "publishedAt": "2026-12-18T11:28:07+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-18T11:28:07+09:00",
+          "keyPoints": [
+            "横浜高・織田翔希、巨人入り表明 「松井監督のもとで野球がしたい」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "b198d316ed9ed87c",
+      "slug": "2026-12-18-12-b198d316",
+      "publishedAt": "2026-12-18T11:22:00+09:00",
+      "updatedAt": "2026-12-18T18:00:14.729043+09:00",
+      "title": "エヌビディア問題 米 商務長官「ベッセント財務長官らに責任」",
+      "dek": "アメリカの半導体大手、エヌビディアの先端半導体が中国にう回輸出されていた疑いなどをめぐって、ラトニック商務長官は、連邦議会の公聴会で、輸出規制に関する決定についてベッセント財務長官らの責任を主張し、欧…。",
+      "summary": "アメリカの半導体大手、エヌビディアの先端半導体が中国にう回輸出されていた疑いなどをめぐって、ラトニック商務長官は、連邦議会の公聴会で、輸出規制に関する決定についてベッセント財務長官らの責任を主張し、欧…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカの半導体大手、エヌビディアの先端半導体が中国にう回輸出されていた疑いなどをめぐって、ラトニック商務長官は、連邦議会の公聴会で、輸出規制に関する決定についてベッセント財務長官らの責任を主張し、欧…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカの半導体大手、エヌビディアの先端半導体が中国にう回輸出されていた疑いなどをめぐって、ラトニック商務長官は、連邦議会の公聴会で、輸出規制に関する決定についてベッセント財務長官らの責任を主張し、欧…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカの半導体大手、エヌビディアの先端半導体が中国にう回輸出されていた疑いなどをめぐって、ラトニック商務長官は、連邦議会の公聴会で、輸出規制に関する決定についてベッセント財務長官らの責任を主張し、欧…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-18T11:22:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-18T18:00:14.729043+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "エヌビディア問題 米 商務長官「ベッセント財務長官らに責任」",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261218de93504",
+              "publishedAt": "2026-12-18T11:22:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-18T11:22:00+09:00",
+          "keyPoints": [
+            "アメリカの半導体大手、エヌビディアの先端半導体が中国にう回輸出されていた疑いなどをめぐって、ラトニック商務長官は、連邦議会の公聴会で、輸出規制に関する決定についてベッセント財務長官らの責任を主張し、欧…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "b66d8ad6438d07e0",
+      "slug": "2026-12-18-12-b66d8ad6",
+      "publishedAt": "2026-12-18T11:00:00+09:00",
+      "updatedAt": "2026-12-18T18:00:14.729043+09:00",
+      "title": "禁じられたゲーム通貨・アイテム売買は違法？ 横浜で相次ぐ無罪判決",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-18T11:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-18T18:00:14.729043+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "禁じられたゲーム通貨・アイテム売買は違法？ 横浜で相次ぐ無罪判決",
+              "url": "https://www.asahi.com/articles/ASVDK3VS6VDKULOB003M.html",
+              "publishedAt": "2026-12-18T11:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-18T11:00:00+09:00",
+          "keyPoints": [
+            "禁じられたゲーム通貨・アイテム売買は違法？ 横浜で相次ぐ無罪判決"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "6d4b4d0660e7a62b",
+      "slug": "2026-12-18-12-6d4b4d06",
+      "publishedAt": "2026-12-18T11:00:00+09:00",
+      "updatedAt": "2026-12-18T18:00:14.729043+09:00",
+      "title": "英首相、貴族院廃止の方針表明 実現にはハードルも、王室は懸念示唆",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-18T11:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-18T18:00:14.729043+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "英首相、貴族院廃止の方針表明 実現にはハードルも、王室は懸念示唆",
+              "url": "https://www.asahi.com/articles/ASVDL0FN7VDLUHBI001M.html",
+              "publishedAt": "2026-12-18T11:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-18T11:00:00+09:00",
+          "keyPoints": [
+            "英首相、貴族院廃止の方針表明 実現にはハードルも、王室は懸念示唆"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "126b3e1a824e9a67",
+      "slug": "2026-12-18-12-126b3e1a",
+      "publishedAt": "2026-12-18T10:36:44+09:00",
+      "updatedAt": "2026-12-18T18:00:14.729043+09:00",
+      "title": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-18T10:36:44+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-18T18:00:14.729043+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
+              "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172",
+              "publishedAt": "2026-12-18T10:36:44+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-18T10:36:44+09:00",
+          "keyPoints": [
+            "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "97950bce41995d7e",
+      "slug": "2026-12-18-12-97950bce",
+      "publishedAt": "2026-12-18T10:36:00+09:00",
+      "updatedAt": "2026-12-18T18:00:14.729043+09:00",
+      "title": "日米の研究機関がAIを悪用したサイバー攻撃の対策強化を検証",
+      "dek": "AIを悪用したサイバー攻撃やAIそのものを狙った攻撃が国際的な課題となるなか、日米の研究機関が共同でセキュリティー対策の強化に向けた検証を始めました。",
+      "summary": "AIを悪用したサイバー攻撃やAIそのものを狙った攻撃が国際的な課題となるなか、日米の研究機関が共同でセキュリティー対策の強化に向けた検証を始めました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "AIを悪用したサイバー攻撃やAIそのものを狙った攻撃が国際的な課題となるなか、日米の研究機関が共同でセキュリティー対策の強化に向けた検証を始めました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "AIを悪用したサイバー攻撃やAIそのものを狙った攻撃が国際的な課題となるなか、日米の研究機関が共同でセキュリティー対策の強化に向けた検証を始めました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "AIを悪用したサイバー攻撃やAIそのものを狙った攻撃が国際的な課題となるなか、日米の研究機関が共同でセキュリティー対策の強化に向けた検証を始めました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-18T10:36:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-18T18:00:14.729043+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "日米の研究機関がAIを悪用したサイバー攻撃の対策強化を検証",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261218de93458",
+              "publishedAt": "2026-12-18T10:36:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-18T10:36:00+09:00",
+          "keyPoints": [
+            "AIを悪用したサイバー攻撃やAIそのものを狙った攻撃が国際的な課題となるなか、日米の研究機関が共同でセキュリティー対策の強化に向けた検証を始めました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "d38abe4a3d620aa6",
+      "slug": "2026-12-18-12-d38abe4a",
+      "publishedAt": "2026-12-18T10:28:11+09:00",
+      "updatedAt": "2026-12-18T18:00:14.729043+09:00",
+      "title": "エプスタイン文書めぐる法案 議会が再可決し大統領拒否権覆す",
+      "dek": "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料の追加公開を求める法案にトランプ大統領が拒否権を行使したことを受けて、アメリカ連邦議会は改めて採決を行い、圧倒的…。",
+      "summary": "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料の追加公開を求める法案にトランプ大統領が拒否権を行使したことを受けて、アメリカ連邦議会は改めて採決を行い、圧倒的…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料の追加公開を求める法案にトランプ大統領が拒否権を行使したことを受けて、アメリカ連邦議会は改めて採決を行い、圧倒的…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料の追加公開を求める法案にトランプ大統領が拒否権を行使したことを受けて、アメリカ連邦議会は改めて採決を行い、圧倒的…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料の追加公開を求める法案にトランプ大統領が拒否権を行使したことを受けて、アメリカ連邦議会は改めて採決を行い、圧倒的…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-18T10:28:11+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-18T18:00:14.729043+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "エプスタイン文書めぐる法案 議会が再可決し大統領拒否権覆す",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261218de93464",
+              "publishedAt": "2026-12-18T10:28:11+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-18T10:28:11+09:00",
+          "keyPoints": [
+            "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料の追加公開を求める法案にトランプ大統領が拒否権を行使したことを受けて、アメリカ連邦議会は改めて採決を行い、圧倒的…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "24e817b5a33649f0",
+      "slug": "2026-12-18-12-24e817b5",
+      "publishedAt": "2026-12-18T10:03:49+09:00",
+      "updatedAt": "2026-12-18T18:00:14.729043+09:00",
+      "title": "Gmail、「他社メアドを送信元に」機能廃止を撤回 ユーザーの声を受け存続へ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-18T10:03:49+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-18T18:00:14.729043+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Gmail、「他社メアドを送信元に」機能廃止を撤回 ユーザーの声を受け存続へ",
+              "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004171",
+              "publishedAt": "2026-12-18T10:03:49+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-18T10:03:49+09:00",
+          "keyPoints": [
+            "Gmail、「他社メアドを送信元に」機能廃止を撤回 ユーザーの声を受け存続へ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "c45f0a4b10d98396",
+      "slug": "2026-12-18-12-c45f0a4b",
+      "publishedAt": "2026-12-18T07:15:28+09:00",
+      "updatedAt": "2026-12-18T18:00:14.729043+09:00",
+      "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-18T07:15:28+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-18T18:00:14.729043+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも",
+              "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004169",
+              "publishedAt": "2026-12-18T07:15:28+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-18T07:15:28+09:00",
+          "keyPoints": [
+            "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    }
+  ]
+}

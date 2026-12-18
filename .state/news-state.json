@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-18T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-18-06",
+  "lastCompletedEnd": "2026-12-18T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-18-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -35540,7 +35540,95 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/17/2000004153"
       ]
+    },
+    {
+      "editionId": "2026-12-18-12",
+      "title": "上川・留萌地方気象解説情報暴風雪",
+      "publishedAt": "2026-12-18T06:14:45+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261217211446_0_VPFJ50_012000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-12",
+      "title": "秋田県気象防災速報竜巻注意",
+      "publishedAt": "2026-12-18T06:02:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261217210259_0_VPHW50_050000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-12",
+      "title": "横浜高・織田翔希巨人入り表明松井監督のもとで野球がしたい",
+      "publishedAt": "2026-12-18T11:28:07+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDL0Q56VDLUTQP01ZM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-12",
+      "title": "エヌビディア問題米商務長官ベッセント財務長官らに責任",
+      "publishedAt": "2026-12-18T11:22:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93504"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-12",
+      "title": "禁じられたゲーム通貨・アイテム売買は違法横浜で相次ぐ無罪判決",
+      "publishedAt": "2026-12-18T11:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDK3VS6VDKULOB003M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-12",
+      "title": "英首相貴族院廃止の方針表明実現にはハードルも王室は懸念示唆",
+      "publishedAt": "2026-12-18T11:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDL0FN7VDLUHBI001M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-12",
+      "title": "githubプルリクエストに画像・図・グラフなど添付できるpullrequestartifactsパブリックプレビュー公開",
+      "publishedAt": "2026-12-18T10:36:44+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/18/2000004172"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-12",
+      "title": "日米の研究機関がaiを悪用したサイバー攻撃の対策強化を検証",
+      "publishedAt": "2026-12-18T10:36:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93458"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-12",
+      "title": "エプスタイン文書めぐる法案議会が再可決し大統領拒否権覆す",
+      "publishedAt": "2026-12-18T10:28:11+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261218de93464"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-12",
+      "title": "gmail他社メアドを送信元に機能廃止を撤回ユーザーの声を受け存続へ",
+      "publishedAt": "2026-12-18T10:03:49+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/18/2000004171"
+      ]
+    },
+    {
+      "editionId": "2026-12-18-12",
+      "title": "コナミの通販サイト顧客情報23年分・最大224万件流出か配送情報やゲームのデジタルコードも",
+      "publishedAt": "2026-12-18T07:15:28+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/18/2000004169"
+      ]
     }
   ],
-  "updatedAt": "2026-12-18T08:58:32.921625+09:00"
+  "updatedAt": "2026-12-18T18:00:14.729043+09:00"
 }
