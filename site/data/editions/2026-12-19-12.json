@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-19T17:48:19.724437+09:00",
+  "summary": "対象時間帯の4配信元のニュースを9本に整理しました。うち重要ニュースは1本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-19-12",
+    "date": "2026-12-19",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-19T06:00:00+09:00",
+    "to": "2026-12-19T12:00:00+09:00",
+    "start": "2026-12-19T06:00:00+09:00",
+    "end": "2026-12-19T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月19日 06:00〜12月19日 12:00"
+  },
+  "stats": {
+    "articleCount": 9,
+    "categoryCounts": {
+      "国内": 1,
+      "スポーツ": 1,
+      "海外": 3,
+      "社会": 1,
+      "経済": 1,
+      "テクノロジー": 2
+    },
+    "sourceCount": 9,
+    "publisherCount": 4,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 2,
+      "jma": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 1,
+      "brief": 8
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories"
+  ],
+  "articles": [
+    {
+      "id": "f6c5e51cbfcfaeb7",
+      "slug": "2026-12-19-12-f6c5e51c",
+      "publishedAt": "2026-12-19T11:19:52+09:00",
+      "updatedAt": "2026-12-19T17:48:19.724437+09:00",
+      "title": "福井県嶺北で地震 M4.0 最大震度3",
+      "dek": "12月19日11時16分、福井県嶺北を震源とするマグニチュード4.0の地震があり、最大震度3を観測しました。津波の心配はありません。",
+      "summary": "12月19日11時16分、福井県嶺北を震源とするマグニチュード4.0の地震があり、最大震度3を観測しました。津波の心配はありません。福井県嶺北で震度3を観測しました。大野市で震度3を観測しました。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "earthquake:福井県嶺北:2026-12-19t11:16:00+09:00"
+      ],
+      "facts": [
+        "発生時刻は12月19日11時16分です。",
+        "震源は福井県嶺北です。",
+        "地震の規模はマグニチュード4.0です。",
+        "最大震度は3です。",
+        "19日11時16分ころ、地震がありました。"
+      ],
+      "impactPoints": [
+        "この地震による津波の心配はありません。",
+        "福井県嶺北で震度3を観測しました。",
+        "大野市で震度3を観測しました。"
+      ],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "12月19日11時16分、福井県嶺北を震源とするマグニチュード4.0の地震があり、最大震度3を観測しました。津波の心配はありません。福井県嶺北で震度3を観測しました。大野市で震度3を観測しました。",
+        "この地震による津波の心配はありません。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "発生時刻は12月19日11時16分です。",
+            "震源は福井県嶺北です。",
+            "地震の規模はマグニチュード4.0です。",
+            "最大震度は3です。",
+            "19日11時16分ころ、地震がありました。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "この地震による津波の心配はありません。",
+            "福井県嶺北で震度3を観測しました。",
+            "大野市で震度3を観測しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-19T11:19:52+09:00",
+          "text": "気象庁 防災情報（地震・津波・火山）の公開情報を確認",
+          "source": "気象庁 防災情報（地震・津波・火山）"
+        },
+        {
+          "at": "2026-12-19T17:48:19.724437+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（地震・津波・火山）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "福井県嶺北で地震 M4.0 最大震度3",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261219021953_0_VXSE53_010000.xml",
+              "publishedAt": "2026-12-19T11:19:52+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-19T11:19:52+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（地震・津波・火山）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "464c827608d6b2c0",
+      "slug": "2026-12-19-12-464c8276",
+      "publishedAt": "2026-12-19T11:58:00+09:00",
+      "updatedAt": "2026-12-19T17:48:19.724437+09:00",
+      "title": "陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か",
+      "dek": "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員の状況を、運び込まれた長野県の松本駐屯地の救護などを担当する隊員が確認していたことが捜査関係者への取材で…。",
+      "summary": "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員の状況を、運び込まれた長野県の松本駐屯地の救護などを担当する隊員が確認していたことが捜査関係者への取材で…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員の状況を、運び込まれた長野県の松本駐屯地の救護などを担当する隊員が確認していたことが捜査関係者への取材で…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員の状況を、運び込まれた長野県の松本駐屯地の救護などを担当する隊員が確認していたことが捜査関係者への取材で…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員の状況を、運び込まれた長野県の松本駐屯地の救護などを担当する隊員が確認していたことが捜査関係者への取材で…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-19T11:58:00+09:00",
+          "text": "NHK ONE 主要ニュースの公開情報を確認",
+          "source": "NHK ONE 主要ニュース"
+        },
+        {
+          "at": "2026-12-19T17:48:19.724437+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 主要ニュース",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94213",
+              "publishedAt": "2026-12-19T11:58:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-19T11:58:00+09:00",
+          "keyPoints": [
+            "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員の状況を、運び込まれた長野県の松本駐屯地の救護などを担当する隊員が確認していたことが捜査関係者への取材で…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "2e6cf01439c27a21",
+      "slug": "2026-12-19-12-2e6cf014",
+      "publishedAt": "2026-12-19T11:26:38+09:00",
+      "updatedAt": "2026-12-19T17:48:19.724437+09:00",
+      "title": "国連レバノン軍が段階的撤収へ 安保理可決、年末で任期終了",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-19T11:26:38+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-19T17:48:19.724437+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "国連レバノン軍が段階的撤収へ 安保理可決、年末で任期終了",
+              "url": "https://www.asahi.com/articles/ASVDM0HZ1VDMUHBI012M.html",
+              "publishedAt": "2026-12-19T11:26:38+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-19T11:26:38+09:00",
+          "keyPoints": [
+            "国連レバノン軍が段階的撤収へ 安保理可決、年末で任期終了"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "3f5684dfdeb8090b",
+      "slug": "2026-12-19-12-3f5684df",
+      "publishedAt": "2026-12-19T11:01:49+09:00",
+      "updatedAt": "2026-12-19T17:48:19.724437+09:00",
+      "title": "福島の除染土、秋田市で再生利用 花壇に約1立方メートルを投入",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-19T11:01:49+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-19T17:48:19.724437+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "福島の除染土、秋田市で再生利用 花壇に約1立方メートルを投入",
+              "url": "https://www.asahi.com/articles/ASVDM0GWCVDMUBUB001M.html",
+              "publishedAt": "2026-12-19T11:01:49+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-19T11:01:49+09:00",
+          "keyPoints": [
+            "福島の除染土、秋田市で再生利用 花壇に約1立方メートルを投入"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "2ad068a914047a0b",
+      "slug": "2026-12-19-12-2ad068a9",
+      "publishedAt": "2026-12-19T11:00:00+09:00",
+      "updatedAt": "2026-12-19T17:48:19.724437+09:00",
+      "title": "早くも種まき、コメの生産現場に広がる新たな技術 担い手不足背景に",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-19T11:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-19T17:48:19.724437+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "早くも種まき、コメの生産現場に広がる新たな技術 担い手不足背景に",
+              "url": "https://www.asahi.com/articles/ASVDJ3175VDJUOHB00BM.html",
+              "publishedAt": "2026-12-19T11:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-19T11:00:00+09:00",
+          "keyPoints": [
+            "早くも種まき、コメの生産現場に広がる新たな技術 担い手不足背景に"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "123264a8b328f3d9",
+      "slug": "2026-12-19-12-123264a8",
+      "publishedAt": "2026-12-19T10:24:10+09:00",
+      "updatedAt": "2026-12-19T17:48:19.724437+09:00",
+      "title": "トランプ大統領 キム総書記と来年中の米朝首脳会談に期待",
+      "dek": "アメリカのトランプ大統領は北朝鮮のキム・ジョンウン（金正恩）総書記について「とても良好な関係を築いている」としたうえで、来年中に米朝首脳会談を行うことに期待を示しました。",
+      "summary": "アメリカのトランプ大統領は北朝鮮のキム・ジョンウン（金正恩）総書記について「とても良好な関係を築いている」としたうえで、来年中に米朝首脳会談を行うことに期待を示しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカのトランプ大統領は北朝鮮のキム・ジョンウン（金正恩）総書記について「とても良好な関係を築いている」としたうえで、来年中に米朝首脳会談を行うことに期待を示しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカのトランプ大統領は北朝鮮のキム・ジョンウン（金正恩）総書記について「とても良好な関係を築いている」としたうえで、来年中に米朝首脳会談を行うことに期待を示しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカのトランプ大統領は北朝鮮のキム・ジョンウン（金正恩）総書記について「とても良好な関係を築いている」としたうえで、来年中に米朝首脳会談を行うことに期待を示しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-19T10:24:10+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-19T17:48:19.724437+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "トランプ大統領 キム総書記と来年中の米朝首脳会談に期待",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94165",
+              "publishedAt": "2026-12-19T10:24:10+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-19T10:24:10+09:00",
+          "keyPoints": [
+            "アメリカのトランプ大統領は北朝鮮のキム・ジョンウン（金正恩）総書記について「とても良好な関係を築いている」としたうえで、来年中に米朝首脳会談を行うことに期待を示しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "bfce42477525d0b9",
+      "slug": "2026-12-19-12-bfce4247",
+      "publishedAt": "2026-12-19T10:09:00+09:00",
+      "updatedAt": "2026-12-19T17:48:19.724437+09:00",
+      "title": "国連安保理 暫定的な事務総長を選出する方針を決定",
+      "dek": "国連の安全保障理事会は18日、グテーレス事務総長が任期満了となる2026年末までに後任を選出することを断念し、2027年1月1日から2か月間の任期をめどとする暫定的な事務総長を選出する方針を決めました…。",
+      "summary": "国連の安全保障理事会は18日、グテーレス事務総長が任期満了となる2026年末までに後任を選出することを断念し、2027年1月1日から2か月間の任期をめどとする暫定的な事務総長を選出する方針を決めました…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "国連の安全保障理事会は18日、グテーレス事務総長が任期満了となる2026年末までに後任を選出することを断念し、2027年1月1日から2か月間の任期をめどとする暫定的な事務総長を選出する方針を決めました…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "国連の安全保障理事会は18日、グテーレス事務総長が任期満了となる2026年末までに後任を選出することを断念し、2027年1月1日から2か月間の任期をめどとする暫定的な事務総長を選出する方針を決めました…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "国連の安全保障理事会は18日、グテーレス事務総長が任期満了となる2026年末までに後任を選出することを断念し、2027年1月1日から2か月間の任期をめどとする暫定的な事務総長を選出する方針を決めました…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-19T10:09:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-19T17:48:19.724437+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "国連安保理 暫定的な事務総長を選出する方針を決定",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94179",
+              "publishedAt": "2026-12-19T10:09:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-19T10:09:00+09:00",
+          "keyPoints": [
+            "国連の安全保障理事会は18日、グテーレス事務総長が任期満了となる2026年末までに後任を選出することを断念し、2027年1月1日から2か月間の任期をめどとする暫定的な事務総長を選出する方針を決めました…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "3f36a634c82d88eb",
+      "slug": "2026-12-19-12-3f36a634",
+      "publishedAt": "2026-12-19T10:00:00+09:00",
+      "updatedAt": "2026-12-19T17:48:19.724437+09:00",
+      "title": "5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた ファインダー付きで何が変わった？",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-19T10:00:00+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-19T17:48:19.724437+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた ファインダー付きで何が変わった？",
+              "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004163",
+              "publishedAt": "2026-12-19T10:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-19T10:00:00+09:00",
+          "keyPoints": [
+            "5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた ファインダー付きで何が変わった？"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "36462bc113f7beba",
+      "slug": "2026-12-19-12-36462bc1",
+      "publishedAt": "2026-12-19T07:33:36+09:00",
+      "updatedAt": "2026-12-19T17:48:19.724437+09:00",
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-19T07:33:36+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-19T17:48:19.724437+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+              "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199",
+              "publishedAt": "2026-12-19T07:33:36+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-19T07:33:36+09:00",
+          "keyPoints": [
+            "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    }
+  ]
+}

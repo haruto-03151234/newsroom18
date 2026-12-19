@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-19T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-19-06",
+  "lastCompletedEnd": "2026-12-19T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-19-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -35893,7 +35893,79 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/18/2000004197"
       ]
+    },
+    {
+      "editionId": "2026-12-19-12",
+      "title": "福井県嶺北で地震m40最大震度3",
+      "publishedAt": "2026-12-19T11:19:52+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261219021953_0_VXSE53_010000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-12",
+      "title": "陸自隊員死亡長野の松本駐屯地で衛生担当の隊員が容体確認か",
+      "publishedAt": "2026-12-19T11:58:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94213"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-12",
+      "title": "国連レバノン軍が段階的撤収へ安保理可決年末で任期終了",
+      "publishedAt": "2026-12-19T11:26:38+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDM0HZ1VDMUHBI012M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-12",
+      "title": "福島の除染土秋田市で再生利用花壇に約1立方メートルを投入",
+      "publishedAt": "2026-12-19T11:01:49+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDM0GWCVDMUBUB001M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-12",
+      "title": "早くも種まきコメの生産現場に広がる新たな技術担い手不足背景に",
+      "publishedAt": "2026-12-19T11:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDJ3175VDJUOHB00BM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-12",
+      "title": "トランプ大統領キム総書記と来年中の米朝首脳会談に期待",
+      "publishedAt": "2026-12-19T10:24:10+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94165"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-12",
+      "title": "国連安保理暫定的な事務総長を選出する方針を決定",
+      "publishedAt": "2026-12-19T10:09:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94179"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-12",
+      "title": "5年ぶり復活のomsystempenを雨の街で使ってみたファインダー付きで何が変わった",
+      "publishedAt": "2026-12-19T10:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/19/2000004163"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-12",
+      "title": "googlegeminihelium発表高速・低コストで複雑なタスクを処理無料ユーザーにも提供",
+      "publishedAt": "2026-12-19T07:33:36+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/19/2000004199"
+      ]
     }
   ],
-  "updatedAt": "2026-12-19T08:58:00.844870+09:00"
+  "updatedAt": "2026-12-19T17:48:19.724437+09:00"
 }
