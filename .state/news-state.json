@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-19T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-19-12",
+  "lastCompletedEnd": "2026-12-19T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-19-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -35965,7 +35965,105 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/19/2000004199"
       ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "上川・留萌地方気象解説情報暴風雪・高波",
+      "publishedAt": "2026-12-19T16:27:19+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261219072720_0_VPFJ50_012000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "北海道地方気象解説情報暴風雪・高波",
+      "publishedAt": "2026-12-19T16:00:44+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261219070045_0_VPCJ50_016000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "沖縄地方気象解説情報大雨・落雷・突風",
+      "publishedAt": "2026-12-19T15:39:22+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261219063923_0_VPFJ50_473000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261219071120_0_VPFJ50_471000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261219071416_0_VPCJ50_471000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "日大アメフト部の後継組織来季の最上位リーグ昇格決める",
+      "publishedAt": "2026-12-19T17:53:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94340"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "貿易赤字に不満在韓米軍の撤退示唆トランプ氏米朝対話なお意欲",
+      "publishedAt": "2026-12-19T17:45:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDM2QQ5VDMUHBI018M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "サッカーj1長崎元日本代表キャプテン吉田麻也選手が加入",
+      "publishedAt": "2026-12-19T17:08:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94305"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "ノジマモバイル会員のメアドなど最大1848万件漏えい社内のデータ分析用システムに不正アクセス",
+      "publishedAt": "2026-12-19T17:02:16+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/19/2000004205"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "ドンキの電子マネーmajicaに不正アクセス顧客情報約75万件漏えいクレカ番号や銀行口座番号パスポート番号も",
+      "publishedAt": "2026-12-19T16:41:45+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/19/2000004204"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "えきねっとに不正アクセスjreid1万3336人分漏えいロッカー予約サイトからも1694人分",
+      "publishedAt": "2026-12-19T15:58:06+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/19/2000004203"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "福島の除染土秋田市の国の出先機関で再生利用の工事",
+      "publishedAt": "2026-12-19T15:16:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94281"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "ファミマのプリントアプリに不正アクセス印刷情報36万件漏洩か",
+      "publishedAt": "2026-12-19T14:15:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDM1GDYVDMULFA003M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-19-18",
+      "title": "お父さんは帰ってこない王将社長射殺事件13年遺族らが追悼",
+      "publishedAt": "2026-12-19T13:12:53+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDM167ZVDMPLZB00CM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-19T17:48:19.724437+09:00"
+  "updatedAt": "2026-12-19T23:51:48.862326+09:00"
 }
