@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-20T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-20-12",
+  "lastCompletedEnd": "2026-12-20T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-20-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -36261,7 +36261,75 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/20/2000004209"
       ]
+    },
+    {
+      "editionId": "2026-12-20-18",
+      "title": "九州北部地方山口県を含む気象解説情報落雷・突風",
+      "publishedAt": "2026-12-20T15:45:37+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261220064537_0_VPCJ50_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261220065728_0_VPFJ50_410000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261220065934_0_VPFJ50_350000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261220070114_0_VPFJ50_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261220070917_0_VPFJ50_472000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-20-18",
+      "title": "サッカー元日本代表今野泰幸選手が今季限りで現役引退へ",
+      "publishedAt": "2026-12-20T16:56:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94605"
+      ]
+    },
+    {
+      "editionId": "2026-12-20-18",
+      "title": "廊下で生徒のスカート内を盗撮未遂の疑い兵庫県立高校の教諭を逮捕",
+      "publishedAt": "2026-12-20T16:50:43+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDN2CWWVDNPIHB00JM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-20-18",
+      "title": "関西経済界の代表団が2年ぶり訪中日中関係改善の糸口探れるか",
+      "publishedAt": "2026-12-20T16:45:57+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94532"
+      ]
+    },
+    {
+      "editionId": "2026-12-20-18",
+      "title": "風俗店でパソコンを盗み店員を蹴った疑い米海兵隊員逮捕広島県警",
+      "publishedAt": "2026-12-20T16:34:50+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDN2F48VDNOXIE00KM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-20-18",
+      "title": "nba八村塁ナゲッツ移籍後初出場で9得点チームは敗れる",
+      "publishedAt": "2026-12-20T16:29:51+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94581"
+      ]
+    },
+    {
+      "editionId": "2026-12-20-18",
+      "title": "2026年の科学環境ニュース2年連続ノーベル賞熊本地震ai",
+      "publishedAt": "2026-12-20T13:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDK254MVDKUTFL019M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-20-18",
+      "title": "evは維持費が安いは本当かテスラモデル35年の実績とプリウスの試算で検証",
+      "publishedAt": "2026-12-20T13:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/20/2000004211"
+      ]
     }
   ],
-  "updatedAt": "2026-12-20T17:54:32.355278+09:00"
+  "updatedAt": "2026-12-21T00:01:25.662404+09:00"
 }
