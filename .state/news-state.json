@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-20T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-20-18",
+  "lastCompletedEnd": "2026-12-21T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-21-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -36329,7 +36329,98 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/20/2000004211"
       ]
+    },
+    {
+      "editionId": "2026-12-21-06",
+      "title": "長崎県気象解説情報落雷・突風",
+      "publishedAt": "2026-12-21T05:00:14+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261220200015_0_VPFJ50_420000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261220200235_0_VPFJ50_350000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261220200238_0_VPFJ50_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261220200521_0_VPFJ50_410000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-06",
+      "title": "九州北部地方山口県を含む気象解説情報落雷・突風",
+      "publishedAt": "2026-12-21T04:58:23+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261220195824_0_VPCJ50_400000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-06",
+      "title": "読む政治消費減税浮揚効果は薄く人事に厳しい声も毎日新聞世論調査",
+      "publishedAt": "2026-12-21T05:54:19+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261220/k00/00m/010/275000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-06",
+      "title": "南米とのepa交渉実質的な協議に入れない状況続く",
+      "publishedAt": "2026-12-21T05:43:25+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94754"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-06",
+      "title": "福岡県議会百条委員会きょう藏内前議長の証人尋問",
+      "publishedAt": "2026-12-21T05:28:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94722"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-06",
+      "title": "最期まで私らしく知っておきたい在宅の医療とケア介護報酬改定の議論大詰め93万筆の署名が訴える危機的状況",
+      "publishedAt": "2026-12-21T05:00:24+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261220/k00/00m/100/154000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-06",
+      "title": "立命大が甲子園ボウル3連覇スペシャルプレー駆使し関学大を破る",
+      "publishedAt": "2026-12-21T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDN4CLYVDNUTQP007M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-06",
+      "title": "陸自隊員死亡私的な訓練夜間含め断続的に暴行か経緯捜査",
+      "publishedAt": "2026-12-21T04:54:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94756"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-06",
+      "title": "影山貴彦のテレビ燦豊臣兄弟lost10に出演主役でなくても輝く小栗旬",
+      "publishedAt": "2026-12-21T02:00:50+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261221/ddm/018/200/041000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-06",
+      "title": "m1優勝の豪快キャプテンが会見6位だった昨年から変わったこと",
+      "publishedAt": "2026-12-21T00:55:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDN5405VDNUCVL01QM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-06",
+      "title": "福島・双葉町の2地区新制度で避難解除15年経ても帰りたい理由",
+      "publishedAt": "2026-12-21T00:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDL3K00VDLUGTB00SM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-21T00:01:25.662404+09:00"
+  "updatedAt": "2026-12-21T08:59:15.675376+09:00"
 }
