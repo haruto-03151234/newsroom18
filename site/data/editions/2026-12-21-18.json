@@ -1,0 +1,1139 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-22T03:35:59.231058+09:00",
+  "summary": "対象時間帯の7配信元のニュースを14本に整理しました。うち重要ニュースは4本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-21-18",
+    "date": "2026-12-21",
+    "slot": "18:00",
+    "label": "夕方6時版"
+  },
+  "coverage": {
+    "from": "2026-12-21T12:00:00+09:00",
+    "to": "2026-12-21T18:00:00+09:00",
+    "start": "2026-12-21T12:00:00+09:00",
+    "end": "2026-12-21T18:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月21日 12:00〜12月21日 18:00"
+  },
+  "stats": {
+    "articleCount": 14,
+    "categoryCounts": {
+      "国内": 3,
+      "経済": 1,
+      "スポーツ": 1,
+      "社会": 1,
+      "テクノロジー": 2,
+      "エンタメ": 2,
+      "科学": 1,
+      "海外": 3
+    },
+    "sourceCount": 18,
+    "publisherCount": 7,
+    "publisherCounts": {
+      "asahi": 3,
+      "gov-online": 1,
+      "itmedia": 3,
+      "jma": 2,
+      "maff": 1,
+      "mainichi": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 3,
+      "brief": 11
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories"
+  ],
+  "articles": [
+    {
+      "id": "a5b94fbea4a1cab2",
+      "slug": "2026-12-21-18-a5b94fbe",
+      "publishedAt": "2026-12-21T16:05:24+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "九州北部地方（山口県を含む）気象解説情報（落雷・突風）",
+      "dek": "12月21日 16:05〜12月21日 16:24更新。九州北部地方では、21日夕方にかけて落雷や竜巻などの激しい突風に注意してください。",
+      "summary": "九州北部地方では、21日夕方にかけて落雷や竜巻などの激しい突風に注意してください。[気象概況] 21日は、九州北部地方の上空約5500メートルには、氷点下27度以下の寒気が流れ込み、引き続き大気の状態が非常に不安定となる見込みです。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "九州北部地方山口県を含む気象解説情報落雷突風"
+      ],
+      "facts": [
+        "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど、安全確保に努めてください。",
+        "[補足事項] これで情報を終了します。"
+      ],
+      "impactPoints": [
+        "九州北部地方では、21日夕方にかけて落雷や竜巻などの激しい突風に注意してください。",
+        "[防災事項] 落雷や竜巻などの激しい突風に注意してください。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "[気象概況] 21日は、九州北部地方の上空約5500メートルには、氷点下27度以下の寒気が流れ込み、引き続き大気の状態が非常に不安定となる見込みです。",
+        "このため、九州北部地方では、21日夕方にかけて、局地的に積乱雲が発達し、落雷や竜巻などの激しい突風が発生するおそれがあります。",
+        "山口県では、落雷や竜巻などの激しい突風のおそれはなくなりました。",
+        "[気象概況] 山口県では、落雷や竜巻などの激しい突風のおそれはなくなりました。",
+        "福岡県では、落雷や竜巻などの激しい突風のおそれはなくなりました。",
+        "[気象概況] 福岡県では、落雷や竜巻などの激しい突風のおそれはなくなりました。"
+      ],
+      "body": [
+        "九州北部地方では、21日夕方にかけて落雷や竜巻などの激しい突風に注意してください。[気象概況] 21日は、九州北部地方の上空約5500メートルには、氷点下27度以下の寒気が流れ込み、引き続き大気の状態が非常に不安定となる見込みです。",
+        "[防災事項] 落雷や竜巻などの激しい突風に注意してください。",
+        "このため、九州北部地方では、21日夕方にかけて、局地的に積乱雲が発達し、落雷や竜巻などの激しい突風が発生するおそれがあります。",
+        "山口県では、落雷や竜巻などの激しい突風のおそれはなくなりました。",
+        "福岡県では、落雷や竜巻などの激しい突風のおそれはなくなりました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど、安全確保に努めてください。",
+            "[補足事項] これで情報を終了します。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "九州北部地方では、21日夕方にかけて落雷や竜巻などの激しい突風に注意してください。",
+            "[防災事項] 落雷や竜巻などの激しい突風に注意してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "[気象概況] 21日は、九州北部地方の上空約5500メートルには、氷点下27度以下の寒気が流れ込み、引き続き大気の状態が非常に不安定となる見込みです。",
+            "このため、九州北部地方では、21日夕方にかけて、局地的に積乱雲が発達し、落雷や竜巻などの激しい突風が発生するおそれがあります。",
+            "山口県では、落雷や竜巻などの激しい突風のおそれはなくなりました。",
+            "[気象概況] 山口県では、落雷や竜巻などの激しい突風のおそれはなくなりました。",
+            "福岡県では、落雷や竜巻などの激しい突風のおそれはなくなりました。",
+            "[気象概況] 福岡県では、落雷や竜巻などの激しい突風のおそれはなくなりました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-21T16:24:12+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "九州北部地方（山口県を含む）気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261221070525_0_VPCJ50_400000.xml",
+              "publishedAt": "2026-12-21T16:05:24+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "長崎県気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261221072141_0_VPFJ50_420000.xml",
+              "publishedAt": "2026-12-21T16:21:40+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "福岡県気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261221072249_0_VPFJ50_400000.xml",
+              "publishedAt": "2026-12-21T16:22:48+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "山口県気象解説情報（落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261221072412_0_VPFJ50_350000.xml",
+              "publishedAt": "2026-12-21T16:24:12+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T16:24:12+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 4,
+      "freshSourceCount": 4,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "53d3992cbbd1575c",
+      "slug": "2026-12-21-18-53d3992c",
+      "publishedAt": "2026-12-21T16:00:24+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "火山名 桜島 火山の状況に関する解説情報",
+      "dek": "＜火口周辺警報（噴火警戒レベル３、入山規制）が継続＞ １２月１８日から２１日１５時までの桜島の活動状況をお知らせします。",
+      "summary": "＜火口周辺警報（噴火警戒レベル３、入山規制）が継続＞ １２月１８日から２１日１５時までの桜島の活動状況をお知らせします。 南岳山頂火口及び昭和火口から１ｋｍを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。 レベル３（入山規制）: 桜島。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [
+        "＜火口周辺警報（噴火警戒レベル３、入山規制）が継続＞ １２月１８日から２１日１５時までの桜島の活動状況をお知らせします。",
+        "レベル３（入山規制）: 桜島。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "南岳山頂火口及び昭和火口から１ｋｍを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。"
+      ],
+      "body": [
+        "＜火口周辺警報（噴火警戒レベル３、入山規制）が継続＞ １２月１８日から２１日１５時までの桜島の活動状況をお知らせします。 南岳山頂火口及び昭和火口から１ｋｍを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。 レベル３（入山規制）: 桜島。"
+      ],
+      "sections": [
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "＜火口周辺警報（噴火警戒レベル３、入山規制）が継続＞ １２月１８日から２１日１５時までの桜島の活動状況をお知らせします。",
+            "レベル３（入山規制）: 桜島。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "南岳山頂火口及び昭和火口から１ｋｍを超えて飛散する大きな噴石や小規模な火砕流を伴う噴火が発生するおそれがあります。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-21T16:00:24+09:00",
+          "text": "気象庁 防災情報（地震・津波・火山）の公開情報を確認",
+          "source": "気象庁 防災情報（地震・津波・火山）"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（地震・津波・火山）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "火山名 桜島 火山の状況に関する解説情報",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261221070024_0_VFVO51_400000.xml",
+              "publishedAt": "2026-12-21T16:00:24+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T16:00:24+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（地震・津波・火山）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "75ed6087fc10d55f",
+      "slug": "2026-12-21-18-75ed6087",
+      "publishedAt": "2026-12-21T14:17:00+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "農林水産省は「食を通じて、企業と農山漁村をつなぐ新たな可能性。 」情報発信会を開催します！",
+      "dek": "12月21日 14:17更新。プレスリリース 〇令和9年1月22日(金曜日)、食に関する情報発信会を開催!",
+      "summary": "プレスリリース 〇令和9年1月22日(金曜日)、食に関する情報発信会を開催!〇本日から参加申込の受付開始!農山漁村では、人口減少や高齢化が進み、農業生産基盤の脆弱化や地域コミュニティの維持が懸念されています。こうした中、農林水産省では、「農山漁村」経済・生活環境創生プラットフォームを通じて、民間企業等の多様な主体との連携による官民共創を推進しています。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "農林水産省は食を通じて企業と農山漁村をつなぐ新たな可能性情報発信会を開催します"
+      ],
+      "facts": [
+        "プレスリリース 〇令和9年1月22日(金曜日)、食に関する情報発信会を開催!",
+        "〇本日から参加申込の受付開始!",
+        "農山漁村では、人口減少や高齢化が進み、農業生産基盤の脆弱化や地域コミュニティの維持が懸念されています。",
+        "こうした中、農林水産省では、「農山漁村」経済・生活環境創生プラットフォームを通じて、民間企業等の多様な主体との連携による官民共創を推進しています。",
+        "また、食育の分野では、「官民連携食育プラットフォーム」を通じて、民間企業等と連携し、大人の食や農への理解促進や行動変容につながる取組を推進しています。",
+        "食育、とりわけ農林漁業体験は、企業や個人が農山漁村への理解を深め、地域と関わる入口の一つです。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "また、企業にとっても、人材育成や既存事業との連携など、多様な価値につながる可能性があります。",
+        "本情報発信会では、農林漁業体験を通じた食育の意義や企業にとっての価値・可能性を紹介するとともに、企業の実践事例やパネルディスカッションを通じて、人材育成や新たなビジネス創出、企業と農山漁村との持続的な連携につなげる可能性や新たな関わり方を考えます。"
+      ],
+      "body": [
+        "プレスリリース 〇令和9年1月22日(金曜日)、食に関する情報発信会を開催!〇本日から参加申込の受付開始!農山漁村では、人口減少や高齢化が進み、農業生産基盤の脆弱化や地域コミュニティの維持が懸念されています。こうした中、農林水産省では、「農山漁村」経済・生活環境創生プラットフォームを通じて、民間企業等の多様な主体との連携による官民共創を推進しています。",
+        "また、企業にとっても、人材育成や既存事業との連携など、多様な価値につながる可能性があります。",
+        "本情報発信会では、農林漁業体験を通じた食育の意義や企業にとっての価値・可能性を紹介するとともに、企業の実践事例やパネルディスカッションを通じて、人材育成や新たなビジネス創出、企業と農山漁村との持続的な連携につなげる可能性や新たな関わり方を考えます。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プレスリリース 〇令和9年1月22日(金曜日)、食に関する情報発信会を開催!",
+            "〇本日から参加申込の受付開始!",
+            "農山漁村では、人口減少や高齢化が進み、農業生産基盤の脆弱化や地域コミュニティの維持が懸念されています。",
+            "こうした中、農林水産省では、「農山漁村」経済・生活環境創生プラットフォームを通じて、民間企業等の多様な主体との連携による官民共創を推進しています。",
+            "また、食育の分野では、「官民連携食育プラットフォーム」を通じて、民間企業等と連携し、大人の食や農への理解促進や行動変容につながる取組を推進しています。",
+            "食育、とりわけ農林漁業体験は、企業や個人が農山漁村への理解を深め、地域と関わる入口の一つです。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "また、企業にとっても、人材育成や既存事業との連携など、多様な価値につながる可能性があります。",
+            "本情報発信会では、農林漁業体験を通じた食育の意義や企業にとっての価値・可能性を紹介するとともに、企業の実践事例やパネルディスカッションを通じて、人材育成や新たなビジネス創出、企業と農山漁村との持続的な連携につなげる可能性や新たな関わり方を考えます。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-21T14:17:00+09:00",
+          "text": "農林水産省 報道発表資料の公開情報を確認",
+          "source": "農林水産省 報道発表資料"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "農林水産省 報道発表資料",
+          "publisherId": "maff",
+          "links": [
+            {
+              "title": "農林水産省は「食を通じて、企業と農山漁村をつなぐ新たな可能性。」情報発信会を開催します！",
+              "url": "https://www.maff.go.jp/j/press/syouan/hyoji/261221.html",
+              "publishedAt": "2026-12-21T14:17:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T14:17:00+09:00",
+          "keyPoints": [
+            "農林水産省 報道発表資料の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "07fdbc3d37dd2fed",
+      "slug": "2026-12-21-18-07fdbc3d",
+      "publishedAt": "2026-12-21T11:00:00+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "もしものときの新常識! あなたの命を守るマイナ救急",
+      "dek": "12月21日 11:00更新。家族が突然、救急車で運ばれることになったら、持病や飲んでいる薬、これまでの手術歴などを、すぐに伝えられるでしょうか?",
+      "summary": "家族が突然、救急車で運ばれることになったら、持病や飲んでいる薬、これまでの手術歴などを、すぐに伝えられるでしょうか?そんなときに役立つのが「マイナ救急」です。マイナ救急は、救急隊員がマイナ保険証を使って、本人の受診歴や手術歴、処方された薬などを確認し、搬送先の病院の決定や救急車の中での適切な処置などに役立てます。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "もしものときの新常識あなたの命を守るマイナ救急"
+      ],
+      "facts": [
+        "そんなときに役立つのが「マイナ救急」です。",
+        "マイナ救急は、救急隊員がマイナ保険証を使って、本人の受診歴や手術歴、処方された薬などを確認し、搬送先の病院の決定や救急車の中での適切な処置などに役立てます。",
+        "番組では、マイナ救急の仕組みや活用事例、もしものときに備えて大切な三つのポイントであるマイナンバーカードを「身近な場所に」「外出時は持ち歩く」「保管場所を家族と共有する」をご紹介します。",
+        "いざというとき、あなたや家族の命を守るために知っておきたいマイナ救急と、日頃からできる備えについて学んでいきます。",
+        "今は、クリスマスパーティーの真っ最中です。",
+        "家族みんなでお酒を飲んだり、ごちそうを食べたり、楽しい時間を過ごしています。",
+        "ところが突然、家族の一人が「気分が悪い...」と言って、うずくまってしまいました。",
+        "呼びかけても反応がほとんどありません。",
+        "あなたは慌てて119番通報。",
+        "ほどなく救急隊員が駆けつけました。"
+      ],
+      "impactPoints": [],
+      "background": "家族が突然、救急車で運ばれることになったら、持病や飲んでいる薬、これまでの手術歴などを、すぐに伝えられるでしょうか?",
+      "watchPoints": [
+        "ゲスト 消防庁 救急企画室 金子 洋 放送日 令和8年(2026年)12月20日 再生時間 16分27秒 配信終了予定日 令和9年(2027年)12月19日 松井 ここで、皆さんにちょっと想像していただきたいんです。"
+      ],
+      "body": [
+        "家族が突然、救急車で運ばれることになったら、持病や飲んでいる薬、これまでの手術歴などを、すぐに伝えられるでしょうか?そんなときに役立つのが「マイナ救急」です。マイナ救急は、救急隊員がマイナ保険証を使って、本人の受診歴や手術歴、処方された薬などを確認し、搬送先の病院の決定や救急車の中での適切な処置などに役立てます。",
+        "ゲスト 消防庁 救急企画室 金子 洋 放送日 令和8年(2026年)12月20日 再生時間 16分27秒 配信終了予定日 令和9年(2027年)12月19日 松井 ここで、皆さんにちょっと想像していただきたいんです。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "そんなときに役立つのが「マイナ救急」です。",
+            "マイナ救急は、救急隊員がマイナ保険証を使って、本人の受診歴や手術歴、処方された薬などを確認し、搬送先の病院の決定や救急車の中での適切な処置などに役立てます。",
+            "番組では、マイナ救急の仕組みや活用事例、もしものときに備えて大切な三つのポイントであるマイナンバーカードを「身近な場所に」「外出時は持ち歩く」「保管場所を家族と共有する」をご紹介します。",
+            "いざというとき、あなたや家族の命を守るために知っておきたいマイナ救急と、日頃からできる備えについて学んでいきます。",
+            "今は、クリスマスパーティーの真っ最中です。",
+            "家族みんなでお酒を飲んだり、ごちそうを食べたり、楽しい時間を過ごしています。",
+            "ところが突然、家族の一人が「気分が悪い...」と言って、うずくまってしまいました。",
+            "呼びかけても反応がほとんどありません。",
+            "あなたは慌てて119番通報。",
+            "ほどなく救急隊員が駆けつけました。"
+          ]
+        },
+        {
+          "heading": "背景",
+          "paragraphs": [
+            "家族が突然、救急車で運ばれることになったら、持病や飲んでいる薬、これまでの手術歴などを、すぐに伝えられるでしょうか?"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "ゲスト 消防庁 救急企画室 金子 洋 放送日 令和8年(2026年)12月20日 再生時間 16分27秒 配信終了予定日 令和9年(2027年)12月19日 松井 ここで、皆さんにちょっと想像していただきたいんです。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-21T11:00:00+09:00",
+          "text": "政府広報オンラインの公開情報を確認",
+          "source": "政府広報オンライン"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "政府広報オンライン",
+          "publisherId": "gov-online",
+          "links": [
+            {
+              "title": "もしものときの新常識!あなたの命を守るマイナ救急",
+              "url": "https://www.gov-online.go.jp/article/202612/radio-3873.html",
+              "publishedAt": "2026-12-21T11:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T11:00:00+09:00",
+          "keyPoints": [
+            "政府広報オンラインの公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "b8433c13fed7b22d",
+      "slug": "2026-12-21-18-b8433c13",
+      "publishedAt": "2026-12-21T17:45:55+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "ソフトバンク「最多セーブ」杉山一樹 推定年俸9000万円で更改",
+      "dek": "プロ野球、ソフトバンクで2年連続、最多セーブのタイトルを獲得した杉山一樹投手が、いずれも推定で、1000万円アップの年俸9000万円で来シーズンの契約を更改しました。",
+      "summary": "プロ野球、ソフトバンクで2年連続、最多セーブのタイトルを獲得した杉山一樹投手が、いずれも推定で、1000万円アップの年俸9000万円で来シーズンの契約を更改しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プロ野球、ソフトバンクで2年連続、最多セーブのタイトルを獲得した杉山一樹投手が、いずれも推定で、1000万円アップの年俸9000万円で来シーズンの契約を更改しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プロ野球、ソフトバンクで2年連続、最多セーブのタイトルを獲得した杉山一樹投手が、いずれも推定で、1000万円アップの年俸9000万円で来シーズンの契約を更改しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プロ野球、ソフトバンクで2年連続、最多セーブのタイトルを獲得した杉山一樹投手が、いずれも推定で、1000万円アップの年俸9000万円で来シーズンの契約を更改しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-21T17:45:55+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ソフトバンク「最多セーブ」杉山一樹 推定年俸9000万円で更改",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95196",
+              "publishedAt": "2026-12-21T17:45:55+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T17:45:55+09:00",
+          "keyPoints": [
+            "プロ野球、ソフトバンクで2年連続、最多セーブのタイトルを獲得した杉山一樹投手が、いずれも推定で、1000万円アップの年俸9000万円で来シーズンの契約を更改しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "c0d07f2ac614ee82",
+      "slug": "2026-12-21-18-c0d07f2a",
+      "publishedAt": "2026-12-21T17:44:53+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "天皇、皇后両陛下、手話で「おめでとう」 デフ入賞者らをねぎらい",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-21T17:44:53+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "天皇、皇后両陛下、手話で「おめでとう」 デフ入賞者らをねぎらい",
+              "url": "https://www.asahi.com/articles/ASVDP2SY1VDPUTIL02FM.html",
+              "publishedAt": "2026-12-21T17:44:53+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T17:44:53+09:00",
+          "keyPoints": [
+            "天皇、皇后両陛下、手話で「おめでとう」 デフ入賞者らをねぎらい"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "7940f102bfc5d9c9",
+      "slug": "2026-12-21-18-7940f102",
+      "publishedAt": "2026-12-21T17:12:10+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "コンビニで受け取る大学の証明書、12万人分が流出──NTT西日本「ほかの大学も狙われていた可能性」 9大学で被害",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-21T17:12:10+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "コンビニで受け取る大学の証明書、12万人分が流出──NTT西日本「ほかの大学も狙われていた可能性」 9大学で被害",
+              "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004247",
+              "publishedAt": "2026-12-21T17:12:10+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T17:12:10+09:00",
+          "keyPoints": [
+            "コンビニで受け取る大学の証明書、12万人分が流出──NTT西日本「ほかの大学も狙われていた可能性」 9大学で被害"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "d5de780029c17f7c",
+      "slug": "2026-12-21-18-d5de7800",
+      "publishedAt": "2026-12-21T16:30:00+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "「君の瞳に恋してる」がヒット 米歌手のフランキー・ヴァリさん死去",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-21T16:30:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "「君の瞳に恋してる」がヒット 米歌手のフランキー・ヴァリさん死去",
+              "url": "https://www.asahi.com/articles/ASVDP2C92VDPSFVU15NM.html",
+              "publishedAt": "2026-12-21T16:30:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T16:30:00+09:00",
+          "keyPoints": [
+            "「君の瞳に恋してる」がヒット 米歌手のフランキー・ヴァリさん死去"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "846d4a42f5f32962",
+      "slug": "2026-12-21-18-846d4a42",
+      "publishedAt": "2026-12-21T14:26:38+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "ホームセンター「カインズ」 会員情報最大175万件余り漏えいか",
+      "dek": "ホームセンターを展開する「カインズ」は、ウェブサイトやシステムが不正アクセスを受け、顧客の情報の一部が漏えいした可能性があると発表しました。",
+      "summary": "ホームセンターを展開する「カインズ」は、ウェブサイトやシステムが不正アクセスを受け、顧客の情報の一部が漏えいした可能性があると発表しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "ホームセンターを展開する「カインズ」は、ウェブサイトやシステムが不正アクセスを受け、顧客の情報の一部が漏えいした可能性があると発表しました。"
+      ],
+      "body": [
+        "ホームセンターを展開する「カインズ」は、ウェブサイトやシステムが不正アクセスを受け、顧客の情報の一部が漏えいした可能性があると発表しました。"
+      ],
+      "sections": [
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "ホームセンターを展開する「カインズ」は、ウェブサイトやシステムが不正アクセスを受け、顧客の情報の一部が漏えいした可能性があると発表しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-21T14:26:38+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ホームセンター「カインズ」 会員情報最大175万件余り漏えいか",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95048",
+              "publishedAt": "2026-12-21T14:26:38+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T14:26:38+09:00",
+          "keyPoints": [
+            "ホームセンターを展開する「カインズ」は、ウェブサイトやシステムが不正アクセスを受け、顧客の情報の一部が漏えいした可能性があると発表しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "01774e6655c0063e",
+      "slug": "2026-12-21-18-01774e66",
+      "publishedAt": "2026-12-21T14:00:00+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "「水が出ない」インドネシアの島 怒りの矛先はAIデータセンターへ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-21T14:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "「水が出ない」インドネシアの島 怒りの矛先はAIデータセンターへ",
+              "url": "https://www.asahi.com/articles/ASVDL2VGZVDLUHBI00JM.html",
+              "publishedAt": "2026-12-21T14:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T14:00:00+09:00",
+          "keyPoints": [
+            "「水が出ない」インドネシアの島 怒りの矛先はAIデータセンターへ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "b4ebb5b1cd5c7aa5",
+      "slug": "2026-12-21-18-b4ebb5b1",
+      "publishedAt": "2026-12-21T13:42:29+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "この１年:映画 国境を超えるうねり一気に",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-21T13:42:41+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "この１年:演芸 女性躍進に「替わり目」感",
+              "url": "https://mainichi.jp/articles/20261221/dde/012/200/006000c",
+              "publishedAt": "2026-12-21T13:42:29+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "この１年:映画 国境を超えるうねり一気に",
+              "url": "https://mainichi.jp/articles/20261221/dde/012/200/008000c",
+              "publishedAt": "2026-12-21T13:42:41+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T13:42:41+09:00",
+          "keyPoints": [
+            "この１年:演芸 女性躍進に「替わり目」感",
+            "この１年:映画 国境を超えるうねり一気に"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 2,
+      "freshSourceCount": 2,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "fcf5d4ef3ca1da40",
+      "slug": "2026-12-21-18-fcf5d4ef",
+      "publishedAt": "2026-12-21T13:33:25+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止 開発基盤「Volt MX」に脆弱性",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-21T13:33:25+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止 開発基盤「Volt MX」に脆弱性",
+              "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004225",
+              "publishedAt": "2026-12-21T13:33:25+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T13:33:25+09:00",
+          "keyPoints": [
+            "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止 開発基盤「Volt MX」に脆弱性"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "3dd0ff661963a88e",
+      "slug": "2026-12-21-18-3dd0ff66",
+      "publishedAt": "2026-12-21T12:04:00+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "アメリカ議会上院 半導体輸出規制強化の法案可決",
+      "dek": "アメリカの連邦議会上院は20日、中国などへの先端半導体や半導体製造装置の輸出規制を強化するための法案を可決しました。",
+      "summary": "アメリカの連邦議会上院は20日、中国などへの先端半導体や半導体製造装置の輸出規制を強化するための法案を可決しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカの連邦議会上院は20日、中国などへの先端半導体や半導体製造装置の輸出規制を強化するための法案を可決しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカの連邦議会上院は20日、中国などへの先端半導体や半導体製造装置の輸出規制を強化するための法案を可決しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカの連邦議会上院は20日、中国などへの先端半導体や半導体製造装置の輸出規制を強化するための法案を可決しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-21T12:04:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "アメリカ議会上院 半導体輸出規制強化の法案可決",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261221de94907",
+              "publishedAt": "2026-12-21T12:04:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T12:04:00+09:00",
+          "keyPoints": [
+            "アメリカの連邦議会上院は20日、中国などへの先端半導体や半導体製造装置の輸出規制を強化するための法案を可決しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "afd3316e0309b76e",
+      "slug": "2026-12-21-18-afd3316e",
+      "publishedAt": "2026-12-21T12:00:00+09:00",
+      "updatedAt": "2026-12-22T03:35:59.231058+09:00",
+      "title": "ロボットと人の恋愛を規制？ 中国政府がガイドライン提案 「感情的な依存」を危惧",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-21T12:00:00+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-22T03:35:59.231058+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "ロボットと人の恋愛を規制？ 中国政府がガイドライン提案 「感情的な依存」を危惧",
+              "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004085",
+              "publishedAt": "2026-12-21T12:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-21T12:00:00+09:00",
+          "keyPoints": [
+            "ロボットと人の恋愛を規制？ 中国政府がガイドライン提案 「感情的な依存」を危惧"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    }
+  ]
+}

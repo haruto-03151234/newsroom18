@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-21T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-21-12",
+  "lastCompletedEnd": "2026-12-21T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-21-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -36492,7 +36492,123 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261221de94794"
       ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "九州北部地方山口県を含む気象解説情報落雷・突風",
+      "publishedAt": "2026-12-21T16:05:24+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261221070525_0_VPCJ50_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261221072141_0_VPFJ50_420000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261221072249_0_VPFJ50_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261221072412_0_VPFJ50_350000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "火山名桜島火山の状況に関する解説情報",
+      "publishedAt": "2026-12-21T16:00:24+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261221070024_0_VFVO51_400000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "農林水産省は食を通じて企業と農山漁村をつなぐ新たな可能性情報発信会を開催します",
+      "publishedAt": "2026-12-21T14:17:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/hyoji/261221.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "もしものときの新常識あなたの命を守るマイナ救急",
+      "publishedAt": "2026-12-21T11:00:00+09:00",
+      "urls": [
+        "https://www.gov-online.go.jp/article/202612/radio-3873.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "ソフトバンク最多セーブ杉山一樹推定年俸9000万円で更改",
+      "publishedAt": "2026-12-21T17:45:55+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95196"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "天皇皇后両陛下手話でおめでとうデフ入賞者らをねぎらい",
+      "publishedAt": "2026-12-21T17:44:53+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDP2SY1VDPUTIL02FM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "コンビニで受け取る大学の証明書12万人分が流出ntt西日本ほかの大学も狙われていた可能性9大学で被害",
+      "publishedAt": "2026-12-21T17:12:10+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/21/2000004247"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "君の瞳に恋してるがヒット米歌手のフランキー・ヴァリさん死去",
+      "publishedAt": "2026-12-21T16:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDP2C92VDPSFVU15NM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "ホームセンターカインズ会員情報最大175万件余り漏えいか",
+      "publishedAt": "2026-12-21T14:26:38+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de95048"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "水が出ないインドネシアの島怒りの矛先はaiデータセンターへ",
+      "publishedAt": "2026-12-21T14:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDL2VGZVDLUHBI00JM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "この1年",
+      "publishedAt": "2026-12-21T13:42:29+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261221/dde/012/200/006000c",
+        "https://mainichi.jp/articles/20261221/dde/012/200/008000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "sbi系銀行アプリへの不正アクセス全13行がアプリを停止開発基盤voltmxに脆弱性",
+      "publishedAt": "2026-12-21T13:33:25+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/21/2000004225"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "アメリカ議会上院半導体輸出規制強化の法案可決",
+      "publishedAt": "2026-12-21T12:04:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261221de94907"
+      ]
+    },
+    {
+      "editionId": "2026-12-21-18",
+      "title": "ロボットと人の恋愛を規制中国政府がガイドライン提案感情的な依存を危惧",
+      "publishedAt": "2026-12-21T12:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/21/2000004085"
+      ]
     }
   ],
-  "updatedAt": "2026-12-21T18:56:02.273029+09:00"
+  "updatedAt": "2026-12-22T03:35:59.231058+09:00"
 }
