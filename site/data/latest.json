@@ -5,114 +5,128 @@
     "tagline": "事実をつなぎ、背景まで伝える。",
     "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
   },
-  "generatedAt": "2026-12-22T11:27:07.611670+09:00",
-  "summary": "対象時間帯の4配信元の主なニュースを12本に整理しました。",
+  "generatedAt": "2026-12-22T18:43:09.539353+09:00",
+  "summary": "対象時間帯の4配信元のニュースを10本に整理しました。うち重要ニュースは1本です。",
   "generationMode": "structured",
   "edition": {
-    "id": "2026-12-22-06",
+    "id": "2026-12-22-12",
     "date": "2026-12-22",
-    "slot": "06:00",
-    "label": "朝6時版"
+    "slot": "12:00",
+    "label": "昼12時版"
   },
   "coverage": {
-    "from": "2026-12-21T18:00:00+09:00",
-    "to": "2026-12-22T06:00:00+09:00",
-    "start": "2026-12-21T18:00:00+09:00",
-    "end": "2026-12-22T06:00:00+09:00",
+    "from": "2026-12-22T06:00:00+09:00",
+    "to": "2026-12-22T12:00:00+09:00",
+    "start": "2026-12-22T06:00:00+09:00",
+    "end": "2026-12-22T12:00:00+09:00",
     "timezone": "Asia/Tokyo",
-    "label": "12月21日 18:00〜12月22日 06:00"
+    "label": "12月22日 06:00〜12月22日 12:00"
   },
   "stats": {
-    "articleCount": 12,
+    "articleCount": 10,
     "categoryCounts": {
-      "海外": 2,
-      "社会": 2,
-      "エンタメ": 3,
-      "スポーツ": 1,
-      "国内": 1,
       "経済": 1,
-      "テクノロジー": 2
+      "国内": 1,
+      "エンタメ": 1,
+      "社会": 1,
+      "テクノロジー": 3,
+      "海外": 2,
+      "科学": 1
     },
-    "sourceCount": 12,
+    "sourceCount": 10,
     "publisherCount": 4,
     "publisherCounts": {
       "asahi": 3,
       "itmedia": 3,
-      "mainichi": 3,
+      "maff": 1,
       "nhk": 3
     },
     "articleTypeCounts": {
-      "brief": 12
+      "feature": 1,
+      "brief": 9
     },
-    "feedFailureCount": 2
+    "feedFailureCount": 3
   },
   "feedFailures": [
     "経済産業省 ニュースリリース",
-    "CISA Cybersecurity Advisories"
+    "CISA Cybersecurity Advisories",
+    "農林水産省 報道発表資料"
   ],
   "articles": [
     {
-      "id": "64890e24703be098",
-      "slug": "2026-12-22-06-64890e24",
-      "publishedAt": "2026-12-22T05:46:29+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "ウクライナ インフラへの攻撃相次ぐ中 公共交通機関を無料に",
-      "dek": "ウクライナ各地で橋などのインフラにロシア軍の攻撃が相次ぐ中、公共交通機関を無料にする措置が首都キーウなどで始まりました。",
-      "summary": "ウクライナ各地で橋などのインフラにロシア軍の攻撃が相次ぐ中、公共交通機関を無料にする措置が首都キーウなどで始まりました。",
+      "id": "33f3508306b127f7",
+      "slug": "2026-12-22-12-33f35083",
+      "publishedAt": "2026-12-22T11:00:00+09:00",
+      "updatedAt": "2026-12-22T18:43:09.539353+09:00",
+      "title": "グリーンテック集中見本市の出展者が決定しました！",
+      "dek": "12月22日 11:00更新。",
+      "summary": "プレスリリース 〇日本の最先端グリーンテック94件が、横浜グリーンエクスポに集結 〇グリーンテック集中見本市は、令和9年6月30日(水曜日)から7月27日(火曜日)まで開催 農林水産省及び国土交通省は、横浜グリーンエクスポ(GREEN×EXPO 2027)において優れたグリーン技術を集中的に展示する「グリーンテック集中見本市」(令和9年6月30日(水曜日)から7月27日(火曜日)まで開催)の出展者を決定しました。",
       "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "グリーンテック集中見本市の出展者が決定しました"
+      ],
+      "facts": [
+        "民間企業等から応募があった90件の中から、審査委員会における審査を経て、59件の出展を選定しました。",
+        "関係府省庁の推薦により先行的に選定した、国立研究開発法人等による35件の出展と合わせて、日本の最先端グリーンテック94件が、横浜グリーンエクスポに集結します。"
+      ],
       "impactPoints": [
-        "ウクライナ各地で橋などのインフラにロシア軍の攻撃が相次ぐ中、公共交通機関を無料にする措置が首都キーウなどで始まりました。"
+        "プレスリリース 〇日本の最先端グリーンテック94件が、横浜グリーンエクスポに集結 〇グリーンテック集中見本市は、令和9年6月30日(水曜日)から7月27日(火曜日)まで開催 農林水産省及び国土交通省は、横浜グリーンエクスポ(GREEN×EXPO 2027)において優れたグリーン技術を集中的に展示する「グリーンテック集中見本市」(令和9年6月30日(水曜日)から7月27日(火曜日)まで開催)の出展者を決定しました。"
       ],
       "background": "",
       "watchPoints": [],
       "body": [
-        "ウクライナ各地で橋などのインフラにロシア軍の攻撃が相次ぐ中、公共交通機関を無料にする措置が首都キーウなどで始まりました。"
+        "プレスリリース 〇日本の最先端グリーンテック94件が、横浜グリーンエクスポに集結 〇グリーンテック集中見本市は、令和9年6月30日(水曜日)から7月27日(火曜日)まで開催 農林水産省及び国土交通省は、横浜グリーンエクスポ(GREEN×EXPO 2027)において優れたグリーン技術を集中的に展示する「グリーンテック集中見本市」(令和9年6月30日(水曜日)から7月27日(火曜日)まで開催)の出展者を決定しました。"
       ],
       "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "民間企業等から応募があった90件の中から、審査委員会における審査を経て、59件の出展を選定しました。",
+            "関係府省庁の推薦により先行的に選定した、国立研究開発法人等による35件の出展と合わせて、日本の最先端グリーンテック94件が、横浜グリーンエクスポに集結します。"
+          ]
+        },
         {
           "heading": "影響・対象地域",
           "paragraphs": [
-            "ウクライナ各地で橋などのインフラにロシア軍の攻撃が相次ぐ中、公共交通機関を無料にする措置が首都キーウなどで始まりました。"
+            "プレスリリース 〇日本の最先端グリーンテック94件が、横浜グリーンエクスポに集結 〇グリーンテック集中見本市は、令和9年6月30日(水曜日)から7月27日(火曜日)まで開催 農林水産省及び国土交通省は、横浜グリーンエクスポ(GREEN×EXPO 2027)において優れたグリーン技術を集中的に展示する「グリーンテック集中見本市」(令和9年6月30日(水曜日)から7月27日(火曜日)まで開催)の出展者を決定しました。"
           ]
         }
       ],
       "updates": [
         {
-          "at": "2026-12-22T05:46:29+09:00",
-          "text": "NHK ONE 国際の公開情報を確認",
-          "source": "NHK ONE 国際"
+          "at": "2026-12-22T11:00:00+09:00",
+          "text": "農林水産省 報道発表資料の公開情報を確認",
+          "source": "農林水産省 報道発表資料"
         },
         {
-          "at": "2026-12-22T11:27:07.611670+09:00",
+          "at": "2026-12-22T18:43:09.539353+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
-      "category": "海外",
-      "importance": 3,
+      "category": "経済",
+      "importance": 5,
       "sources": [
         {
-          "name": "NHK ONE 国際",
-          "publisherId": "nhk",
+          "name": "農林水産省 報道発表資料",
+          "publisherId": "maff",
           "links": [
             {
-              "title": "ウクライナ インフラへの攻撃相次ぐ中 公共交通機関を無料に",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261222de95429",
-              "publishedAt": "2026-12-22T05:46:29+09:00",
+              "title": "グリーンテック集中見本市の出展者が決定しました！",
+              "url": "https://www.maff.go.jp/j/press/nousan/kaki/261222.html",
+              "publishedAt": "2026-12-22T11:00:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-22T05:46:29+09:00",
+          "publishedAt": "2026-12-22T11:00:00+09:00",
           "keyPoints": [
-            "ウクライナ各地で橋などのインフラにロシア軍の攻撃が相次ぐ中、公共交通機関を無料にする措置が首都キーウなどで始まりました。"
+            "農林水産省 報道発表資料の公開情報をもとにNEWSROOM 18が要約・加工"
           ],
-          "type": "報道",
-          "isPrimary": false
+          "type": "一次情報",
+          "isPrimary": true
         }
       ],
       "sourceCount": 1,
@@ -121,88 +135,15 @@
       "continuationOrigins": [],
       "publisherCount": 1,
       "tags": [
-        "海外"
+        "経済"
       ]
     },
     {
-      "id": "36dd7d7c69bea515",
-      "slug": "2026-12-22-06-36dd7d7c",
-      "publishedAt": "2026-12-22T05:35:01+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "イラン 平日に再び政府機関を閉鎖 攻撃で燃料不足が深刻化",
-      "dek": "アメリカとイスラエルによる攻撃などで燃料不足が深刻化するイランでは、政府が再び平日に政府機関などを閉鎖する措置をとり、エネルギーの節約を呼びかける事態となっています。",
-      "summary": "アメリカとイスラエルによる攻撃などで燃料不足が深刻化するイランでは、政府が再び平日に政府機関などを閉鎖する措置をとり、エネルギーの節約を呼びかける事態となっています。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "アメリカとイスラエルによる攻撃などで燃料不足が深刻化するイランでは、政府が再び平日に政府機関などを閉鎖する措置をとり、エネルギーの節約を呼びかける事態となっています。"
-      ],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [
-        "アメリカとイスラエルによる攻撃などで燃料不足が深刻化するイランでは、政府が再び平日に政府機関などを閉鎖する措置をとり、エネルギーの節約を呼びかける事態となっています。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "アメリカとイスラエルによる攻撃などで燃料不足が深刻化するイランでは、政府が再び平日に政府機関などを閉鎖する措置をとり、エネルギーの節約を呼びかける事態となっています。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-22T05:35:01+09:00",
-          "text": "NHK ONE 国際の公開情報を確認",
-          "source": "NHK ONE 国際"
-        },
-        {
-          "at": "2026-12-22T11:27:07.611670+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "海外",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "NHK ONE 国際",
-          "publisherId": "nhk",
-          "links": [
-            {
-              "title": "イラン 平日に再び政府機関を閉鎖 攻撃で燃料不足が深刻化",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261222de95430",
-              "publishedAt": "2026-12-22T05:35:01+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-22T05:35:01+09:00",
-          "keyPoints": [
-            "アメリカとイスラエルによる攻撃などで燃料不足が深刻化するイランでは、政府が再び平日に政府機関などを閉鎖する措置をとり、エネルギーの節約を呼びかける事態となっています。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "海外"
-      ]
-    },
-    {
-      "id": "316977a472bb4832",
-      "slug": "2026-12-22-06-316977a4",
-      "publishedAt": "2026-12-22T05:00:00+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "あなたの最寄り駅は? JR東のホームドア、31年度末には85%に",
+      "id": "6b1d2ada308a1b3c",
+      "slug": "2026-12-22-12-6b1d2ada",
+      "publishedAt": "2026-12-22T11:45:00+09:00",
+      "updatedAt": "2026-12-22T18:43:09.539353+09:00",
+      "title": "高市首相が報道写真展を鑑賞 自身の写真に「日本列島を強く豊かに」",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -217,395 +158,12 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-22T05:00:00+09:00",
+          "at": "2026-12-22T11:45:00+09:00",
           "text": "朝日新聞 最新ニュースの公開情報を確認",
           "source": "朝日新聞 最新ニュース"
         },
         {
-          "at": "2026-12-22T11:27:07.611670+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "社会",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
-          "links": [
-            {
-              "title": "あなたの最寄り駅は? JR東のホームドア、31年度末には85%に",
-              "url": "https://www.asahi.com/articles/ASVDL12M8VDLUTIL010M.html",
-              "publishedAt": "2026-12-22T05:00:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-22T05:00:00+09:00",
-          "keyPoints": [
-            "あなたの最寄り駅は? JR東のホームドア、31年度末には85%に"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "社会"
-      ]
-    },
-    {
-      "id": "fce5f5a0d0afb55e",
-      "slug": "2026-12-22-06-fce5f5a0",
-      "publishedAt": "2026-12-22T05:00:00+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "激安の「スーパー玉出」運営会社に39億円を追徴課税 大阪国税局",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-22T05:00:00+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
-        },
-        {
-          "at": "2026-12-22T11:27:07.611670+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "社会",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "朝日新聞 最新ニュース",
-          "publisherId": "asahi",
-          "links": [
-            {
-              "title": "激安の「スーパー玉出」運営会社に39億円を追徴課税 大阪国税局",
-              "url": "https://www.asahi.com/articles/ASVD13PLSVD1PTIL01KM.html",
-              "publishedAt": "2026-12-22T05:00:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-22T05:00:00+09:00",
-          "keyPoints": [
-            "激安の「スーパー玉出」運営会社に39億円を追徴課税 大阪国税局"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "社会"
-      ]
-    },
-    {
-      "id": "ea9cfc07bb66ee02",
-      "slug": "2026-12-22-06-ea9cfc07",
-      "publishedAt": "2026-12-22T02:02:48+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "ジャニーズ事務所性被害:旧ジャニーズ事務所 性被害主張男性の請求棄却",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-22T02:02:48+09:00",
-          "text": "毎日新聞 エンタメの公開情報を確認",
-          "source": "毎日新聞 エンタメ"
-        },
-        {
-          "at": "2026-12-22T11:27:07.611670+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "エンタメ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 エンタメ",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "ジャニーズ事務所性被害:旧ジャニーズ事務所 性被害主張男性の請求棄却",
-              "url": "https://mainichi.jp/articles/20261222/ddm/041/040/077000c",
-              "publishedAt": "2026-12-22T02:02:48+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-22T02:02:48+09:00",
-          "keyPoints": [
-            "ジャニーズ事務所性被害:旧ジャニーズ事務所 性被害主張男性の請求棄却"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "id": "80797b49781a10e3",
-      "slug": "2026-12-22-06-80797b49",
-      "publishedAt": "2026-12-22T02:02:00+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "渡辺翔太さん:渡辺翔太さん、番組収録中に骨折",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-22T02:02:00+09:00",
-          "text": "毎日新聞 エンタメの公開情報を確認",
-          "source": "毎日新聞 エンタメ"
-        },
-        {
-          "at": "2026-12-22T11:27:07.611670+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "エンタメ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 エンタメ",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "渡辺翔太さん:渡辺翔太さん、番組収録中に骨折",
-              "url": "https://mainichi.jp/articles/20261222/ddm/041/200/058000c",
-              "publishedAt": "2026-12-22T02:02:00+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-22T02:02:00+09:00",
-          "keyPoints": [
-            "渡辺翔太さん:渡辺翔太さん、番組収録中に骨折"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "id": "ace2028924c48041",
-      "slug": "2026-12-22-06-ace20289",
-      "publishedAt": "2026-12-22T02:01:26+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "“耳寄り”な話・ＴＢＳラジオ:笑ってしゃべって踊る…！ 大感謝祭",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-22T02:01:26+09:00",
-          "text": "毎日新聞 エンタメの公開情報を確認",
-          "source": "毎日新聞 エンタメ"
-        },
-        {
-          "at": "2026-12-22T11:27:07.611670+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "エンタメ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "毎日新聞 エンタメ",
-          "publisherId": "mainichi",
-          "links": [
-            {
-              "title": "“耳寄り”な話・ＴＢＳラジオ:笑ってしゃべって踊る…！ 大感謝祭",
-              "url": "https://mainichi.jp/articles/20261222/ddm/018/200/012000c",
-              "publishedAt": "2026-12-22T02:01:26+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-22T02:01:26+09:00",
-          "keyPoints": [
-            "“耳寄り”な話・ＴＢＳラジオ:笑ってしゃべって踊る…！ 大感謝祭"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "id": "f32947a6bb000631",
-      "slug": "2026-12-22-06-f32947a6",
-      "publishedAt": "2026-12-21T21:36:53+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "JOCがファッションディレクター起用 日本代表のウエア作成に",
-      "dek": "JOC＝日本オリンピック委員会は、スポーツの魅力をより多くの人に伝えるきっかけにしようと、「ファッションディレクター」を新たに起用して日本代表選手団のウエア作りを進めていくことになりました。",
-      "summary": "JOC＝日本オリンピック委員会は、スポーツの魅力をより多くの人に伝えるきっかけにしようと、「ファッションディレクター」を新たに起用して日本代表選手団のウエア作りを進めていくことになりました。",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [
-        "JOC＝日本オリンピック委員会は、スポーツの魅力をより多くの人に伝えるきっかけにしようと、「ファッションディレクター」を新たに起用して日本代表選手団のウエア作りを進めていくことになりました。"
-      ],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [
-        "JOC＝日本オリンピック委員会は、スポーツの魅力をより多くの人に伝えるきっかけにしようと、「ファッションディレクター」を新たに起用して日本代表選手団のウエア作りを進めていくことになりました。"
-      ],
-      "sections": [
-        {
-          "heading": "確認できた事実",
-          "paragraphs": [
-            "JOC＝日本オリンピック委員会は、スポーツの魅力をより多くの人に伝えるきっかけにしようと、「ファッションディレクター」を新たに起用して日本代表選手団のウエア作りを進めていくことになりました。"
-          ]
-        }
-      ],
-      "updates": [
-        {
-          "at": "2026-12-21T21:36:53+09:00",
-          "text": "NHK ONE スポーツの公開情報を確認",
-          "source": "NHK ONE スポーツ"
-        },
-        {
-          "at": "2026-12-22T11:27:07.611670+09:00",
-          "text": "要約・出典情報を更新",
-          "source": "NEWSROOM 18"
-        }
-      ],
-      "category": "スポーツ",
-      "importance": 3,
-      "sources": [
-        {
-          "name": "NHK ONE スポーツ",
-          "publisherId": "nhk",
-          "links": [
-            {
-              "title": "JOCがファッションディレクター起用 日本代表のウエア作成に",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95378",
-              "publishedAt": "2026-12-21T21:36:53+09:00",
-              "isContinuation": false,
-              "originEditionId": ""
-            }
-          ],
-          "publishedAt": "2026-12-21T21:36:53+09:00",
-          "keyPoints": [
-            "JOC＝日本オリンピック委員会は、スポーツの魅力をより多くの人に伝えるきっかけにしようと、「ファッションディレクター」を新たに起用して日本代表選手団のウエア作りを進めていくことになりました。"
-          ],
-          "type": "報道",
-          "isPrimary": false
-        }
-      ],
-      "sourceCount": 1,
-      "freshSourceCount": 1,
-      "continuationSourceCount": 0,
-      "continuationOrigins": [],
-      "publisherCount": 1,
-      "tags": [
-        "スポーツ"
-      ]
-    },
-    {
-      "id": "1cdfc0a3e8276188",
-      "slug": "2026-12-22-06-1cdfc0a3",
-      "publishedAt": "2026-12-21T21:00:00+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "長射程ミサイル、電子戦部隊「理解へ努力」陸自西部方面隊トップ会見",
-      "dek": "",
-      "summary": "",
-      "whyItMatters": "",
-      "articleType": "brief",
-      "deskLens": "",
-      "eventKeys": [],
-      "facts": [],
-      "impactPoints": [],
-      "background": "",
-      "watchPoints": [],
-      "body": [],
-      "sections": [],
-      "updates": [
-        {
-          "at": "2026-12-21T21:00:00+09:00",
-          "text": "朝日新聞 最新ニュースの公開情報を確認",
-          "source": "朝日新聞 最新ニュース"
-        },
-        {
-          "at": "2026-12-22T11:27:07.611670+09:00",
+          "at": "2026-12-22T18:43:09.539353+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -618,16 +176,16 @@
           "publisherId": "asahi",
           "links": [
             {
-              "title": "長射程ミサイル、電子戦部隊「理解へ努力」陸自西部方面隊トップ会見",
-              "url": "https://www.asahi.com/articles/ASVDP3FDBVDPTLVB001M.html",
-              "publishedAt": "2026-12-21T21:00:00+09:00",
+              "title": "高市首相が報道写真展を鑑賞 自身の写真に「日本列島を強く豊かに」",
+              "url": "https://www.asahi.com/articles/ASVDQ0F0JVDQUTFK002M.html",
+              "publishedAt": "2026-12-22T11:45:00+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-21T21:00:00+09:00",
+          "publishedAt": "2026-12-22T11:45:00+09:00",
           "keyPoints": [
-            "長射程ミサイル、電子戦部隊「理解へ努力」陸自西部方面隊トップ会見"
+            "高市首相が報道写真展を鑑賞 自身の写真に「日本列島を強く豊かに」"
           ],
           "type": "報道",
           "isPrimary": false
@@ -643,11 +201,11 @@
       ]
     },
     {
-      "id": "0b3aec5a87bd0405",
-      "slug": "2026-12-22-06-0b3aec5a",
-      "publishedAt": "2026-12-21T20:40:51+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も",
+      "id": "b808b93ad1900360",
+      "slug": "2026-12-22-12-b808b93a",
+      "publishedAt": "2026-12-22T11:42:31+09:00",
+      "updatedAt": "2026-12-22T18:43:09.539353+09:00",
+      "title": "「2040年までに全テレビ番組同時配信｣ 総務省有識者会議が方針…」",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -662,34 +220,34 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-21T20:40:51+09:00",
-          "text": "ITmedia NEWSの公開情報を確認",
-          "source": "ITmedia NEWS"
+          "at": "2026-12-22T11:42:31+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
         },
         {
-          "at": "2026-12-22T11:27:07.611670+09:00",
+          "at": "2026-12-22T18:43:09.539353+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
       ],
-      "category": "経済",
+      "category": "エンタメ",
       "importance": 3,
       "sources": [
         {
-          "name": "ITmedia NEWS",
-          "publisherId": "itmedia",
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
           "links": [
             {
-              "title": "三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も",
-              "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004263",
-              "publishedAt": "2026-12-21T20:40:51+09:00",
+              "title": "「2040年までに全テレビ番組同時配信｣ 総務省有識者会議が方針…」",
+              "url": "https://www.asahi.com/articles/ASVDQ054FVDQUCVL01BM.html",
+              "publishedAt": "2026-12-22T11:42:31+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-21T20:40:51+09:00",
+          "publishedAt": "2026-12-22T11:42:31+09:00",
           "keyPoints": [
-            "三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も"
+            "「2040年までに全テレビ番組同時配信｣ 総務省有識者会議が方針…」"
           ],
           "type": "報道",
           "isPrimary": false
@@ -701,15 +259,15 @@
       "continuationOrigins": [],
       "publisherCount": 1,
       "tags": [
-        "経済"
+        "エンタメ"
       ]
     },
     {
-      "id": "af2e630da331ebe9",
-      "slug": "2026-12-22-06-af2e630d",
-      "publishedAt": "2026-12-21T19:43:53+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止 顧客データへの影響を調査中",
+      "id": "13333a9742da49ea",
+      "slug": "2026-12-22-12-13333a97",
+      "publishedAt": "2026-12-22T11:15:06+09:00",
+      "updatedAt": "2026-12-22T18:43:09.539353+09:00",
+      "title": "「スプレーかけられた」と通報 名古屋市中心部のビル けが人複数",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -724,12 +282,74 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-21T19:43:53+09:00",
+          "at": "2026-12-22T11:15:06+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-22T18:43:09.539353+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "「スプレーかけられた」と通報 名古屋市中心部のビル けが人複数",
+              "url": "https://www.asahi.com/articles/ASVDQ0D6WVDQOIPE017M.html",
+              "publishedAt": "2026-12-22T11:15:06+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T11:15:06+09:00",
+          "keyPoints": [
+            "「スプレーかけられた」と通報 名古屋市中心部のビル けが人複数"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "de28c71fced803ce",
+      "slug": "2026-12-22-12-de28c71f",
+      "publishedAt": "2026-12-22T11:14:07+09:00",
+      "updatedAt": "2026-12-22T18:43:09.539353+09:00",
+      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-22T11:14:07+09:00",
           "text": "ITmedia NEWSの公開情報を確認",
           "source": "ITmedia NEWS"
         },
         {
-          "at": "2026-12-22T11:27:07.611670+09:00",
+          "at": "2026-12-22T18:43:09.539353+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -742,16 +362,16 @@
           "publisherId": "itmedia",
           "links": [
             {
-              "title": "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止 顧客データへの影響を調査中",
-              "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004260",
-              "publishedAt": "2026-12-21T19:43:53+09:00",
+              "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
+              "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275",
+              "publishedAt": "2026-12-22T11:14:07+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-21T19:43:53+09:00",
+          "publishedAt": "2026-12-22T11:14:07+09:00",
           "keyPoints": [
-            "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止 顧客データへの影響を調査中"
+            "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで"
           ],
           "type": "報道",
           "isPrimary": false
@@ -767,11 +387,11 @@
       ]
     },
     {
-      "id": "ce1373e87ec37a2b",
-      "slug": "2026-12-22-06-ce1373e8",
-      "publishedAt": "2026-12-21T19:30:56+09:00",
-      "updatedAt": "2026-12-22T11:27:07.611670+09:00",
-      "title": "損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス",
+      "id": "6b9db20e789f9b40",
+      "slug": "2026-12-22-12-6b9db20e",
+      "publishedAt": "2026-12-22T10:39:31+09:00",
+      "updatedAt": "2026-12-22T18:43:09.539353+09:00",
+      "title": "三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも",
       "dek": "",
       "summary": "",
       "whyItMatters": "",
@@ -786,12 +406,12 @@
       "sections": [],
       "updates": [
         {
-          "at": "2026-12-21T19:30:56+09:00",
+          "at": "2026-12-22T10:39:31+09:00",
           "text": "ITmedia NEWSの公開情報を確認",
           "source": "ITmedia NEWS"
         },
         {
-          "at": "2026-12-22T11:27:07.611670+09:00",
+          "at": "2026-12-22T18:43:09.539353+09:00",
           "text": "要約・出典情報を更新",
           "source": "NEWSROOM 18"
         }
@@ -804,16 +424,16 @@
           "publisherId": "itmedia",
           "links": [
             {
-              "title": "損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス",
-              "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258",
-              "publishedAt": "2026-12-21T19:30:56+09:00",
+              "title": "三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも",
+              "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004274",
+              "publishedAt": "2026-12-22T10:39:31+09:00",
               "isContinuation": false,
               "originEditionId": ""
             }
           ],
-          "publishedAt": "2026-12-21T19:30:56+09:00",
+          "publishedAt": "2026-12-22T10:39:31+09:00",
           "keyPoints": [
-            "損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス"
+            "三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも"
           ],
           "type": "報道",
           "isPrimary": false
@@ -826,6 +446,295 @@
       "publisherCount": 1,
       "tags": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "57a316e698144f3a",
+      "slug": "2026-12-22-12-57a316e6",
+      "publishedAt": "2026-12-22T10:31:26+09:00",
+      "updatedAt": "2026-12-22T18:43:09.539353+09:00",
+      "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-22T10:31:26+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-22T18:43:09.539353+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+              "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273",
+              "publishedAt": "2026-12-22T10:31:26+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T10:31:26+09:00",
+          "keyPoints": [
+            "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "23e9dc27d982a013",
+      "slug": "2026-12-22-12-23e9dc27",
+      "publishedAt": "2026-12-22T09:59:00+09:00",
+      "updatedAt": "2026-12-22T18:43:09.539353+09:00",
+      "title": "国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか",
+      "dek": "国連の安全保障理事会は21日、事務総長の後任選びが難航するなか、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決めました。",
+      "summary": "国連の安全保障理事会は21日、事務総長の後任選びが難航するなか、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決めました。 今後総会で正式に任命される予定です。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "国連の安全保障理事会は21日、事務総長の後任選びが難航するなか、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決めました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "今後総会で正式に任命される予定です。"
+      ],
+      "body": [
+        "国連の安全保障理事会は21日、事務総長の後任選びが難航するなか、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決めました。 今後総会で正式に任命される予定です。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "国連の安全保障理事会は21日、事務総長の後任選びが難航するなか、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決めました。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "今後総会で正式に任命される予定です。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-22T09:59:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-22T18:43:09.539353+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261222de95449",
+              "publishedAt": "2026-12-22T09:59:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T09:59:00+09:00",
+          "keyPoints": [
+            "国連の安全保障理事会は21日、事務総長の後任選びが難航するなか、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決めました。今後総会で正式に任命される予定です。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "c170497b71f82adb",
+      "slug": "2026-12-22-12-c170497b",
+      "publishedAt": "2026-12-22T07:38:37+09:00",
+      "updatedAt": "2026-12-22T18:43:09.539353+09:00",
+      "title": "独フォルクスワーゲン労働組合1月にストライキへ 交渉は継続",
+      "dek": "厳しい経営環境が続くドイツの自動車大手、フォルクスワーゲンの従業員が加入する労働組合は賃金や労働時間などをめぐり、会社側の提案と大きな隔たりがあるとして、1月からストライキに踏み切ることを決めました。",
+      "summary": "厳しい経営環境が続くドイツの自動車大手、フォルクスワーゲンの従業員が加入する労働組合は賃金や労働時間などをめぐり、会社側の提案と大きな隔たりがあるとして、1月からストライキに踏み切ることを決めました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "厳しい経営環境が続くドイツの自動車大手、フォルクスワーゲンの従業員が加入する労働組合は賃金や労働時間などをめぐり、会社側の提案と大きな隔たりがあるとして、1月からストライキに踏み切ることを決めました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "厳しい経営環境が続くドイツの自動車大手、フォルクスワーゲンの従業員が加入する労働組合は賃金や労働時間などをめぐり、会社側の提案と大きな隔たりがあるとして、1月からストライキに踏み切ることを決めました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "厳しい経営環境が続くドイツの自動車大手、フォルクスワーゲンの従業員が加入する労働組合は賃金や労働時間などをめぐり、会社側の提案と大きな隔たりがあるとして、1月からストライキに踏み切ることを決めました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-22T07:38:37+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-22T18:43:09.539353+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "独フォルクスワーゲン労働組合1月にストライキへ 交渉は継続",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261222de95444",
+              "publishedAt": "2026-12-22T07:38:37+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T07:38:37+09:00",
+          "keyPoints": [
+            "厳しい経営環境が続くドイツの自動車大手、フォルクスワーゲンの従業員が加入する労働組合は賃金や労働時間などをめぐり、会社側の提案と大きな隔たりがあるとして、1月からストライキに踏み切ることを決めました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "88c8095817618dcb",
+      "slug": "2026-12-22-12-88c80958",
+      "publishedAt": "2026-12-22T06:25:08+09:00",
+      "updatedAt": "2026-12-22T18:43:09.539353+09:00",
+      "title": "日本の月探査機SLIMの観測成果 地下のマントル由来の岩石発見",
+      "dek": "2024年、日本初の月面着陸に成功した探査機「SLIM」の観測データを分析した結果、地下のマントルに由来する岩石を発見したと、岡山大学などのグループが発表しました。",
+      "summary": "2024年、日本初の月面着陸に成功した探査機「SLIM」の観測データを分析した結果、地下のマントルに由来する岩石を発見したと、岡山大学などのグループが発表しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "2024年、日本初の月面着陸に成功した探査機「SLIM」の観測データを分析した結果、地下のマントルに由来する岩石を発見したと、岡山大学などのグループが発表しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "2024年、日本初の月面着陸に成功した探査機「SLIM」の観測データを分析した結果、地下のマントルに由来する岩石を発見したと、岡山大学などのグループが発表しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "2024年、日本初の月面着陸に成功した探査機「SLIM」の観測データを分析した結果、地下のマントルに由来する岩石を発見したと、岡山大学などのグループが発表しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-22T06:25:08+09:00",
+          "text": "NHK ONE 科学・文化の公開情報を確認",
+          "source": "NHK ONE 科学・文化"
+        },
+        {
+          "at": "2026-12-22T18:43:09.539353+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 科学・文化",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "日本の月探査機SLIMの観測成果 地下のマントル由来の岩石発見",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95411",
+              "publishedAt": "2026-12-22T06:25:08+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T06:25:08+09:00",
+          "keyPoints": [
+            "2024年、日本初の月面着陸に成功した探査機「SLIM」の観測データを分析した結果、地下のマントルに由来する岩石を発見したと、岡山大学などのグループが発表しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
       ]
     }
   ]
