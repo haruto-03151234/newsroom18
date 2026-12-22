@@ -1,0 +1,1121 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-23T01:28:14.625671+09:00",
+  "summary": "対象時間帯の6配信元のニュースを15本に整理しました。うち重要ニュースは3本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-22-18",
+    "date": "2026-12-22",
+    "slot": "18:00",
+    "label": "夕方6時版"
+  },
+  "coverage": {
+    "from": "2026-12-22T12:00:00+09:00",
+    "to": "2026-12-22T18:00:00+09:00",
+    "start": "2026-12-22T12:00:00+09:00",
+    "end": "2026-12-22T18:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月22日 12:00〜12月22日 18:00"
+  },
+  "stats": {
+    "articleCount": 15,
+    "categoryCounts": {
+      "経済": 3,
+      "海外": 3,
+      "スポーツ": 2,
+      "科学": 1,
+      "テクノロジー": 3,
+      "エンタメ": 3
+    },
+    "sourceCount": 16,
+    "publisherCount": 6,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 3,
+      "maff": 2,
+      "mainichi": 3,
+      "mof": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 3,
+      "brief": 12
+    },
+    "feedFailureCount": 3
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories",
+    "農林水産省 報道発表資料"
+  ],
+  "articles": [
+    {
+      "id": "c3ad9368412e1950",
+      "slug": "2026-12-22-18-c3ad9368",
+      "publishedAt": "2026-12-22T14:00:00+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "オリザ油化株式会社における食用こめ油の不適正表示に対する措置について",
+      "dek": "12月22日 14:00更新。法人番号5180001082362。",
+      "summary": "法人番号5180001082362。以下「オリザ油化」という。が、食用こめ油の原料原産地名について、国産米ぬかから製造した原料こめ油に外国産の原料こめ油が混入した原材料を使用したにもかかわらず、「国産」と表示するなどの事実と異なる表示をし、一般消費者及び卸売業者等に販売したことを確認しました。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "オリザ油化株式会社における食用こめ油の不適正表示に対する措置について"
+      ],
+      "facts": [
+        "法人番号5180001082362。",
+        "以下「オリザ油化」という。",
+        "が、食用こめ油の原料原産地名について、国産米ぬかから製造した原料こめ油に外国産の原料こめ油が混入した原材料を使用したにもかかわらず、「国産」と表示するなどの事実と異なる表示をし、一般消費者及び卸売業者等に販売したことを確認しました。",
+        "このため、本日、オリザ油化に対し、食品表示法に基づき、表示の是正と併せて、原因の究明・分析の徹底、再発防止対策の実施等について指示を行いました。",
+        "以下「法」という。",
+        "第8条第2項の規定に基づき、また、独立行政法人農林水産消費安全技術センター名古屋センターが、法第9条第1項の規定に基づき、令和8年7月13日から12月2日までの間、オリザ油化に対し立入検査等を行いました。",
+        "この結果、農林水産省は、オリザ油化が、自ら製造した食用こめ油(商品名「国産玄米油600g」ほか3商品)について、国産米ぬかから製造した原料こめ油にベトナム、タイ又はインド産の原料こめ油が混入した原材料を使用したにもかかわらず、原料原産地名に「国産」と、また、一括表示欄外に「国産」などと事実と異なる表示をし、少なくとも令和7年5月16日から令和8年6月12日までの間に、合計18,224本を一般消費者及び卸売業者等26者に販売したことを確認しました(別紙1,2参照)。",
+        "以下「基準」という。",
+        "第3条第2項の表の「原料原産地名」の項及び第9条第1項第13号の規定に違反するものです(別紙3参照)。",
+        "このため、農林水産省は、オリザ油化に対し、法第6条第1項の規定に基づき、次の内容の指示を行いました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "法人番号5180001082362。以下「オリザ油化」という。が、食用こめ油の原料原産地名について、国産米ぬかから製造した原料こめ油に外国産の原料こめ油が混入した原材料を使用したにもかかわらず、「国産」と表示するなどの事実と異なる表示をし、一般消費者及び卸売業者等に販売したことを確認しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "法人番号5180001082362。",
+            "以下「オリザ油化」という。",
+            "が、食用こめ油の原料原産地名について、国産米ぬかから製造した原料こめ油に外国産の原料こめ油が混入した原材料を使用したにもかかわらず、「国産」と表示するなどの事実と異なる表示をし、一般消費者及び卸売業者等に販売したことを確認しました。",
+            "このため、本日、オリザ油化に対し、食品表示法に基づき、表示の是正と併せて、原因の究明・分析の徹底、再発防止対策の実施等について指示を行いました。",
+            "以下「法」という。",
+            "第8条第2項の規定に基づき、また、独立行政法人農林水産消費安全技術センター名古屋センターが、法第9条第1項の規定に基づき、令和8年7月13日から12月2日までの間、オリザ油化に対し立入検査等を行いました。",
+            "この結果、農林水産省は、オリザ油化が、自ら製造した食用こめ油(商品名「国産玄米油600g」ほか3商品)について、国産米ぬかから製造した原料こめ油にベトナム、タイ又はインド産の原料こめ油が混入した原材料を使用したにもかかわらず、原料原産地名に「国産」と、また、一括表示欄外に「国産」などと事実と異なる表示をし、少なくとも令和7年5月16日から令和8年6月12日までの間に、合計18,224本を一般消費者及び卸売業者等26者に販売したことを確認しました(別紙1,2参照)。",
+            "以下「基準」という。",
+            "第3条第2項の表の「原料原産地名」の項及び第9条第1項第13号の規定に違反するものです(別紙3参照)。",
+            "このため、農林水産省は、オリザ油化に対し、法第6条第1項の規定に基づき、次の内容の指示を行いました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-22T14:00:00+09:00",
+          "text": "農林水産省 報道発表資料の公開情報を確認",
+          "source": "農林水産省 報道発表資料"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "農林水産省 報道発表資料",
+          "publisherId": "maff",
+          "links": [
+            {
+              "title": "オリザ油化株式会社における食用こめ油の不適正表示に対する措置について",
+              "url": "https://www.maff.go.jp/j/press/syouan/kansa/261222_1.html",
+              "publishedAt": "2026-12-22T14:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T14:00:00+09:00",
+          "keyPoints": [
+            "農林水産省 報道発表資料の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "12d803bda3eca36c",
+      "slug": "2026-12-22-18-12d803bd",
+      "publishedAt": "2026-12-22T14:00:00+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "株式会社瀬戸水産における生鮮水産物（あわび）の不適正表示に対する措置について",
+      "dek": "12月22日 14:00更新。法人番号8470001010555。",
+      "summary": "法人番号8470001010555。以下「瀬戸水産」という。が、生鮮水産物(あわび)について、原産地が韓国産であることを表示せず、ふるさと納税返礼品として販売したことなどの不適正な行為を確認しました。このため、本日、瀬戸水産に対し、食品表示法に基づき、表示の是正と併せて、原因の究明・分析の徹底、再発防止対策の実施等について指示を行いました。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "株式会社瀬戸水産における生鮮水産物あわびの不適正表示に対する措置について"
+      ],
+      "facts": [
+        "法人番号8470001010555。",
+        "以下「瀬戸水産」という。",
+        "が、生鮮水産物(あわび)について、原産地が韓国産であることを表示せず、ふるさと納税返礼品として販売したことなどの不適正な行為を確認しました。",
+        "このため、本日、瀬戸水産に対し、食品表示法に基づき、表示の是正と併せて、原因の究明・分析の徹底、再発防止対策の実施等について指示を行いました。",
+        "以下「法」という。",
+        "第8条第2項の規定に基づく立入検査等を行いました。",
+        "この結果、農林水産省は、瀬戸水産が、養殖あわび(商品名:オリーブアワビ)について、次の行為を行っていたことを確認しました(別紙1、2参照)。",
+        "(1) 原産地が「韓国産」であることを表示せず、少なくとも令和6年4月8日から令和8年10月20日までの間に513.5kgをふるさと納税返礼品として香川県三豊市に販売したこと。",
+        "(2) 原産地が「韓国産」であること及び「養殖」であることを表示せず、少なくとも令和6年8月6日から令和8年8月25日までの間に12.5kgを一般消費者向け商品として中間流通業者1社に販売したこと。",
+        "(3) 原産地が「韓国産」であること及び「養殖」であることを表示せず、少なくとも令和6年8月20日から令和8年1月19日までの間に57.75kgを一般消費者に販売したこと。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "法人番号8470001010555。以下「瀬戸水産」という。が、生鮮水産物(あわび)について、原産地が韓国産であることを表示せず、ふるさと納税返礼品として販売したことなどの不適正な行為を確認しました。このため、本日、瀬戸水産に対し、食品表示法に基づき、表示の是正と併せて、原因の究明・分析の徹底、再発防止対策の実施等について指示を行いました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "法人番号8470001010555。",
+            "以下「瀬戸水産」という。",
+            "が、生鮮水産物(あわび)について、原産地が韓国産であることを表示せず、ふるさと納税返礼品として販売したことなどの不適正な行為を確認しました。",
+            "このため、本日、瀬戸水産に対し、食品表示法に基づき、表示の是正と併せて、原因の究明・分析の徹底、再発防止対策の実施等について指示を行いました。",
+            "以下「法」という。",
+            "第8条第2項の規定に基づく立入検査等を行いました。",
+            "この結果、農林水産省は、瀬戸水産が、養殖あわび(商品名:オリーブアワビ)について、次の行為を行っていたことを確認しました(別紙1、2参照)。",
+            "(1) 原産地が「韓国産」であることを表示せず、少なくとも令和6年4月8日から令和8年10月20日までの間に513.5kgをふるさと納税返礼品として香川県三豊市に販売したこと。",
+            "(2) 原産地が「韓国産」であること及び「養殖」であることを表示せず、少なくとも令和6年8月6日から令和8年8月25日までの間に12.5kgを一般消費者向け商品として中間流通業者1社に販売したこと。",
+            "(3) 原産地が「韓国産」であること及び「養殖」であることを表示せず、少なくとも令和6年8月20日から令和8年1月19日までの間に57.75kgを一般消費者に販売したこと。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-22T14:00:00+09:00",
+          "text": "農林水産省 報道発表資料の公開情報を確認",
+          "source": "農林水産省 報道発表資料"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "農林水産省 報道発表資料",
+          "publisherId": "maff",
+          "links": [
+            {
+              "title": "株式会社瀬戸水産における生鮮水産物（あわび）の不適正表示に対する措置について",
+              "url": "https://www.maff.go.jp/j/press/syouan/kansa/261222.html",
+              "publishedAt": "2026-12-22T14:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T14:00:00+09:00",
+          "keyPoints": [
+            "農林水産省 報道発表資料の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "6eb5dcb9c52e75ae",
+      "slug": "2026-12-22-18-6eb5dcb9",
+      "publishedAt": "2026-12-22T13:10:00+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "関税・外国為替等審議会 関税分科会 特殊関税部会（令和8年11月20日開催）議事録",
+      "dek": "12月22日 13:10更新。委員の皆様におかれましては、御多用のところ御出席をいただきまして、誠にありがとうございます。",
+      "summary": "委員の皆様におかれましては、御多用のところ御出席をいただきまして、誠にありがとうございます。特殊関税部会長の阿部でございます。本日はどうぞよろしくお願いいたします。それでは、本日の議事に入らせていただきたいと存じます。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "関税外国為替等審議会関税分科会特殊関税部会令和8年11月20日開催議事録"
+      ],
+      "facts": [
+        "委員の皆様におかれましては、御多用のところ御出席をいただきまして、誠にありがとうございます。",
+        "特殊関税部会長の阿部でございます。",
+        "本日はどうぞよろしくお願いいたします。",
+        "それでは、本日の議事に入らせていただきたいと存じます。",
+        "本日の議題は、議事日程のとおりでございます。",
+        "まず、「大韓民国産及び中華人民共和国産溶融亜鉛めっき鋼帯及び鋼板に対する不当廉売関税の課税」に関して、資料1-1のとおり、また、「大韓民国産及び台湾産ビスフェノールAに対する不当廉売関税の課税」に関して、資料1-2のとおり、それぞれ不当廉売関税の課税について、さらに「大韓民国産及び中華人民共和国産水酸化カリウムに対する不当廉売関税の課税期間の延長」に関して、資料1-3のとおり、不当廉売関税を課する期間の延長について財務大臣から当審議会に諮問がなされております。",
+        "これを受けて、本件が当部会に付託されております。",
+        "本件につきましては、委員の皆様方に御審議いただいた後に答申の取りまとめを行いたいと存じますので、どうぞよろしくお願い申し上げます。",
+        "本日の議題は、お手元の議事日程のとおりでございます。",
+        "まず、暫定税率の適用期限の見直し・延長、少額輸入貨物に係る簡易税率の見直し、入国者の輸入する加熱式たばこに係る簡易税率の見直し、特恵関税に係る原産地手続の見直しについて、財務省からの説明を受け、審議を行いたいと思います。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "委員の皆様におかれましては、御多用のところ御出席をいただきまして、誠にありがとうございます。特殊関税部会長の阿部でございます。本日はどうぞよろしくお願いいたします。それでは、本日の議事に入らせていただきたいと存じます。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "委員の皆様におかれましては、御多用のところ御出席をいただきまして、誠にありがとうございます。",
+            "特殊関税部会長の阿部でございます。",
+            "本日はどうぞよろしくお願いいたします。",
+            "それでは、本日の議事に入らせていただきたいと存じます。",
+            "本日の議題は、議事日程のとおりでございます。",
+            "まず、「大韓民国産及び中華人民共和国産溶融亜鉛めっき鋼帯及び鋼板に対する不当廉売関税の課税」に関して、資料1-1のとおり、また、「大韓民国産及び台湾産ビスフェノールAに対する不当廉売関税の課税」に関して、資料1-2のとおり、それぞれ不当廉売関税の課税について、さらに「大韓民国産及び中華人民共和国産水酸化カリウムに対する不当廉売関税の課税期間の延長」に関して、資料1-3のとおり、不当廉売関税を課する期間の延長について財務大臣から当審議会に諮問がなされております。",
+            "これを受けて、本件が当部会に付託されております。",
+            "本件につきましては、委員の皆様方に御審議いただいた後に答申の取りまとめを行いたいと存じますので、どうぞよろしくお願い申し上げます。",
+            "本日の議題は、お手元の議事日程のとおりでございます。",
+            "まず、暫定税率の適用期限の見直し・延長、少額輸入貨物に係る簡易税率の見直し、入国者の輸入する加熱式たばこに係る簡易税率の見直し、特恵関税に係る原産地手続の見直しについて、財務省からの説明を受け、審議を行いたいと思います。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-22T13:10:00+09:00",
+          "text": "財務省 政策・経済発表の公開情報を確認",
+          "source": "財務省 政策・経済発表"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "財務省 政策・経済発表",
+          "publisherId": "mof",
+          "links": [
+            {
+              "title": "関税・外国為替等審議会 関税分科会 特殊関税部会（令和8年11月20日開催）議事録",
+              "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_tokusyu/proceedings/kanb20261120.html",
+              "publishedAt": "2026-12-22T13:10:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "関税・外国為替等審議会 関税分科会（令和8年11月20日開催）議事録",
+              "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261120.html",
+              "publishedAt": "2026-12-22T13:10:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T13:10:00+09:00",
+          "keyPoints": [
+            "財務省 政策・経済発表の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 2,
+      "freshSourceCount": 2,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "43612092d0ac4b27",
+      "slug": "2026-12-22-18-43612092",
+      "publishedAt": "2026-12-22T17:59:00+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
+      "dek": "アメリカ連邦議会は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案を可決しました。",
+      "summary": "アメリカ連邦議会は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案を可決しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "アメリカ連邦議会は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案を可決しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカ連邦議会は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案を可決しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "アメリカ連邦議会は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案を可決しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-22T17:59:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
+              "publishedAt": "2026-12-22T17:59:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T17:59:00+09:00",
+          "keyPoints": [
+            "アメリカ連邦議会は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案を可決しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "b1c2a09d2454179d",
+      "slug": "2026-12-22-18-b1c2a09d",
+      "publishedAt": "2026-12-22T17:38:00+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "初場所で3連覇目指す横綱 大の里「来年は全勝優勝を」",
+      "dek": "来月10日に初日を迎える大相撲初場所で自身初の3連覇を目指す横綱・大の里が、「来年は全勝優勝をしたい」と抱負を語りました。",
+      "summary": "来月10日に初日を迎える大相撲初場所で自身初の3連覇を目指す横綱・大の里が、「来年は全勝優勝をしたい」と抱負を語りました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "来月10日に初日を迎える大相撲初場所で自身初の3連覇を目指す横綱・大の里が、「来年は全勝優勝をしたい」と抱負を語りました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "来月10日に初日を迎える大相撲初場所で自身初の3連覇を目指す横綱・大の里が、「来年は全勝優勝をしたい」と抱負を語りました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "来月10日に初日を迎える大相撲初場所で自身初の3連覇を目指す横綱・大の里が、「来年は全勝優勝をしたい」と抱負を語りました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-22T17:38:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "初場所で3連覇目指す横綱 大の里「来年は全勝優勝を」",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261222de95803",
+              "publishedAt": "2026-12-22T17:38:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T17:38:00+09:00",
+          "keyPoints": [
+            "来月10日に初日を迎える大相撲初場所で自身初の3連覇を目指す横綱・大の里が、「来年は全勝優勝をしたい」と抱負を語りました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "a77307d11932a42b",
+      "slug": "2026-12-22-18-a77307d1",
+      "publishedAt": "2026-12-22T17:35:59+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "イラクで車にドローン攻撃、4人死亡、米関与？ イランでも車爆発",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-22T17:35:59+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "イラクで車にドローン攻撃、4人死亡、米関与？ イランでも車爆発",
+              "url": "https://www.asahi.com/articles/ASVDQ2JHTVDQUHBI010M.html",
+              "publishedAt": "2026-12-22T17:35:59+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T17:35:59+09:00",
+          "keyPoints": [
+            "イラクで車にドローン攻撃、4人死亡、米関与？ イランでも車爆発"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "7c8e9bc25e43bd2a",
+      "slug": "2026-12-22-18-7c8e9bc2",
+      "publishedAt": "2026-12-22T17:26:57+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "宇宙の安全守る防衛省の衛星、2月27日にH3ロケットで打ち上げへ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-22T17:26:57+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "宇宙の安全守る防衛省の衛星、2月27日にH3ロケットで打ち上げへ",
+              "url": "https://www.asahi.com/articles/ASVDQ2JHCVDQUTFL00PM.html",
+              "publishedAt": "2026-12-22T17:26:57+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T17:26:57+09:00",
+          "keyPoints": [
+            "宇宙の安全守る防衛省の衛星、2月27日にH3ロケットで打ち上げへ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "6b554ce6425a3e93",
+      "slug": "2026-12-22-18-6b554ce6",
+      "publishedAt": "2026-12-22T17:24:23+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "巨人 ドラフト1位 織田翔希投手が入団会見「愛される選手に」",
+      "dek": "プロ野球、巨人にドラフト1位で指名され、入団することが決まった横浜高校の織田翔希投手が球団施設の見学と入団の記者会見を行い、「誰からも応援され、愛される選手になりたい」と意気込みを述べました。",
+      "summary": "プロ野球、巨人にドラフト1位で指名され、入団することが決まった横浜高校の織田翔希投手が球団施設の見学と入団の記者会見を行い、「誰からも応援され、愛される選手になりたい」と意気込みを述べました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プロ野球、巨人にドラフト1位で指名され、入団することが決まった横浜高校の織田翔希投手が球団施設の見学と入団の記者会見を行い、「誰からも応援され、愛される選手になりたい」と意気込みを述べました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プロ野球、巨人にドラフト1位で指名され、入団することが決まった横浜高校の織田翔希投手が球団施設の見学と入団の記者会見を行い、「誰からも応援され、愛される選手になりたい」と意気込みを述べました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プロ野球、巨人にドラフト1位で指名され、入団することが決まった横浜高校の織田翔希投手が球団施設の見学と入団の記者会見を行い、「誰からも応援され、愛される選手になりたい」と意気込みを述べました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-22T17:24:23+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "巨人 ドラフト1位 織田翔希投手が入団会見「愛される選手に」",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261222de95646",
+              "publishedAt": "2026-12-22T17:24:23+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T17:24:23+09:00",
+          "keyPoints": [
+            "プロ野球、巨人にドラフト1位で指名され、入団することが決まった横浜高校の織田翔希投手が球団施設の見学と入団の記者会見を行い、「誰からも応援され、愛される選手になりたい」と意気込みを述べました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "c9c70ee5b8e6f0f6",
+      "slug": "2026-12-22-18-c9c70ee5",
+      "publishedAt": "2026-12-22T17:20:19+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "NTT、次世代暗号への移行を支援 高性能AIでセキュリティーに懸念広がる",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-22T17:20:19+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "NTT、次世代暗号への移行を支援 高性能AIでセキュリティーに懸念広がる",
+              "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004299",
+              "publishedAt": "2026-12-22T17:20:19+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T17:20:19+09:00",
+          "keyPoints": [
+            "NTT、次世代暗号への移行を支援 高性能AIでセキュリティーに懸念広がる"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "1175ec4d2d79a889",
+      "slug": "2026-12-22-18-1175ec4d",
+      "publishedAt": "2026-12-22T17:07:33+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "金正恩氏「核戦力の強化堅持」、新型兵器の装備も表明 党中央委総会",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-22T17:07:33+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "金正恩氏「核戦力の強化堅持」、新型兵器の装備も表明 党中央委総会",
+              "url": "https://www.asahi.com/articles/ASVDP7S4SVDPUHBI008M.html",
+              "publishedAt": "2026-12-22T17:07:33+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T17:07:33+09:00",
+          "keyPoints": [
+            "金正恩氏「核戦力の強化堅持」、新型兵器の装備も表明 党中央委総会"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "951efaa83834087b",
+      "slug": "2026-12-22-18-951efaa8",
+      "publishedAt": "2026-12-22T15:41:02+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "「e-Tax」26日に一時停止 セコムトラストのサーバ証明書更新 失効ギリギリで",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-22T15:41:02+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "「e-Tax」26日に一時停止 セコムトラストのサーバ証明書更新 失効ギリギリで",
+              "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004294",
+              "publishedAt": "2026-12-22T15:41:02+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T15:41:02+09:00",
+          "keyPoints": [
+            "「e-Tax」26日に一時停止 セコムトラストのサーバ証明書更新 失効ギリギリで"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "20fbc2f676b8812f",
+      "slug": "2026-12-22-18-20fbc2f6",
+      "publishedAt": "2026-12-22T14:20:32+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "「花嫁のれん～能登に笑顔の花よ咲け～」 昼ドラ12年ぶり特別編 羽田おかみ",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-22T14:20:32+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "「花嫁のれん～能登に笑顔の花よ咲け～」 昼ドラ12年ぶり特別編 羽田おかみ",
+              "url": "https://mainichi.jp/articles/20261222/dde/012/200/005000c",
+              "publishedAt": "2026-12-22T14:20:32+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T14:20:32+09:00",
+          "keyPoints": [
+            "「花嫁のれん～能登に笑顔の花よ咲け～」 昼ドラ12年ぶり特別編 羽田おかみ"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "69fb9f051b53f2a4",
+      "slug": "2026-12-22-18-69fb9f05",
+      "publishedAt": "2026-12-22T14:05:38+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "特集ワイド:酒場と人生の彩りは今－ ああ演歌は冬景色",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-22T14:05:38+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "特集ワイド:酒場と人生の彩りは今－ ああ演歌は冬景色",
+              "url": "https://mainichi.jp/articles/20261222/dde/018/200/014000c",
+              "publishedAt": "2026-12-22T14:05:38+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T14:05:38+09:00",
+          "keyPoints": [
+            "特集ワイド:酒場と人生の彩りは今－ ああ演歌は冬景色"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "b9840a097103399b",
+      "slug": "2026-12-22-18-b9840a09",
+      "publishedAt": "2026-12-22T13:38:23+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "フォーカス:石田莉子 ドラマ「国民クイズ」川井麻里役 感情あふれる時が好き",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-22T13:38:23+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "フォーカス:石田莉子 ドラマ「国民クイズ」川井麻里役 感情あふれる時が好き",
+              "url": "https://mainichi.jp/articles/20261222/dde/012/200/006000c",
+              "publishedAt": "2026-12-22T13:38:23+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T13:38:23+09:00",
+          "keyPoints": [
+            "フォーカス:石田莉子 ドラマ「国民クイズ」川井麻里役 感情あふれる時が好き"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "c47f68afbdff74aa",
+      "slug": "2026-12-22-18-c47f68af",
+      "publishedAt": "2026-12-22T13:36:40+09:00",
+      "updatedAt": "2026-12-23T01:28:14.625671+09:00",
+      "title": "PayPay、推奨iOSを「16以上」から「18以上の最新版」に引き上げ 安全対策で",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-22T13:36:40+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-23T01:28:14.625671+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "PayPay、推奨iOSを「16以上」から「18以上の最新版」に引き上げ 安全対策で",
+              "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004288",
+              "publishedAt": "2026-12-22T13:36:40+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-22T13:36:40+09:00",
+          "keyPoints": [
+            "PayPay、推奨iOSを「16以上」から「18以上の最新版」に引き上げ 安全対策で"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    }
+  ]
+}
