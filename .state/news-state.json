@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-22T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-22-18",
+  "lastCompletedEnd": "2026-12-23T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-23-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -36905,7 +36905,95 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/22/2000004288"
       ]
+    },
+    {
+      "editionId": "2026-12-23-06",
+      "title": "東京都気象解説情報落雷・突風",
+      "publishedAt": "2026-12-23T05:02:11+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261222200211_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-06",
+      "title": "茨城県における豚熱の患畜の確認国内111例目及び農林水産省豚熱・アフリカ豚熱防疫対策本部の持ち回り開催について",
+      "publishedAt": "2026-12-22T22:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261222.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-06",
+      "title": "マラドーナ氏死亡時の医師ら未必の故意の殺人罪で実刑判決",
+      "publishedAt": "2026-12-23T05:39:07+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96025"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-06",
+      "title": "ウクライナ国産弾道ミサイル初めて100の成果量産化進むか",
+      "publishedAt": "2026-12-23T05:34:20+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDQ651TVDQUHBI038M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-06",
+      "title": "キューバ沖でアメリカ軍演習軍事圧力強める動きに緊張高まる",
+      "publishedAt": "2026-12-23T05:06:13+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96024"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-06",
+      "title": "高校改革を国が後押し予算案に1千億円文科省交付金は先送り",
+      "publishedAt": "2026-12-23T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDQ3J3GVDQUTIL028M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-06",
+      "title": "視聴室",
+      "publishedAt": "2026-12-23T02:04:54+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261223/ddm/018/200/011000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-06",
+      "title": "テレビ岩手と岩手めんこいテレビ系列越え統合へ初の1局2波",
+      "publishedAt": "2026-12-22T23:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDQ4R65VDQUCVL04FM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-06",
+      "title": "岩手で異なる系列の民放2社初の経営統合へ",
+      "publishedAt": "2026-12-22T21:13:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95960"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-06",
+      "title": "メルカリの出品をmuseへお願いできるように価格変更も20以内ならお任せ可能",
+      "publishedAt": "2026-12-22T20:26:14+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/22/2000004308"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-06",
+      "title": "aiに買い物を頼む人何を買っている最多は日用品ai専用カードの提供2週間で見えた課題も",
+      "publishedAt": "2026-12-22T19:02:39+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/22/2000004303"
+      ]
     }
   ],
-  "updatedAt": "2026-12-23T01:28:14.625671+09:00"
+  "updatedAt": "2026-12-23T09:51:11.763696+09:00"
 }
