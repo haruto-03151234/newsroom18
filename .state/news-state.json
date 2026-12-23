@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-23T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-23-06",
+  "lastCompletedEnd": "2026-12-23T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-23-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -36993,7 +36993,87 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/22/2000004303"
       ]
+    },
+    {
+      "editionId": "2026-12-23-12",
+      "title": "愛知県豊橋市で発生した高病原性鳥インフルエンザ国内3例目4例目に係る移動制限の解除について",
+      "publishedAt": "2026-12-23T10:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261223.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-12",
+      "title": "米大統領イラン対応直近の計画ないイスラエル首相と会談",
+      "publishedAt": "2026-12-23T11:53:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96019"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-12",
+      "title": "スペースxロケット上下のダブルキャッチ初成功再使用へ前進",
+      "publishedAt": "2026-12-23T11:18:35+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDR0GSYVDRUHBI00CM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-12",
+      "title": "metranthropicのai監視体制を独立評価aiが開発を妨害する恐れ",
+      "publishedAt": "2026-12-23T11:16:25+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/23/2000004323"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-12",
+      "title": "俳優のクリント・イーストウッドさん死去96歳許されざる者",
+      "publishedAt": "2026-12-23T11:12:19+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDR0P75VDRUCVL00GM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-12",
+      "title": "不正アクセス受けた企業1322年で4ポイントの急増対策はソフト導入",
+      "publishedAt": "2026-12-23T10:55:26+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/23/2000004322"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-12",
+      "title": "ミャンマーアウン・サン・スー・チー氏対応に苦慮日本政府",
+      "publishedAt": "2026-12-23T10:51:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261222de95588"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-12",
+      "title": "スペースxの大型宇宙船ロケットと宇宙船の回収に初めて成功",
+      "publishedAt": "2026-12-23T10:21:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96050"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-12",
+      "title": "ユナイテッドアローズ約542万人の個人情報漏えいクレカ情報の一部もec管理・分析システムに不正アクセス",
+      "publishedAt": "2026-12-23T08:42:04+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/23/2000004320"
+      ]
+    },
+    {
+      "editionId": "2026-12-23-12",
+      "title": "放課後の移動どうする中学部活動一律にはできない各地の対応策",
+      "publishedAt": "2026-12-23T07:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDL0HJGVDLUTQP014M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-23T09:51:11.763696+09:00"
+  "updatedAt": "2026-12-23T18:24:19.166703+09:00"
 }
