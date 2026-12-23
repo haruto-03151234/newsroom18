@@ -1,0 +1,881 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-24T01:15:59.413109+09:00",
+  "summary": "対象時間帯の5配信元のニュースを12本に整理しました。うち重要ニュースは2本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-23-18",
+    "date": "2026-12-23",
+    "slot": "18:00",
+    "label": "夕方6時版"
+  },
+  "coverage": {
+    "from": "2026-12-23T12:00:00+09:00",
+    "to": "2026-12-23T18:00:00+09:00",
+    "start": "2026-12-23T12:00:00+09:00",
+    "end": "2026-12-23T18:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月23日 12:00〜12月23日 18:00"
+  },
+  "stats": {
+    "articleCount": 12,
+    "categoryCounts": {
+      "経済": 2,
+      "海外": 3,
+      "スポーツ": 2,
+      "テクノロジー": 3,
+      "エンタメ": 1,
+      "社会": 1
+    },
+    "sourceCount": 12,
+    "publisherCount": 5,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 3,
+      "maff": 2,
+      "mainichi": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "feature": 1,
+      "brief": 11
+    },
+    "feedFailureCount": 3
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories",
+    "農林水産省 報道発表資料"
+  ],
+  "articles": [
+    {
+      "id": "5b0c195e8dcbfdf2",
+      "slug": "2026-12-23-18-5b0c195e",
+      "publishedAt": "2026-12-23T14:00:00+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "令和8砂糖年度の「砂糖及び異性化糖の需給見通し」について",
+      "dek": "12月23日 14:00更新。プレスリリース 〇令和8砂糖年度1月から3月期の分蜜糖の消費は404.0千トン、異性化糖の消費178.2千トンと見通す。",
+      "summary": "プレスリリース 〇令和8砂糖年度1月から3月期の分蜜糖の消費は404.0千トン、異性化糖の消費178.2千トンと見通す。農林水産省は、砂糖等に関して適切な価格調整を図るため、令和8砂糖年度及び同年度1月から3月期における砂糖及び異性化糖の需給見通しを作成しましたのでお知らせします。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "令和8砂糖年度の砂糖及び異性化糖の需給見通しについて"
+      ],
+      "facts": [
+        "プレスリリース 〇令和8砂糖年度1月から3月期の分蜜糖の消費は404.0千トン、異性化糖の消費178.2千トンと見通す。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "農林水産省は、砂糖等に関して適切な価格調整を図るため、令和8砂糖年度及び同年度1月から3月期における砂糖及び異性化糖の需給見通しを作成しましたのでお知らせします。",
+        "農林水産省は、「砂糖及びでん粉の価格調整に関する法律」(昭和40年法律第109号)により、砂糖等に関して適切な価格調整を図るため、四半期毎に砂糖及び異性化糖の需給見通しを作成しています。",
+        "この需給見通しは、今後の消費量と供給量の見通しを示すことによって、関係者(生産者、製造業者、実需者)等に役立ててもらうものです。",
+        "(1)分蜜糖の消費量見通し 令和8砂糖年度の分蜜糖の消費量の見通しは、近年の消費動向等を総合的に勘案し、1,750千トン(対前年+0.9%、+16千トン)と見込んでいます。",
+        "1月から3月期の見通しは、近年の四半期別消費動向を踏まえ404.0千トンと見込んでいます。",
+        "(2)含蜜糖の消費量見通し 令和8砂糖年度の含蜜糖の消費量の見通しは、近年の消費動向等を総合的に勘案し、37千トン(対前年同)と見込んでいます。"
+      ],
+      "body": [
+        "プレスリリース 〇令和8砂糖年度1月から3月期の分蜜糖の消費は404.0千トン、異性化糖の消費178.2千トンと見通す。農林水産省は、砂糖等に関して適切な価格調整を図るため、令和8砂糖年度及び同年度1月から3月期における砂糖及び異性化糖の需給見通しを作成しましたのでお知らせします。",
+        "農林水産省は、「砂糖及びでん粉の価格調整に関する法律」(昭和40年法律第109号)により、砂糖等に関して適切な価格調整を図るため、四半期毎に砂糖及び異性化糖の需給見通しを作成しています。",
+        "この需給見通しは、今後の消費量と供給量の見通しを示すことによって、関係者(生産者、製造業者、実需者)等に役立ててもらうものです。",
+        "(1)分蜜糖の消費量見通し 令和8砂糖年度の分蜜糖の消費量の見通しは、近年の消費動向等を総合的に勘案し、1,750千トン(対前年+0.9%、+16千トン)と見込んでいます。",
+        "1月から3月期の見通しは、近年の四半期別消費動向を踏まえ404.0千トンと見込んでいます。",
+        "(2)含蜜糖の消費量見通し 令和8砂糖年度の含蜜糖の消費量の見通しは、近年の消費動向等を総合的に勘案し、37千トン(対前年同)と見込んでいます。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プレスリリース 〇令和8砂糖年度1月から3月期の分蜜糖の消費は404.0千トン、異性化糖の消費178.2千トンと見通す。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "農林水産省は、砂糖等に関して適切な価格調整を図るため、令和8砂糖年度及び同年度1月から3月期における砂糖及び異性化糖の需給見通しを作成しましたのでお知らせします。",
+            "農林水産省は、「砂糖及びでん粉の価格調整に関する法律」(昭和40年法律第109号)により、砂糖等に関して適切な価格調整を図るため、四半期毎に砂糖及び異性化糖の需給見通しを作成しています。",
+            "この需給見通しは、今後の消費量と供給量の見通しを示すことによって、関係者(生産者、製造業者、実需者)等に役立ててもらうものです。",
+            "(1)分蜜糖の消費量見通し 令和8砂糖年度の分蜜糖の消費量の見通しは、近年の消費動向等を総合的に勘案し、1,750千トン(対前年+0.9%、+16千トン)と見込んでいます。",
+            "1月から3月期の見通しは、近年の四半期別消費動向を踏まえ404.0千トンと見込んでいます。",
+            "(2)含蜜糖の消費量見通し 令和8砂糖年度の含蜜糖の消費量の見通しは、近年の消費動向等を総合的に勘案し、37千トン(対前年同)と見込んでいます。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-23T14:00:00+09:00",
+          "text": "農林水産省 報道発表資料の公開情報を確認",
+          "source": "農林水産省 報道発表資料"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "農林水産省 報道発表資料",
+          "publisherId": "maff",
+          "links": [
+            {
+              "title": "令和8砂糖年度の「砂糖及び異性化糖の需給見通し」について",
+              "url": "https://www.maff.go.jp/j/press/nousan/chiiki/261223.html",
+              "publishedAt": "2026-12-23T14:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T14:00:00+09:00",
+          "keyPoints": [
+            "農林水産省 報道発表資料の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "d720503166f0dc97",
+      "slug": "2026-12-23-18-d7205031",
+      "publishedAt": "2026-12-23T13:00:00+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "インバウンド拡大に取り組む地方公共団体の支援対象地域（第2期）を決定しました。",
+      "dek": "プレスリリース 〇インバウンド拡大チーム支援対象となる地域（第2期）は、石川県（全域）と鶴岡市（山形県）に決定。",
+      "summary": "プレスリリース 〇インバウンド拡大チーム支援対象となる地域（第2期）は、石川県（全域）と鶴岡市（山形県）に決定。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "プレスリリース 〇インバウンド拡大チーム支援対象となる地域（第2期）は、石川県（全域）と鶴岡市（山形県）に決定。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "プレスリリース 〇インバウンド拡大チーム支援対象となる地域（第2期）は、石川県（全域）と鶴岡市（山形県）に決定。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プレスリリース 〇インバウンド拡大チーム支援対象となる地域（第2期）は、石川県（全域）と鶴岡市（山形県）に決定。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-23T13:00:00+09:00",
+          "text": "農林水産省 報道発表資料の公開情報を確認",
+          "source": "農林水産省 報道発表資料"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "農林水産省 報道発表資料",
+          "publisherId": "maff",
+          "links": [
+            {
+              "title": "インバウンド拡大に取り組む地方公共団体の支援対象地域（第2期）を決定しました。",
+              "url": "https://www.maff.go.jp/j/press/shokuhin/wasyoku/261223.html",
+              "publishedAt": "2026-12-23T13:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T13:00:00+09:00",
+          "keyPoints": [
+            "農林水産省 報道発表資料の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "38e42ede43c19228",
+      "slug": "2026-12-23-18-38e42ede",
+      "publishedAt": "2026-12-23T17:39:00+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "韓国政府 行政機関の地方移転で「中央銀行の移転」も発表",
+      "dek": "韓国の首都・ソウルへの一極集中を是正するため、行政機関の地方移転を進めている韓国政府は23日、中央銀行も移転させると発表しました。",
+      "summary": "韓国の首都・ソウルへの一極集中を是正するため、行政機関の地方移転を進めている韓国政府は23日、中央銀行も移転させると発表しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "韓国の首都・ソウルへの一極集中を是正するため、行政機関の地方移転を進めている韓国政府は23日、中央銀行も移転させると発表しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "韓国の首都・ソウルへの一極集中を是正するため、行政機関の地方移転を進めている韓国政府は23日、中央銀行も移転させると発表しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "韓国の首都・ソウルへの一極集中を是正するため、行政機関の地方移転を進めている韓国政府は23日、中央銀行も移転させると発表しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-23T17:39:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "韓国政府 行政機関の地方移転で「中央銀行の移転」も発表",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261223de96299",
+              "publishedAt": "2026-12-23T17:39:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T17:39:00+09:00",
+          "keyPoints": [
+            "韓国の首都・ソウルへの一極集中を是正するため、行政機関の地方移転を進めている韓国政府は23日、中央銀行も移転させると発表しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "0c7c513feb1e1d48",
+      "slug": "2026-12-23-18-0c7c513f",
+      "publishedAt": "2026-12-23T17:00:00+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "小学生の全国大会を「補欠ゼロ」に JFAが進める脱・勝利至上主義",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-23T17:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "小学生の全国大会を「補欠ゼロ」に JFAが進める脱・勝利至上主義",
+              "url": "https://www.asahi.com/articles/ASVDQ2HG9VDQUTQP01LM.html",
+              "publishedAt": "2026-12-23T17:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T17:00:00+09:00",
+          "keyPoints": [
+            "小学生の全国大会を「補欠ゼロ」に JFAが進める脱・勝利至上主義"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "503bd02aa2a40c87",
+      "slug": "2026-12-23-18-503bd02a",
+      "publishedAt": "2026-12-23T15:35:00+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "NBA ラスベガスに新球団が誕生へ シアトルでの新球団も有力視",
+      "dek": "NBA＝アメリカプロバスケットボールは、新たにネバダ州ラスベガスを本拠地とする新球団を創設し、2029年秋に始まるシーズンを目標にリーグに加えることを理事会で承認しました。",
+      "summary": "NBA＝アメリカプロバスケットボールは、新たにネバダ州ラスベガスを本拠地とする新球団を創設し、2029年秋に始まるシーズンを目標にリーグに加えることを理事会で承認しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "NBA＝アメリカプロバスケットボールは、新たにネバダ州ラスベガスを本拠地とする新球団を創設し、2029年秋に始まるシーズンを目標にリーグに加えることを理事会で承認しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "NBA＝アメリカプロバスケットボールは、新たにネバダ州ラスベガスを本拠地とする新球団を創設し、2029年秋に始まるシーズンを目標にリーグに加えることを理事会で承認しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "NBA＝アメリカプロバスケットボールは、新たにネバダ州ラスベガスを本拠地とする新球団を創設し、2029年秋に始まるシーズンを目標にリーグに加えることを理事会で承認しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-23T15:35:00+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "NBA ラスベガスに新球団が誕生へ シアトルでの新球団も有力視",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261223de96254",
+              "publishedAt": "2026-12-23T15:35:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T15:35:00+09:00",
+          "keyPoints": [
+            "NBA＝アメリカプロバスケットボールは、新たにネバダ州ラスベガスを本拠地とする新球団を創設し、2029年秋に始まるシーズンを目標にリーグに加えることを理事会で承認しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "e4a98eced2423db1",
+      "slug": "2026-12-23-18-e4a98ece",
+      "publishedAt": "2026-12-23T15:31:52+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと”",
+      "dek": "1995年、当時の村山総理大臣が歴代の総理大臣として初めて日中戦争の発端になった盧溝橋を訪れるのに先立ち「正しい歴史認識を持つために重要なことだ」と中国側に伝えていたことが外交文書からわかりました。",
+      "summary": "1995年、当時の村山総理大臣が歴代の総理大臣として初めて日中戦争の発端になった盧溝橋を訪れるのに先立ち「正しい歴史認識を持つために重要なことだ」と中国側に伝えていたことが外交文書からわかりました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "1995年、当時の村山総理大臣が歴代の総理大臣として初めて日中戦争の発端になった盧溝橋を訪れるのに先立ち「正しい歴史認識を持つために重要なことだ」と中国側に伝えていたことが外交文書からわかりました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "1995年、当時の村山総理大臣が歴代の総理大臣として初めて日中戦争の発端になった盧溝橋を訪れるのに先立ち「正しい歴史認識を持つために重要なことだ」と中国側に伝えていたことが外交文書からわかりました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "1995年、当時の村山総理大臣が歴代の総理大臣として初めて日中戦争の発端になった盧溝橋を訪れるのに先立ち「正しい歴史認識を持つために重要なことだ」と中国側に伝えていたことが外交文書からわかりました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-23T15:31:52+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと”",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261222de95614",
+              "publishedAt": "2026-12-23T15:31:52+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T15:31:52+09:00",
+          "keyPoints": [
+            "1995年、当時の村山総理大臣が歴代の総理大臣として初めて日中戦争の発端になった盧溝橋を訪れるのに先立ち「正しい歴史認識を持つために重要なことだ」と中国側に伝えていたことが外交文書からわかりました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "876c4465165d624f",
+      "slug": "2026-12-23-18-876c4465",
+      "publishedAt": "2026-12-23T14:33:00+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "「ウマ娘」サービス再開 予告通り2週間でAWSに移行",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-23T14:33:00+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "「ウマ娘」サービス再開 予告通り2週間でAWSに移行",
+              "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004332",
+              "publishedAt": "2026-12-23T14:33:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T14:33:00+09:00",
+          "keyPoints": [
+            "「ウマ娘」サービス再開 予告通り2週間でAWSに移行"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "886d3ecc0da8b48b",
+      "slug": "2026-12-23-18-886d3ecc",
+      "publishedAt": "2026-12-23T14:26:44+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "医師の個人情報が漏えい 日本専門医機構の委託先にサイバー攻撃 氏名や住所、パスワードなど流出の可能性",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-23T14:26:44+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "医師の個人情報が漏えい 日本専門医機構の委託先にサイバー攻撃 氏名や住所、パスワードなど流出の可能性",
+              "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004333",
+              "publishedAt": "2026-12-23T14:26:44+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T14:26:44+09:00",
+          "keyPoints": [
+            "医師の個人情報が漏えい 日本専門医機構の委託先にサイバー攻撃 氏名や住所、パスワードなど流出の可能性"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "33127ac0cec51e00",
+      "slug": "2026-12-23-18-33127ac0",
+      "publishedAt": "2026-12-23T14:16:15+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "みずほも「iOS 18未満」の対応終了へ 不正送金対策、3メガそろって「iOS更新」求める",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-23T14:16:15+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "みずほも「iOS 18未満」の対応終了へ 不正送金対策、3メガそろって「iOS更新」求める",
+              "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004331",
+              "publishedAt": "2026-12-23T14:16:15+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T14:16:15+09:00",
+          "keyPoints": [
+            "みずほも「iOS 18未満」の対応終了へ 不正送金対策、3メガそろって「iOS更新」求める"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "b8e870fe973bbedf",
+      "slug": "2026-12-23-18-b8e870fe",
+      "publishedAt": "2026-12-23T13:32:12+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "この１年:ポップス 目立ったグループ系の活躍",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-23T13:32:12+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "この１年:ポップス 目立ったグループ系の活躍",
+              "url": "https://mainichi.jp/articles/20261223/dde/012/200/008000c",
+              "publishedAt": "2026-12-23T13:32:12+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T13:32:12+09:00",
+          "keyPoints": [
+            "この１年:ポップス 目立ったグループ系の活躍"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "3e1b3357094ff854",
+      "slug": "2026-12-23-18-3e1b3357",
+      "publishedAt": "2026-12-23T12:47:46+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "コミックマーケットが手荷物確認 東京ビッグサイトの事件受け",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-23T12:47:46+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "コミックマーケットが手荷物確認 東京ビッグサイトの事件受け",
+              "url": "https://www.asahi.com/articles/ASVDR11WWVDROXIE014M.html",
+              "publishedAt": "2026-12-23T12:47:46+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T12:47:46+09:00",
+          "keyPoints": [
+            "コミックマーケットが手荷物確認 東京ビッグサイトの事件受け"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "c24cd0442daf006b",
+      "slug": "2026-12-23-18-c24cd044",
+      "publishedAt": "2026-12-23T12:01:17+09:00",
+      "updatedAt": "2026-12-24T01:15:59.413109+09:00",
+      "title": "トランプ氏、イスラエル新首相と初の首脳会談 イラン情勢など議論",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-23T12:01:17+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-24T01:15:59.413109+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "トランプ氏、イスラエル新首相と初の首脳会談 イラン情勢など議論",
+              "url": "https://www.asahi.com/articles/ASVDQ6X8VVDQUHBI002M.html",
+              "publishedAt": "2026-12-23T12:01:17+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-23T12:01:17+09:00",
+          "keyPoints": [
+            "トランプ氏、イスラエル新首相と初の首脳会談 イラン情勢など議論"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    }
+  ]
+}
