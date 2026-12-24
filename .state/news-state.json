@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-24T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-24-12",
+  "lastCompletedEnd": "2026-12-24T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-24-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -37353,7 +37353,137 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/24/2000004310"
       ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "山形県気象解説情報暴風雪・高波",
+      "publishedAt": "2026-12-24T16:40:37+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261224074038_0_VPFJ50_050000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261224080945_0_VPFJ50_060000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "東京都気象解説情報落雷・突風",
+      "publishedAt": "2026-12-24T16:11:12+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261224071113_0_VPFJ50_472000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261224073018_0_VPFJ50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "東北地方気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2026-12-24T16:07:39+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261224070740_0_VPCJ50_040000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "第20回みどりの食料システム戦略本部の開催について",
+      "publishedAt": "2026-12-24T14:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/kanbo/b_kankyo/261224.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "客引きとのいたちごっこにaiで一手名古屋市が打開へ実証実験開始",
+      "publishedAt": "2026-12-24T17:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDQ0R47VDQOIPE013M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "nbaナゲッツ八村塁12得点あげ古巣レイカーズに快勝",
+      "publishedAt": "2026-12-24T17:04:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96941"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "米特使2人際立つロシア寄り発言プーチン氏は自制してきた",
+      "publishedAt": "2026-12-24T17:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDR3TSGVDRUHBI039M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "動画ロサンゼルスクリスマスの街を彩るイルミネーション",
+      "publishedAt": "2026-12-24T16:45:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261223de96480"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "高市首相イラク首相と経済協力確認へ9年ぶり首脳会談調整",
+      "publishedAt": "2026-12-24T16:11:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96899"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "イブの夜にスーパームーン372年ぶりサンタの夜道も少し明るく",
+      "publishedAt": "2026-12-24T16:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDS1TZ3VDSULLI00CM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "キムチ食べろに不満aiの助言で母親を警察に通報韓国の小学生ai依存に懸念",
+      "publishedAt": "2026-12-24T14:40:13+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004376"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "日是・感劇",
+      "publishedAt": "2026-12-24T14:16:16+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261224/dde/018/200/006000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "評演劇ホリプロエレクトラ恨みの連鎖断ち切れるか評・濱田元子",
+      "publishedAt": "2026-12-24T14:15:36+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261224/dde/018/200/008000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "トランプ氏イーストウッドさんを称賛保守語る勇気あった",
+      "publishedAt": "2026-12-24T13:01:50+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261224/dde/007/200/022000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "じゃんぱら約78万件の個人情報漏えい一部は口座番号も委託先の開発環境経由で不正アクセス",
+      "publishedAt": "2026-12-24T12:47:28+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004373"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-18",
+      "title": "競輪の基幹システムに不正アクセス24日の全レース中止競輪公式投票ctc会員情報流出か",
+      "publishedAt": "2026-12-24T12:05:07+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004368"
+      ]
     }
   ],
-  "updatedAt": "2026-12-24T18:40:47.838989+09:00"
+  "updatedAt": "2026-12-25T01:07:20.352686+09:00"
 }
