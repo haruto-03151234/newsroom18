@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-24T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-24-06",
+  "lastCompletedEnd": "2026-12-24T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-24-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -37265,7 +37265,95 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDR435FVDRUTQP02HM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-24-12",
+      "title": "稲庭うどんをはじめとする4産品を地理的表示giとして登録",
+      "publishedAt": "2026-12-24T10:30:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/yusyutu_kokusai/chizai/261224.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-12",
+      "title": "ミャンマーの危険情報一部地域の危険レベルの引き下げ",
+      "publishedAt": "2026-12-24T09:29:00+09:00",
+      "urls": [
+        "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T105.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-12",
+      "title": "全国の競輪が中止不正アクセスで個人情報漏えいか",
+      "publishedAt": "2026-12-24T11:58:10+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96621"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-12",
+      "title": "阿部慎之助氏が編成部門で巨人復帰へフロントで松井新監督を支援",
+      "publishedAt": "2026-12-24T11:49:29+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDS0S2QVDSUTQP00HM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-12",
+      "title": "ドスパラに不正アクセス26年間分・727万人超の顧客情報漏えいか銀行口座情報も",
+      "publishedAt": "2026-12-24T11:21:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004366"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-12",
+      "title": "ジュピターが縁平原綾香さんが大阪の工科高校の校歌を制作へ",
+      "publishedAt": "2026-12-24T11:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDR2SHKVDRPTIL00FM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-12",
+      "title": "サム・アルトマンceoaiの賢さに上限を設ける連邦機関の新設を提案",
+      "publishedAt": "2026-12-24T10:51:08+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004364"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-12",
+      "title": "フィギュア五輪金のザギトワが現役引退表明秋田犬贈呈で話題",
+      "publishedAt": "2026-12-24T10:01:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96620"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-12",
+      "title": "まとめてわかるフランス大統領選挙誰が有力候補なぜ重要",
+      "publishedAt": "2026-12-24T10:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDQ4JHMVDQUHBI00CM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-12",
+      "title": "ロシアと北朝鮮の軍事協力の記念碑完成連携どこまで進むか",
+      "publishedAt": "2026-12-24T08:57:08+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96612"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-12",
+      "title": "生成aiで資料作成で大失敗漫画1週間後に生成aiで恥をかく新入社員残り4日",
+      "publishedAt": "2026-12-24T08:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004310"
+      ]
     }
   ],
-  "updatedAt": "2026-12-24T09:58:38.937882+09:00"
+  "updatedAt": "2026-12-24T18:40:47.838989+09:00"
 }
