@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-23T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-23-18",
+  "lastCompletedEnd": "2026-12-24T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-24-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -37169,7 +37169,103 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDQ6X8VVDQUHBI002M.html"
       ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "東京都気象防災速報竜巻注意",
+      "publishedAt": "2026-12-24T00:53:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261223155307_0_VPHW50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "社会保険の適用対象が拡大対象となる企業は支援制度もあります",
+      "publishedAt": "2026-12-24T00:00:00+09:00",
+      "urls": [
+        "https://www.gov-online.go.jp/article/202209/entry-10068.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "パート・アルバイトの皆さまへ社会保険の加入対象が拡大より手厚い保障が受けられます",
+      "publishedAt": "2026-12-24T00:00:00+09:00",
+      "urls": [
+        "https://www.gov-online.go.jp/article/202408/entry-6338.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "年収の壁働き控えの原因の一つに",
+      "publishedAt": "2026-12-24T00:00:00+09:00",
+      "urls": [
+        "https://www.gov-online.go.jp/article/202612/entry-11791.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "パキスタンがアフガニスタン空爆過激派対策めぐり対立深まる",
+      "publishedAt": "2026-12-24T05:58:02+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96583"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "タイ人をロシア軍のよう兵として戦闘強制か訴え相次ぐ",
+      "publishedAt": "2026-12-24T05:56:46+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96578"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "むちで50回以上たたいた逮捕の元自衛官が供述陸自3尉死亡",
+      "publishedAt": "2026-12-24T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDR26CVVDROXIE03KM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "国会閉会予算案決定へ関文科相で予算審議など懸念の声",
+      "publishedAt": "2026-12-24T04:59:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de96576"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "クリント・イーストウッドさん死去クリント・イーストウッドさん死去名俳優で名監督孤高の映画人",
+      "publishedAt": "2026-12-24T02:44:48+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261224/ddm/041/200/102000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "クリント・イーストウッドさん死去クリント・イーストウッドさん死去俳優の渡辺謙さん映画評論家・渡辺祥子さんの話",
+      "publishedAt": "2026-12-24T02:01:14+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261224/ddm/041/200/098000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "車に乗り込む男性をハンマーで複数回殴り逃走知人の男逮捕札幌市",
+      "publishedAt": "2026-12-24T00:53:42+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDR563BVDRIIPE009M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-24-06",
+      "title": "高校バスケ指導者を処分大阪の女子強豪で部員への暴力・暴言を認定",
+      "publishedAt": "2026-12-23T23:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDR435FVDRUTQP02HM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-24T01:15:59.413109+09:00"
+  "updatedAt": "2026-12-24T09:58:38.937882+09:00"
 }
