@@ -6,6 +6,41 @@
     <description>事実をつなぎ、背景まで伝える。</description>
     <language>ja</language>
     <item>
+      <title>和歌山県気象防災速報（竜巻注意）</title>
+      <link>https://haruto-03151234.github.io/newsroom18/?article=2026-12-25-12-780a44b6</link>
+      <guid isPermaLink="false">780a44b6ce94d70c</guid>
+      <description>和歌山県南部は、竜巻などの激しい突風が発生しやすい気象状況になっています。 空の様子に注意してください。 雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。</description>
+      <pubDate>Fri, 25 Dec 2026 11:53:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>渡島・檜山地方気象解説情報（暴風雪・大雪）</title>
+      <link>https://haruto-03151234.github.io/newsroom18/?article=2026-12-25-12-bfe05281</link>
+      <guid isPermaLink="false">bfe052810e4f25c5</guid>
+      <description>檜山奥尻島では、２５日夜遅くから２６日明け方にかけて猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。 また、渡島地方では、２６日未明から朝にかけて大雪による交通障害に十分注意してください。 ［気象概況］ 急速に発達する低気圧が２６日にかけて北海道付近を通過し、冬型の気圧配置が強まるでしょう。</description>
+      <pubDate>Fri, 25 Dec 2026 11:34:25 +0900</pubDate>
+    </item>
+    <item>
+      <title>釧路・根室地方気象解説情報（高潮・暴風雪・大雪）</title>
+      <link>https://haruto-03151234.github.io/newsroom18/?article=2026-12-25-12-26f7b077</link>
+      <guid isPermaLink="false">26f7b077886d3745</guid>
+      <description>根室中部・南部では、２６日明け方から朝まで高潮による低い土地の浸水に厳重に警戒し、根室南部では、２６日未明から明け方まで猛ふぶきや吹きだまりによる交通障害に警戒してください。 釧路・根室地方では、２６日は大雪による交通障害に注意してください。 ［気象概況］ 急速に発達する低気圧が２６日にかけて北海道付近を通過し、冬型の気圧配置が強まるでしょう。</description>
+      <pubDate>Fri, 25 Dec 2026 11:33:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>静岡県気象解説情報（強風・落雷・突風）</title>
+      <link>https://haruto-03151234.github.io/newsroom18/?article=2026-12-25-12-f16e681b</link>
+      <guid isPermaLink="false">f16e681bf53069a9</guid>
+      <description>伊豆南では、25日夜遅くから26日明け方にかけて強風に注意・警戒してください。静岡県では、25日昼過ぎから夕方にかけて、竜巻などの激しい突風、落雷、急な強い雨に注意してください。[気象概況] 低気圧が四国付近にあって東に進んでいます。</description>
+      <pubDate>Fri, 25 Dec 2026 11:04:45 +0900</pubDate>
+    </item>
+    <item>
+      <title>モザンビークの危険情報【一部地域の危険レベル引上げ】</title>
+      <link>https://haruto-03151234.github.io/newsroom18/?article=2026-12-25-12-b0c72c3c</link>
+      <guid isPermaLink="false">b0c72c3c433d3c09</guid>
+      <description>●カーボデルガード州（ペンバ市を除く）並びにナンプラ州メンバ郡及びエラーティ郡 レベル3：渡航は止めてください。 （渡航中止勧告）《継続》 ●カーボデルガード州ペンバ市及びニアッサ州メクーラ郡 レベル2：不要不急の渡航は止めてください。 《継続》 ●ニアッサ州マルーパ郡 レベル2：不要不急の渡航は止めてください。</description>
+      <pubDate>Fri, 25 Dec 2026 10:45:38 +0900</pubDate>
+    </item>
+    <item>
       <title>中国地方気象解説情報（大雪・落雷・突風）</title>
       <link>https://haruto-03151234.github.io/newsroom18/?article=2026-12-25-06-59b842e3</link>
       <guid isPermaLink="false">59b842e3fa1d6c7c</guid>
@@ -669,41 +704,6 @@
       <guid isPermaLink="false">be1404b4c5a6cb38</guid>
       <description>12月18日21時54分、北海道東方沖を震源とするマグニチュード7.2の地震があり、最大震度5強を観測しました。この地震により、日本の沿岸では若干の海面変動があるかもしれませんが、被害の心配はありません。根室地方中部で震度5強を観測しました。</description>
       <pubDate>Fri, 18 Dec 2026 22:10:06 +0900</pubDate>
-    </item>
-    <item>
-      <title>令和8年産米の相対取引価格・数量について（令和8年11月）</title>
-      <link>https://haruto-03151234.github.io/newsroom18/?article=2026-12-18-18-922eaf7f</link>
-      <guid isPermaLink="false">922eaf7f2da9403b</guid>
-      <description>プレスリリース 〇 令和8年産米の令和8年11月の相対取引価格は、対前月▲631円(▲3%)、対前年同月▲15,690円(▲43%)、対前々年同月▲3,158円(▲13%)の全銘柄平均20,803円/玄米60kg。令和8年11月の相対取引価格は、全銘柄平均価格で20,803円/玄米60kg、相対取引契約数量は、全銘柄合計で10.9万トンとなっています。</description>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>米に関するマンスリーレポート（令和8年12月号）の公表について</title>
-      <link>https://haruto-03151234.github.io/newsroom18/?article=2026-12-18-18-1fc1635f</link>
-      <guid isPermaLink="false">1fc1635f54c2da89</guid>
-      <description>プレスリリース ◯ 米に関する価格動向や需給動向の最新データを取りまとめました。需要に応じた生産・円滑な米取引に資するよう、米に関する価格や需給の動向に関するデータを集約・整理した「米に関するマンスリーレポート(令和8年12月号)」について取りまとめました。</description>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>横浜グリーンエクスポ日本政府苑における展示内容を公表します</title>
-      <link>https://haruto-03151234.github.io/newsroom18/?article=2026-12-18-18-88acd7c5</link>
-      <guid isPermaLink="false">88acd7c56437c187</guid>
-      <description>プレスリリース 〇会場最大規模の展示の一つ、日本政府苑のコンセプトは「日本の自然観を再考し、未来へ進む」 〇屋内外の展示内容、PR映像、展示内を案内するガイドクルーのユニフォーム等を公表 農産局園芸作物課花き産業・施設園芸振興室花き振興第2班 代表：03-3502-8111（内線4827） ダイヤルイン：03-6738-6162。</description>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>石川県気象解説情報（高波・落雷・突風）</title>
-      <link>https://haruto-03151234.github.io/newsroom18/?article=2026-12-18-18-d34f06a8</link>
-      <guid isPermaLink="false">d34f06a82e82227a</guid>
-      <description>石川県では、19日朝にかけて、うねりを伴った高波に注意してください。[気象概況] 本州付近は西高東低の気圧配置となっています。このため、石川県では19日にかけて海上中心にやや強い風が吹き、18日夜遅くにかけて海はしけるでしょう。</description>
-      <pubDate>Fri, 18 Dec 2026 16:40:24 +0900</pubDate>
-    </item>
-    <item>
-      <title>上川・留萌地方気象解説情報（暴風雪）</title>
-      <link>https://haruto-03151234.github.io/newsroom18/?article=2026-12-18-18-3f2861ca</link>
-      <guid isPermaLink="false">3f2861ca44a232a8</guid>
-      <description>留萌地方では、１８日夜のはじめ頃から１９日夜遅くにかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。 ［気象概況］ 北海道付近は２０日にかけて強い冬型の気圧配置が続くため、気圧の傾きが大きいでしょう。</description>
-      <pubDate>Fri, 18 Dec 2026 16:31:09 +0900</pubDate>
     </item>
   </channel>
 </rss>

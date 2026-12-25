@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-25T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-25-06",
+  "lastCompletedEnd": "2026-12-25T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-25-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -37583,7 +37583,144 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/24/2000004346"
       ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "和歌山県気象防災速報竜巻注意",
+      "publishedAt": "2026-12-25T11:53:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225025308_0_VPHW50_300000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "渡島・檜山地方気象解説情報暴風雪・大雪",
+      "publishedAt": "2026-12-25T11:34:25+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225023425_0_VPFJ50_017000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "釧路・根室地方気象解説情報高潮・暴風雪・大雪",
+      "publishedAt": "2026-12-25T11:33:38+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225023338_0_VPFJ50_014100.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "静岡県気象解説情報強風・落雷・突風",
+      "publishedAt": "2026-12-25T11:04:45+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225020446_0_VPFJ50_220000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "モザンビークの危険情報一部地域の危険レベル引上げ",
+      "publishedAt": "2026-12-25T10:45:38+09:00",
+      "urls": [
+        "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T106.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "令和9年度財務省所管予算概算が決まりました",
+      "publishedAt": "2026-12-25T10:40:00+09:00",
+      "urls": [
+        "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2026/hosei2_20261225.html",
+        "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2027/20261225.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "埼玉県杉戸町で発生した高病原性鳥インフルエンザ国内6例目に係る移動制限の解除について",
+      "publishedAt": "2026-12-25T10:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261225.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "令和9年度税制改正の大綱における農林水産関係事項について",
+      "publishedAt": "2026-12-25T09:23:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/keiei/tyosei/261225.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "楽天ペイ全iosで一部機能停止残高の銀行出金などios26未満はチャージも不可",
+      "publishedAt": "2026-12-25T11:56:02+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/25/2000004403"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "どうしてこんなに多いのイランのダム空爆が照らした長年の謎",
+      "publishedAt": "2026-12-25T11:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDP324NVDPUHBI01TM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "キリスト生誕地でクリスマスのミサガザ地区の平和願う",
+      "publishedAt": "2026-12-25T11:28:44+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97313"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "トランプ大統領半導体の輸出規制強化法案に署名成立させる",
+      "publishedAt": "2026-12-25T11:20:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97312"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "老舗ispベッコアメ終了へ32年の歴史に幕設備老朽化でgmoインターネットが発表",
+      "publishedAt": "2026-12-25T10:55:50+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/25/2000004401"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "米国防総省が新サイバー戦略対中抑止や民間企業活用を重視",
+      "publishedAt": "2026-12-25T10:42:31+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97266"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "microsoftaiサイバー攻撃の舞台裏を公開指示を誤解するai叱責する攻撃者",
+      "publishedAt": "2026-12-25T10:38:45+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/25/2000004400"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "争点化するスタジアム・アリーナ整備スポーツ嫌いに届く政策は",
+      "publishedAt": "2026-12-25T07:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDJ0FBVVDJUTQP01BM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-12",
+      "title": "将棋のまち高槻マンホールのふたにつるの剛士さんもデザイン",
+      "publishedAt": "2026-12-25T07:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDS0RJ5VDSUCVL01HM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-25T09:55:51.842824+09:00"
+  "updatedAt": "2026-12-25T18:42:49.956251+09:00"
 }
