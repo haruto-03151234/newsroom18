@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-24T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-24-18",
+  "lastCompletedEnd": "2026-12-25T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-25-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -37483,7 +37483,107 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/24/2000004368"
       ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "中国地方気象解説情報大雪・落雷・突風",
+      "publishedAt": "2026-12-25T04:19:50+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261224191951_0_VPFJ50_472000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261224203143_0_VPFJ50_130000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261224203414_0_VPCJ50_340000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261224203538_0_VPFJ50_310000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261224203542_0_VPFJ50_320000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "リスペクト不足青森県京都の冬ねぶたへの後援取り消し検討",
+      "publishedAt": "2026-12-25T05:45:12+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261224/k00/00m/310/379000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "千葉・印旛沼の決壊約2589ヘクタール浸水か堤防など強化へ",
+      "publishedAt": "2026-12-25T05:15:14+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261224/k00/00m/310/407000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "京成電鉄脱線事故25日か26日の運転再開目指す始発取りやめ",
+      "publishedAt": "2026-12-25T05:06:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de97242"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "過去最大151兆円予算案これだけ増やせたのは税収増のおかげ",
+      "publishedAt": "2026-12-25T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDS4PY8VDSULFA00VM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "押収スマホに暴行動画死亡の陸自3尉にスタンガンか私的訓練事件",
+      "publishedAt": "2026-12-25T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDS25VNVDSOXIE01TM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "ロシア日本人経営者ら16人を入国禁止ウクライナ支援が理由か",
+      "publishedAt": "2026-12-25T03:50:13+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDS6304VDSUHBI02SM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "視聴室",
+      "publishedAt": "2026-12-25T02:00:52+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261225/ddm/018/200/011000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "詳細ロシアウクライナに軍事侵攻12月24日の動き",
+      "publishedAt": "2026-12-25T00:17:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261111de74085"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "日本相撲協会行司を懲戒解雇土俵祭備品費をギャンブルなどに",
+      "publishedAt": "2026-12-24T21:52:43+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261224de97198"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "xservervps全プランの申し込みを一時停止へ在庫逼迫で再開は27年3月",
+      "publishedAt": "2026-12-24T21:21:18+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004390"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-06",
+      "title": "確定申告の準備や旅行もmuseにおまかせ新たに7社と連携するmeta日本市場に攻勢",
+      "publishedAt": "2026-12-24T20:25:45+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004346"
+      ]
     }
   ],
-  "updatedAt": "2026-12-25T01:07:20.352686+09:00"
+  "updatedAt": "2026-12-25T09:55:51.842824+09:00"
 }
