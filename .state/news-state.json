@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-25T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-25-12",
+  "lastCompletedEnd": "2026-12-25T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-25-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -37720,7 +37720,145 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDS0RJ5VDSUCVL01HM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "鳥取県気象解説情報大雪・落雷・突風",
+      "publishedAt": "2026-12-25T17:08:49+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225080850_0_VPFJ50_310000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "日本農林規格等に関する法律に基づく認証品質取扱業者である株式会社中東に対する集成材及び直交集成板の格付の表示の除去又は抹消について",
+      "publishedAt": "2026-12-25T17:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/shokuhin/ninsyo/261225_1.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "日本農林規格等に関する法律に基づく登録認証機関である公益財団法人日本合板検査会に対する認証に関する業務の方法の改善及び停止命令について",
+      "publishedAt": "2026-12-25T17:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/shokuhin/ninsyo/261225.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "令和8年11月の米穀流通の動向集荷販売民間在庫",
+      "publishedAt": "2026-12-25T17:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/nousan/kikaku/261225.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "東京都気象防災速報竜巻注意",
+      "publishedAt": "2026-12-25T16:52:00+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225075257_0_VPHW50_130000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "青森県気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2026-12-25T16:34:03+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225073404_0_VPFJ50_050000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261225074008_0_VPFJ50_020000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261225074717_0_VPFJ50_060000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "犬・猫を飼っている皆様へ急な帰国の場合でもペットの犬・猫を連れて帰るために",
+      "publishedAt": "2026-12-25T15:20:19+09:00",
+      "urls": [
+        "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "ドミニカ共和国の危険情報危険レベル継続内容の更新",
+      "publishedAt": "2026-12-25T12:36:42+09:00",
+      "urls": [
+        "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T107.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "曲順一覧nhk紅白歌合戦の曲順発表紅白それぞれ最後は",
+      "publishedAt": "2026-12-25T17:02:02+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97273"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "日本ゴルフ協会プロアマ選手約1万2400人個人情報流出",
+      "publishedAt": "2026-12-25T16:44:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97570"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "茂木外相1月初旬に東南アジア3か国訪問を発表",
+      "publishedAt": "2026-12-25T16:28:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97573"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "千葉・松戸市が総合案内用のai市長実証へ市役所庁舎移転に向け案内円滑化",
+      "publishedAt": "2026-12-25T16:24:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/25/2000004411"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "児童書のポプラ社に勧告フリーランス137人に期日内に報酬払わず",
+      "publishedAt": "2026-12-25T16:05:14+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDT0C2SVDTUTIL02RM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "ウクレレの未来は僕が広げる鈴木智貴さん限界突破し1千人ライブ",
+      "publishedAt": "2026-12-25T16:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDT1FBQVDTBNUT001M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "マイナポータルに不正アクセス約30万人分の情報漏えいか一部はマイナンバーや口座番号も",
+      "publishedAt": "2026-12-25T15:35:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/25/2000004415"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "シネマの週末・時代の目sukiyaki上を向いて歩こう60年代の世相と青年を活写",
+      "publishedAt": "2026-12-25T13:29:52+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261225/dde/012/070/013000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-25-18",
+      "title": "シネマの週末・この1本",
+      "publishedAt": "2026-12-25T13:28:51+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261225/dde/012/070/015000c"
+      ]
     }
   ],
-  "updatedAt": "2026-12-25T18:42:49.956251+09:00"
+  "updatedAt": "2026-12-26T01:13:04.265841+09:00"
 }
