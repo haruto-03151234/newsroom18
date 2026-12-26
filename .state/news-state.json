@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-26T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-26-12",
+  "lastCompletedEnd": "2026-12-26T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-26-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -38047,7 +38047,75 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261226de97922"
       ]
+    },
+    {
+      "editionId": "2026-12-26-18",
+      "title": "網走・北見・紋別地方気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2026-12-26T16:51:29+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261226075129_0_VPFJ50_013000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-18",
+      "title": "山口県気象解説情報大雪・落雷・突風",
+      "publishedAt": "2026-12-26T16:33:38+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261226073338_0_VPFJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226073843_0_VPFJ50_410000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226073845_0_VPFJ50_420000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226080211_0_VPFJ50_160000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226080957_0_VPFJ50_350000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-18",
+      "title": "崎陽軒シウマイ弁当ついに1200円超え16年間で6割値上がり",
+      "publishedAt": "2026-12-26T17:55:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDV2HNYVDVULOB018M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-18",
+      "title": "能登半島地震の広域避難者の会が初発足ちょっこし来てみんけ",
+      "publishedAt": "2026-12-26T17:45:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDV2JSZVDVPTIL008M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-18",
+      "title": "インド洋大津波22年最大の被災地で祈り",
+      "publishedAt": "2026-12-26T16:29:31+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de98140"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-18",
+      "title": "手作り感満載の除草ロボになぜ熱視線きっかけは田んぼのストレス発案者に聞いた苦悩の道のり",
+      "publishedAt": "2026-12-26T16:22:44+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004337"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-18",
+      "title": "富士山と米レーニア山両国立公園が初の姉妹提携へ",
+      "publishedAt": "2026-12-26T16:20:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de98026"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-18",
+      "title": "桜花学園に敗れた岐阜女子下級生主体突きつけられた心の差",
+      "publishedAt": "2026-12-26T16:09:37+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDV21HTVDVPTQP008M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-26T18:16:18.766764+09:00"
+  "updatedAt": "2026-12-27T00:30:19.090869+09:00"
 }
