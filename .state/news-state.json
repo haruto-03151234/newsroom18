@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-26T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-26-06",
+  "lastCompletedEnd": "2026-12-26T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-26-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -37964,7 +37964,90 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/25/2000004421"
       ]
+    },
+    {
+      "editionId": "2026-12-26-12",
+      "title": "渡島・檜山地方気象解説情報暴風雪・大雪",
+      "publishedAt": "2026-12-26T10:52:12+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261226015212_0_VPFJ50_014100.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226022648_0_VPFJ50_017000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-12",
+      "title": "網走・北見・紋別地方気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2026-12-26T06:25:39+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225212539_0_VPFJ50_013000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-12",
+      "title": "大分県気象解説情報大雪・落雷・突風",
+      "publishedAt": "2026-12-26T05:02:38+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225200238_0_VPFJ50_430000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261225200252_0_VPFJ50_440000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226021309_0_VPFJ50_320000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-12",
+      "title": "クリスマスの一時停戦終了キーウに再び弾道ミサイル攻撃",
+      "publishedAt": "2026-12-26T11:10:19+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de98037"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-12",
+      "title": "aiに調べごとを頼み失敗漫画1週間後に生成aiで恥をかく新入社員残り2日",
+      "publishedAt": "2026-12-26T09:30:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/26/2000004313"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-12",
+      "title": "大手の後追いでは意味がないエーザイ次期ceoが語る成長戦略",
+      "publishedAt": "2026-12-26T09:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDR2Q12VDRULFA007M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-12",
+      "title": "世界の宝物在来種の危機大雨に飲まれた畑越前そばの未来は",
+      "publishedAt": "2026-12-26T08:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDN1HMCVDNPTIL005M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-12",
+      "title": "戸惑った日本語よろしくお願いします外国出身力士の語学上達法",
+      "publishedAt": "2026-12-26T07:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDR55DDVDRUTQP01HM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-12",
+      "title": "フィンランド大統領領空侵入はロシア巡航ミサイルの可能性",
+      "publishedAt": "2026-12-26T06:36:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de97945"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-12",
+      "title": "クリスマス停戦終了激しい戦闘の再開懸念も",
+      "publishedAt": "2026-12-26T06:19:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de97922"
+      ]
     }
   ],
-  "updatedAt": "2026-12-26T09:42:44.132778+09:00"
+  "updatedAt": "2026-12-26T18:16:18.766764+09:00"
 }
