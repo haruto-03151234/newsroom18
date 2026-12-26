@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-25T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-25-18",
+  "lastCompletedEnd": "2026-12-26T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-26-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -37858,7 +37858,113 @@
       "urls": [
         "https://mainichi.jp/articles/20261225/dde/012/070/015000c"
       ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "渡島・檜山地方気象解説情報暴風雪・大雪",
+      "publishedAt": "2026-12-26T05:59:13+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225205914_0_VPFJ50_017000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "石狩・空知・後志地方気象解説情報大雪・暴風雪",
+      "publishedAt": "2026-12-26T05:52:26+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225205227_0_VPFJ50_016000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "青森県気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2026-12-26T05:25:52+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225202552_0_VPFJ50_060000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261225203053_0_VPFJ50_020000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261225204210_0_VPFJ50_050000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "岩手県気象解説情報暴風雪",
+      "publishedAt": "2026-12-26T05:05:45+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261225200546_0_VPFJ50_030000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "来年度予算案決定成長実現できるか実効性が焦点に",
+      "publishedAt": "2026-12-26T05:07:18+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97903"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "防衛省陸自事件受け可能なものから再発防止対策を講じる方針",
+      "publishedAt": "2026-12-26T05:02:56+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261225de97912"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "タモリさん",
+      "publishedAt": "2026-12-26T02:28:25+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261226/ddm/041/200/093000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "nhk紅白歌合戦",
+      "publishedAt": "2026-12-26T02:27:31+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261226/ddm/041/200/095000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "キーウでクリスマスのパレード平穏な時間を最大限楽しむ",
+      "publishedAt": "2026-12-26T02:15:25+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de97937"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "自腹で医師の新生活準備かカード使わせw杯も人工関節販売の裏で",
+      "publishedAt": "2026-12-26T00:31:35+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDS0HKDVDSUTIL015M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "人工関節使う見返りに現金か県立医大元教授収賄罪で起訴",
+      "publishedAt": "2026-12-26T00:25:24+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDS0G9CVDSUTIL01QM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "ホンダが日産に少額出資へ数前後か日産もホンダ合弁に出資検討",
+      "publishedAt": "2026-12-25T21:37:12+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDT42KLVDTULFA034M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-26-06",
+      "title": "期限切れクレカを蘇らせ不正にタッチ決済するゾンビカード攻撃米研究チームが検証",
+      "publishedAt": "2026-12-25T18:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/25/2000004421"
+      ]
     }
   ],
-  "updatedAt": "2026-12-26T01:13:04.265841+09:00"
+  "updatedAt": "2026-12-26T09:42:44.132778+09:00"
 }
