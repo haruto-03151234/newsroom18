@@ -1,7 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T00:30:19.090869+09:00",
+  "updatedAt": "2026-12-27T09:11:57.691623+09:00",
   "editions": [
+    {
+      "id": "2026-12-27-06",
+      "path": "data/editions/2026-12-27-06.json",
+      "dataUrl": "data/editions/2026-12-27-06.json",
+      "generatedAt": "2026-12-27T09:11:57.691623+09:00",
+      "date": "2026-12-27",
+      "time": "06:00",
+      "label": "朝6時版",
+      "coverageLabel": "12月26日 18:00〜12月27日 06:00",
+      "headline": "新潟県気象解説情報（大雪・落雷・突風）",
+      "articleCount": 10,
+      "categories": {
+        "国内": 4,
+        "社会": 1,
+        "海外": 1,
+        "エンタメ": 3,
+        "スポーツ": 1
+      }
+    },
     {
       "id": "2026-12-26-18",
       "path": "data/editions/2026-12-26-18.json",

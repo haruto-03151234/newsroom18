@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-26T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-26-18",
+  "lastCompletedEnd": "2026-12-27T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-27-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -38115,7 +38115,92 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDV21HTVDVPTQP008M.html"
       ]
+    },
+    {
+      "editionId": "2026-12-27-06",
+      "title": "新潟県気象解説情報大雪・落雷・突風",
+      "publishedAt": "2026-12-27T05:07:16+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261226200717_0_VPFJ50_410000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226203055_0_VPFJ50_430000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226203212_0_VPFJ50_440000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226203247_0_VPFJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226203311_0_VPFJ50_160000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226204038_0_VPFJ50_280000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-06",
+      "title": "j1クラブハウス移転断念責任とる潮来市長が4選不出馬表明",
+      "publishedAt": "2026-12-27T05:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDV46BGVDVUJHB003M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-06",
+      "title": "名古屋連続強盗1億円以上持参をやりとり詳細明らかに",
+      "publishedAt": "2026-12-27T05:22:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98338"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-06",
+      "title": "ゼレンスキー大統領ロシアが大規模攻撃を準備",
+      "publishedAt": "2026-12-27T05:09:38+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98359"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-06",
+      "title": "倉本聰さんにはニセモノがいた最後のドラマに込めた思い",
+      "publishedAt": "2026-12-27T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDT4GJYVDTUCVL04KM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-06",
+      "title": "j1鹿島茨城・潮来へのクラブハウス移転を断念事業費が大幅増",
+      "publishedAt": "2026-12-27T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDV2D9MVDVUJHB002M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-06",
+      "title": "レスリング全日本選手権清岡もえが女子53キロ級で3連覇",
+      "publishedAt": "2026-12-27T03:28:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261226de98281"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-06",
+      "title": "松尾貴史のちょっと違和感",
+      "publishedAt": "2026-12-27T02:34:12+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261227/ddm/012/070/016000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-06",
+      "title": "視聴室",
+      "publishedAt": "2026-12-27T02:01:35+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261227/ddm/018/200/022000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-06",
+      "title": "中井の演技に涙の中庭コーチいろいろなものを背負って",
+      "publishedAt": "2026-12-26T23:33:50+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261226/k00/00m/050/252000c"
+      ]
     }
   ],
-  "updatedAt": "2026-12-27T00:30:19.090869+09:00"
+  "updatedAt": "2026-12-27T09:11:57.691623+09:00"
 }
