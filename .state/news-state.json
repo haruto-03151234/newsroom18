@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-27T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-27-12",
+  "lastCompletedEnd": "2026-12-27T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-27-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -38261,7 +38261,56 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDV1QDHVDVUTQP01ZM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-27-18",
+      "title": "富山県気象解説情報大雪・落雷・突風",
+      "publishedAt": "2026-12-27T16:35:48+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261227073549_0_VPFJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261227075153_0_VPFJ50_160000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-18",
+      "title": "有馬記念クロワデュノールが優勝g1レース5勝目競馬",
+      "publishedAt": "2026-12-27T17:12:43+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98558"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-18",
+      "title": "リアルワールド全公演中止桐野夏生さん原作を米名優が演出予定",
+      "publishedAt": "2026-12-27T17:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDW26LVVDWUCVL003M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-18",
+      "title": "暮らしの中の経済を1分間の動画に小中高生のコンテスト",
+      "publishedAt": "2026-12-27T14:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDQ3GHMVDQULZU001M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-18",
+      "title": "ai活用した生物学の新予想270件公開数学とはどう違うのか",
+      "publishedAt": "2026-12-27T13:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDT33XLVDTUTFL006M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-18",
+      "title": "履歴書100通に1通aiだけが読める文字20万件調査でわかった就活ハックの手口米研究",
+      "publishedAt": "2026-12-27T12:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/27/2000004423"
+      ]
     }
   ],
-  "updatedAt": "2026-12-27T18:40:48.322608+09:00"
+  "updatedAt": "2026-12-28T00:50:39.279344+09:00"
 }

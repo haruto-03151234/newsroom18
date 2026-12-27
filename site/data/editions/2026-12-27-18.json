@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-28T00:50:39.279344+09:00",
+  "summary": "対象時間帯の4配信元のニュースを6本に整理しました。うち重要ニュースは1本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-27-18",
+    "date": "2026-12-27",
+    "slot": "18:00",
+    "label": "夕方6時版"
+  },
+  "coverage": {
+    "from": "2026-12-27T12:00:00+09:00",
+    "to": "2026-12-27T18:00:00+09:00",
+    "start": "2026-12-27T12:00:00+09:00",
+    "end": "2026-12-27T18:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月27日 12:00〜12月27日 18:00"
+  },
+  "stats": {
+    "articleCount": 6,
+    "categoryCounts": {
+      "国内": 1,
+      "スポーツ": 1,
+      "エンタメ": 1,
+      "経済": 1,
+      "科学": 1,
+      "テクノロジー": 1
+    },
+    "sourceCount": 7,
+    "publisherCount": 4,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 1,
+      "jma": 1,
+      "nhk": 1
+    },
+    "articleTypeCounts": {
+      "feature": 1,
+      "brief": 5
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories"
+  ],
+  "articles": [
+    {
+      "id": "d3614d153930d20e",
+      "slug": "2026-12-27-18-d3614d15",
+      "publishedAt": "2026-12-27T16:35:48+09:00",
+      "updatedAt": "2026-12-28T00:50:39.279344+09:00",
+      "title": "富山県気象解説情報（大雪・落雷・突風）",
+      "dek": "12月27日 16:35〜12月27日 16:51更新。富山県では、27日夜遅くにかけて大雪による交通障害に注意・警戒してください。",
+      "summary": "富山県では、27日夜遅くにかけて大雪による交通障害に注意・警戒してください。また、落雷や竜巻などの激しい突風、降ひょうに注意してください。[気象概況] 28日にかけて日本海の低気圧や上空の寒気の影響を受ける見込みです。北陸地方では大気の非常に不安定な状態が続くため、局地的に積乱雲が発達するでしょう。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "富山県気象解説情報大雪落雷突風"
+      ],
+      "facts": [
+        "北陸地方では大気の非常に不安定な状態が続くため、局地的に積乱雲が発達するでしょう。",
+        "富山県では27日夜遅くにかけて山間部を中心に平地でも大雪となる所があるでしょう。",
+        "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど、安全確保に努めてください。"
+      ],
+      "impactPoints": [
+        "富山県では、27日夜遅くにかけて大雪による交通障害に注意・警戒してください。",
+        "また、落雷や竜巻などの激しい突風、降ひょうに注意してください。",
+        "[雪の予想] 27日18時から28日18時までに予想される24時間降雪量は多い所で、 東部平地 15センチ 東部山間部 25センチ 西部平地 15センチ 西部山間部 25センチ [防災事項] 富山県では、27日夜遅くにかけて大雪による交通障害に注意・警戒してください。",
+        "電線や樹木などへの着雪、路面の凍結に注意してください。",
+        "また、落雷や竜巻などの激しい突風に注意してください。",
+        "これで、「富山県気象解説情報(大雪・落雷・突風)」は終了します。",
+        "上越では、28日明け方にかけて大雪による交通障害に注意してください。",
+        "また、新潟県では28日夜遅くにかけて落雷や突風に注意してください。"
+      ],
+      "background": "",
+      "watchPoints": [
+        "[気象概況] 28日にかけて日本海の低気圧や上空の寒気の影響を受ける見込みです。",
+        "雪雲が同じ地域に流れ込み続けた場合には、警報級の大雪となる可能性があります。",
+        "ひょうの降るおそれもありますので、農作物や農業施設の管理にも注意してください。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "また、新潟県では大気の不安定な状態が続く見込みです。"
+      ],
+      "body": [
+        "富山県では、27日夜遅くにかけて大雪による交通障害に注意・警戒してください。また、落雷や竜巻などの激しい突風、降ひょうに注意してください。[気象概況] 28日にかけて日本海の低気圧や上空の寒気の影響を受ける見込みです。北陸地方では大気の非常に不安定な状態が続くため、局地的に積乱雲が発達するでしょう。",
+        "[雪の予想] 27日18時から28日18時までに予想される24時間降雪量は多い所で、 東部平地 15センチ 東部山間部 25センチ 西部平地 15センチ 西部山間部 25センチ [防災事項] 富山県では、27日夜遅くにかけて大雪による交通障害に注意・警戒してください。",
+        "電線や樹木などへの着雪、路面の凍結に注意してください。",
+        "また、落雷や竜巻などの激しい突風に注意してください。",
+        "これで、「富山県気象解説情報(大雪・落雷・突風)」は終了します。",
+        "上越では、28日明け方にかけて大雪による交通障害に注意してください。",
+        "また、新潟県では28日夜遅くにかけて落雷や突風に注意してください。",
+        "雪雲が同じ地域に流れ込み続けた場合には、警報級の大雪となる可能性があります。",
+        "ひょうの降るおそれもありますので、農作物や農業施設の管理にも注意してください。",
+        "[補足事項] 今後発表する防災気象情報に留意してください。",
+        "また、新潟県では大気の不安定な状態が続く見込みです。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "北陸地方では大気の非常に不安定な状態が続くため、局地的に積乱雲が発達するでしょう。",
+            "富山県では27日夜遅くにかけて山間部を中心に平地でも大雪となる所があるでしょう。",
+            "発達した積乱雲の近づく兆しがある場合には、建物内に移動するなど、安全確保に努めてください。"
+          ]
+        },
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "富山県では、27日夜遅くにかけて大雪による交通障害に注意・警戒してください。",
+            "また、落雷や竜巻などの激しい突風、降ひょうに注意してください。",
+            "[雪の予想] 27日18時から28日18時までに予想される24時間降雪量は多い所で、 東部平地 15センチ 東部山間部 25センチ 西部平地 15センチ 西部山間部 25センチ [防災事項] 富山県では、27日夜遅くにかけて大雪による交通障害に注意・警戒してください。",
+            "電線や樹木などへの着雪、路面の凍結に注意してください。",
+            "また、落雷や竜巻などの激しい突風に注意してください。",
+            "これで、「富山県気象解説情報(大雪・落雷・突風)」は終了します。",
+            "上越では、28日明け方にかけて大雪による交通障害に注意してください。",
+            "また、新潟県では28日夜遅くにかけて落雷や突風に注意してください。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "[気象概況] 28日にかけて日本海の低気圧や上空の寒気の影響を受ける見込みです。",
+            "雪雲が同じ地域に流れ込み続けた場合には、警報級の大雪となる可能性があります。",
+            "ひょうの降るおそれもありますので、農作物や農業施設の管理にも注意してください。",
+            "[補足事項] 今後発表する防災気象情報に留意してください。",
+            "また、新潟県では大気の不安定な状態が続く見込みです。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-27T16:51:52+09:00",
+          "text": "気象庁 防災情報（気象）の公開情報を確認",
+          "source": "気象庁 防災情報（気象）"
+        },
+        {
+          "at": "2026-12-28T00:50:39.279344+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "気象庁 防災情報（気象）",
+          "publisherId": "jma",
+          "links": [
+            {
+              "title": "新潟県気象解説情報（大雪・落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261227073549_0_VPFJ50_150000.xml",
+              "publishedAt": "2026-12-27T16:35:48+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            },
+            {
+              "title": "富山県気象解説情報（大雪・落雷・突風）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261227075153_0_VPFJ50_160000.xml",
+              "publishedAt": "2026-12-27T16:51:52+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-27T16:51:52+09:00",
+          "keyPoints": [
+            "気象庁 防災情報（気象）の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 2,
+      "freshSourceCount": 2,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "1c7cc2c28af49960",
+      "slug": "2026-12-27-18-1c7cc2c2",
+      "publishedAt": "2026-12-27T17:12:43+09:00",
+      "updatedAt": "2026-12-28T00:50:39.279344+09:00",
+      "title": "有馬記念 クロワデュノールが優勝 G1レース5勝目 競馬",
+      "dek": "年末恒例の競馬のG1レース「有馬記念」が行われ、1番人気のクロワデュノールが優勝しました。",
+      "summary": "年末恒例の競馬のG1レース「有馬記念」が行われ、1番人気のクロワデュノールが優勝しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "年末恒例の競馬のG1レース「有馬記念」が行われ、1番人気のクロワデュノールが優勝しました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "年末恒例の競馬のG1レース「有馬記念」が行われ、1番人気のクロワデュノールが優勝しました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "年末恒例の競馬のG1レース「有馬記念」が行われ、1番人気のクロワデュノールが優勝しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-27T17:12:43+09:00",
+          "text": "NHK ONE スポーツの公開情報を確認",
+          "source": "NHK ONE スポーツ"
+        },
+        {
+          "at": "2026-12-28T00:50:39.279344+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "スポーツ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE スポーツ",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "有馬記念 クロワデュノールが優勝 G1レース5勝目 競馬",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261227de98558",
+              "publishedAt": "2026-12-27T17:12:43+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-27T17:12:43+09:00",
+          "keyPoints": [
+            "年末恒例の競馬のG1レース「有馬記念」が行われ、1番人気のクロワデュノールが優勝しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "スポーツ"
+      ]
+    },
+    {
+      "id": "3d0401fa8dba91cd",
+      "slug": "2026-12-27-18-3d0401fa",
+      "publishedAt": "2026-12-27T17:00:00+09:00",
+      "updatedAt": "2026-12-28T00:50:39.279344+09:00",
+      "title": "「リアルワールド」全公演中止 桐野夏生さん原作を米名優が演出予定",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-27T17:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-28T00:50:39.279344+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "「リアルワールド」全公演中止 桐野夏生さん原作を米名優が演出予定",
+              "url": "https://www.asahi.com/articles/ASVDW26LVVDWUCVL003M.html",
+              "publishedAt": "2026-12-27T17:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-27T17:00:00+09:00",
+          "keyPoints": [
+            "「リアルワールド」全公演中止 桐野夏生さん原作を米名優が演出予定"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "c97d22959cb5612a",
+      "slug": "2026-12-27-18-c97d2295",
+      "publishedAt": "2026-12-27T14:00:00+09:00",
+      "updatedAt": "2026-12-28T00:50:39.279344+09:00",
+      "title": "暮らしの中の「経済」を1分間の動画に 小中高生のコンテスト",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-27T14:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-28T00:50:39.279344+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "暮らしの中の「経済」を1分間の動画に 小中高生のコンテスト",
+              "url": "https://www.asahi.com/articles/ASVDQ3GHMVDQULZU001M.html",
+              "publishedAt": "2026-12-27T14:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-27T14:00:00+09:00",
+          "keyPoints": [
+            "暮らしの中の「経済」を1分間の動画に 小中高生のコンテスト"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "897225309e209276",
+      "slug": "2026-12-27-18-89722530",
+      "publishedAt": "2026-12-27T13:00:00+09:00",
+      "updatedAt": "2026-12-28T00:50:39.279344+09:00",
+      "title": "AI活用した生物学の「新予想」270件公開 数学とはどう違うのか",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-27T13:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-28T00:50:39.279344+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "科学",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "AI活用した生物学の「新予想」270件公開 数学とはどう違うのか",
+              "url": "https://www.asahi.com/articles/ASVDT33XLVDTUTFL006M.html",
+              "publishedAt": "2026-12-27T13:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-27T13:00:00+09:00",
+          "keyPoints": [
+            "AI活用した生物学の「新予想」270件公開 数学とはどう違うのか"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "科学"
+      ]
+    },
+    {
+      "id": "4b6ae1ea72791fd7",
+      "slug": "2026-12-27-18-4b6ae1ea",
+      "publishedAt": "2026-12-27T12:00:00+09:00",
+      "updatedAt": "2026-12-28T00:50:39.279344+09:00",
+      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-27T12:00:00+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-28T00:50:39.279344+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+              "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423",
+              "publishedAt": "2026-12-27T12:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-27T12:00:00+09:00",
+          "keyPoints": [
+            "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    }
+  ]
+}
