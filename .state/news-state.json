@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-27T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-27-06",
+  "lastCompletedEnd": "2026-12-27T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-27-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -38200,7 +38200,68 @@
       "urls": [
         "https://mainichi.jp/articles/20261226/k00/00m/050/252000c"
       ]
+    },
+    {
+      "editionId": "2026-12-27-12",
+      "title": "新潟県阿賀町で発生した高病原性鳥インフルエンザ国内5例目に係る移動制限の解除について",
+      "publishedAt": "2026-12-27T10:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261227.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-12",
+      "title": "九州北部地方山口県を含む気象解説情報大雪・落雷・突風",
+      "publishedAt": "2026-12-27T04:50:56+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261226195056_0_VPCJ50_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226200113_0_VPFJ50_350000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226200115_0_VPFJ50_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261226233419_0_VPFJ50_420000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261227013532_0_VPFJ50_280000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261227021833_0_VPFJ50_440000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-12",
+      "title": "大雪交通影響北海道や関西の鉄道運休や遅れ続く",
+      "publishedAt": "2026-12-27T11:42:51+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261227de98377"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-12",
+      "title": "そうめんの赤い帯に刻印された数字束になって守り続ける職人の誇り",
+      "publishedAt": "2026-12-27T11:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDT4588VDTPIHB007M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-12",
+      "title": "説得力欠く米中ロの平和と安定3首脳が一致した政治的利益とは",
+      "publishedAt": "2026-12-27T10:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDK2W0NVDKUHBI02LM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-12",
+      "title": "aiに丸投げで失敗漫画1週間後に生成aiで恥をかく新入社員残り1日",
+      "publishedAt": "2026-12-27T09:30:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/27/2000004314"
+      ]
+    },
+    {
+      "editionId": "2026-12-27-12",
+      "title": "高校バスケのウインター杯冬の甲子園目指す人気増を支える改革",
+      "publishedAt": "2026-12-27T09:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDV1QDHVDVUTQP01ZM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-27T09:11:57.691623+09:00"
+  "updatedAt": "2026-12-27T18:40:48.322608+09:00"
 }
