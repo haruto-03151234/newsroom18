@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-28T19:40:07.198095+09:00",
+  "summary": "対象時間帯の4配信元のニュースを6本に整理しました。うち重要ニュースは1本です。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-28-12",
+    "date": "2026-12-28",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-28T06:00:00+09:00",
+    "to": "2026-12-28T12:00:00+09:00",
+    "start": "2026-12-28T06:00:00+09:00",
+    "end": "2026-12-28T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月28日 06:00〜12月28日 12:00"
+  },
+  "stats": {
+    "articleCount": 6,
+    "categoryCounts": {
+      "経済": 1,
+      "テクノロジー": 2,
+      "海外": 1,
+      "国内": 1,
+      "エンタメ": 1
+    },
+    "sourceCount": 6,
+    "publisherCount": 4,
+    "publisherCounts": {
+      "asahi": 1,
+      "itmedia": 3,
+      "maff": 1,
+      "nhk": 1
+    },
+    "articleTypeCounts": {
+      "feature": 1,
+      "brief": 5
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories"
+  ],
+  "articles": [
+    {
+      "id": "b094f6ba3017fcf5",
+      "slug": "2026-12-28-12-b094f6ba",
+      "publishedAt": "2026-12-28T10:00:00+09:00",
+      "updatedAt": "2026-12-28T19:40:07.198095+09:00",
+      "title": "宮崎県都城市で発生した高病原性鳥インフルエンザ（国内7例目）に係る移動制限の解除について",
+      "dek": "12月28日 10:00更新。プレスリリース 宮崎県は、都城市で確認された高病原性鳥インフルエンザ(今シーズン国内7例目)に関し、発生農場から半径3km以内で設定されていた移動制限区域について、令和8年12月28日(月曜日)0時(12月27日(日曜日)24時)をもって、当該移動制限を解除しました。",
+      "summary": "プレスリリース 宮崎県は、都城市で確認された高病原性鳥インフルエンザ(今シーズン国内7例目)に関し、発生農場から半径3km以内で設定されていた移動制限区域について、令和8年12月28日(月曜日)0時(12月27日(日曜日)24時)をもって、当該移動制限を解除しました。",
+      "whyItMatters": "",
+      "articleType": "feature",
+      "deskLens": "event",
+      "eventKeys": [
+        "宮崎県都城市で発生した高病原性鳥インフルエンザ国内7例目に係る移動制限の解除について"
+      ],
+      "facts": [
+        "プレスリリース 宮崎県は、都城市で確認された高病原性鳥インフルエンザ(今シーズン国内7例目)に関し、発生農場から半径3km以内で設定されていた移動制限区域について、令和8年12月28日(月曜日)0時(12月27日(日曜日)24時)をもって、当該移動制限を解除しました。",
+        "(1)宮崎県は、令和8年12月5日に都城市の家きん農場において高病原性鳥インフルエンザ(今シーズン国内7例目)が発生したことを受け、家畜伝染病予防法に基づき、移動制限区域(発生農場の半径3km以内の区域)及び搬出制限区域(発生農場の半径3kmから10kmまでの区域)を設定しました。",
+        "(2)宮崎県は、令和8年12月17日に発生農場の半径3kmから10km以内の区域について設定していた搬出制限を解除しました。",
+        "(3)今般、宮崎県は、国内7例目の防疫措置が完了した令和8年12月6日の翌日から起算して21日が経過する令和8年12月28日(月曜日)0時(12月27日(日曜日)24時)をもって、移動制限を解除しました。",
+        "特に、ヘリコプターやドローンを使用しての取材は防疫作業の妨げとなるため、厳に慎むようお願いいたします。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "(1)我が国の現状において、鶏肉や鶏卵等を食べることにより、ヒトが鳥インフルエンザウイルスに感染する可能性はないと考えています。",
+        "鳥インフルエンザについて | 食品安全委員会 - 食の安全、を科学する (外部リンク) (2)現場での取材は、本病のまん延を引き起こすおそれがあること、プライバシーを侵害しかねないことから、厳に慎むよう御協力をお願いいたします。",
+        "(3)今後とも、迅速で正確な情報提供に努めますので、生産者等の関係者や消費者は根拠のない噂などにより混乱することがないよう、御協力をお願いいたします。"
+      ],
+      "body": [
+        "プレスリリース 宮崎県は、都城市で確認された高病原性鳥インフルエンザ(今シーズン国内7例目)に関し、発生農場から半径3km以内で設定されていた移動制限区域について、令和8年12月28日(月曜日)0時(12月27日(日曜日)24時)をもって、当該移動制限を解除しました。",
+        "(1)我が国の現状において、鶏肉や鶏卵等を食べることにより、ヒトが鳥インフルエンザウイルスに感染する可能性はないと考えています。",
+        "鳥インフルエンザについて | 食品安全委員会 - 食の安全、を科学する (外部リンク) (2)現場での取材は、本病のまん延を引き起こすおそれがあること、プライバシーを侵害しかねないことから、厳に慎むよう御協力をお願いいたします。",
+        "(3)今後とも、迅速で正確な情報提供に努めますので、生産者等の関係者や消費者は根拠のない噂などにより混乱することがないよう、御協力をお願いいたします。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "プレスリリース 宮崎県は、都城市で確認された高病原性鳥インフルエンザ(今シーズン国内7例目)に関し、発生農場から半径3km以内で設定されていた移動制限区域について、令和8年12月28日(月曜日)0時(12月27日(日曜日)24時)をもって、当該移動制限を解除しました。",
+            "(1)宮崎県は、令和8年12月5日に都城市の家きん農場において高病原性鳥インフルエンザ(今シーズン国内7例目)が発生したことを受け、家畜伝染病予防法に基づき、移動制限区域(発生農場の半径3km以内の区域)及び搬出制限区域(発生農場の半径3kmから10kmまでの区域)を設定しました。",
+            "(2)宮崎県は、令和8年12月17日に発生農場の半径3kmから10km以内の区域について設定していた搬出制限を解除しました。",
+            "(3)今般、宮崎県は、国内7例目の防疫措置が完了した令和8年12月6日の翌日から起算して21日が経過する令和8年12月28日(月曜日)0時(12月27日(日曜日)24時)をもって、移動制限を解除しました。",
+            "特に、ヘリコプターやドローンを使用しての取材は防疫作業の妨げとなるため、厳に慎むようお願いいたします。"
+          ]
+        },
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "(1)我が国の現状において、鶏肉や鶏卵等を食べることにより、ヒトが鳥インフルエンザウイルスに感染する可能性はないと考えています。",
+            "鳥インフルエンザについて | 食品安全委員会 - 食の安全、を科学する (外部リンク) (2)現場での取材は、本病のまん延を引き起こすおそれがあること、プライバシーを侵害しかねないことから、厳に慎むよう御協力をお願いいたします。",
+            "(3)今後とも、迅速で正確な情報提供に努めますので、生産者等の関係者や消費者は根拠のない噂などにより混乱することがないよう、御協力をお願いいたします。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-28T10:00:00+09:00",
+          "text": "農林水産省 報道発表資料の公開情報を確認",
+          "source": "農林水産省 報道発表資料"
+        },
+        {
+          "at": "2026-12-28T19:40:07.198095+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 5,
+      "sources": [
+        {
+          "name": "農林水産省 報道発表資料",
+          "publisherId": "maff",
+          "links": [
+            {
+              "title": "宮崎県都城市で発生した高病原性鳥インフルエンザ（国内7例目）に係る移動制限の解除について",
+              "url": "https://www.maff.go.jp/j/press/syouan/douei/261228.html",
+              "publishedAt": "2026-12-28T10:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-28T10:00:00+09:00",
+          "keyPoints": [
+            "農林水産省 報道発表資料の公開情報をもとにNEWSROOM 18が要約・加工"
+          ],
+          "type": "一次情報",
+          "isPrimary": true
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "fa7a0c22230a77a8",
+      "slug": "2026-12-28-12-fa7a0c22",
+      "publishedAt": "2026-12-28T11:22:32+09:00",
+      "updatedAt": "2026-12-28T19:40:07.198095+09:00",
+      "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか 「組み込みIDの無効化が完全ではなかった」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-28T11:22:32+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-28T19:40:07.198095+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか 「組み込みIDの無効化が完全ではなかった」",
+              "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004453",
+              "publishedAt": "2026-12-28T11:22:32+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-28T11:22:32+09:00",
+          "keyPoints": [
+            "クレディセゾン、不正アクセスで顧客情報が一部漏えいか 「組み込みIDの無効化が完全ではなかった」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "b2456c06d202afa1",
+      "slug": "2026-12-28-12-b2456c06",
+      "publishedAt": "2026-12-28T10:41:00+09:00",
+      "updatedAt": "2026-12-28T19:40:07.198095+09:00",
+      "title": "セルビア大統領選 「学生リスト」支持の大学教授が勝利宣言",
+      "dek": "旧ユーゴスラビアのセルビアで27日、大統領選挙が行われ、学生主導の新興勢力が支持する候補が8割以上の票を獲得する見込みとなり、勝利を宣言しました。",
+      "summary": "旧ユーゴスラビアのセルビアで27日、大統領選挙が行われ、学生主導の新興勢力が支持する候補が8割以上の票を獲得する見込みとなり、勝利を宣言しました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [
+        "旧ユーゴスラビアのセルビアで27日、大統領選挙が行われ、学生主導の新興勢力が支持する候補が8割以上の票を獲得する見込みとなり、勝利を宣言しました。"
+      ],
+      "body": [
+        "旧ユーゴスラビアのセルビアで27日、大統領選挙が行われ、学生主導の新興勢力が支持する候補が8割以上の票を獲得する見込みとなり、勝利を宣言しました。"
+      ],
+      "sections": [
+        {
+          "heading": "次に注目",
+          "paragraphs": [
+            "旧ユーゴスラビアのセルビアで27日、大統領選挙が行われ、学生主導の新興勢力が支持する候補が8割以上の票を獲得する見込みとなり、勝利を宣言しました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-28T10:41:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-28T19:40:07.198095+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "セルビア大統領選 「学生リスト」支持の大学教授が勝利宣言",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261228de98746",
+              "publishedAt": "2026-12-28T10:41:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-28T10:41:00+09:00",
+          "keyPoints": [
+            "旧ユーゴスラビアのセルビアで27日、大統領選挙が行われ、学生主導の新興勢力が支持する候補が8割以上の票を獲得する見込みとなり、勝利を宣言しました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "2ec7457130102479",
+      "slug": "2026-12-28-12-2ec74571",
+      "publishedAt": "2026-12-28T09:35:10+09:00",
+      "updatedAt": "2026-12-28T19:40:07.198095+09:00",
+      "title": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-28T09:35:10+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-28T19:40:07.198095+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
+              "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004451",
+              "publishedAt": "2026-12-28T09:35:10+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-28T09:35:10+09:00",
+          "keyPoints": [
+            "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "d6590efd430b2b95",
+      "slug": "2026-12-28-12-d6590efd",
+      "publishedAt": "2026-12-28T08:41:59+09:00",
+      "updatedAt": "2026-12-28T19:40:07.198095+09:00",
+      "title": "フィギュア指導者タラソワさん死去、79歳 浅田真央さん振り付けも",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-28T08:41:59+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-28T19:40:07.198095+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "フィギュア指導者タラソワさん死去、79歳 浅田真央さん振り付けも",
+              "url": "https://www.asahi.com/articles/ASVDW7TRYVDWUTQP01YM.html",
+              "publishedAt": "2026-12-28T08:41:59+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-28T08:41:59+09:00",
+          "keyPoints": [
+            "フィギュア指導者タラソワさん死去、79歳 浅田真央さん振り付けも"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "835acc7e3d6e3892",
+      "slug": "2026-12-28-12-835acc7e",
+      "publishedAt": "2026-12-28T08:00:00+09:00",
+      "updatedAt": "2026-12-28T19:40:07.198095+09:00",
+      "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-28T08:00:00+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-28T19:40:07.198095+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
+              "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004315",
+              "publishedAt": "2026-12-28T08:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-28T08:00:00+09:00",
+          "keyPoints": [
+            "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    }
+  ]
+}

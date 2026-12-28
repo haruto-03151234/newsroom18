@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-28T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-28-06",
+  "lastCompletedEnd": "2026-12-28T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-28-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -38409,7 +38409,55 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDW3JSKVDWUHBI00GM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-28-12",
+      "title": "宮崎県都城市で発生した高病原性鳥インフルエンザ国内7例目に係る移動制限の解除について",
+      "publishedAt": "2026-12-28T10:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/261228.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-12",
+      "title": "クレディセゾン不正アクセスで顧客情報が一部漏えいか組み込みidの無効化が完全ではなかった",
+      "publishedAt": "2026-12-28T11:22:32+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/28/2000004453"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-12",
+      "title": "セルビア大統領選学生リスト支持の大学教授が勝利宣言",
+      "publishedAt": "2026-12-28T10:41:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98746"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-12",
+      "title": "イケア約288万人の会員情報漏えいの可能性委託先に不正アクセス",
+      "publishedAt": "2026-12-28T09:35:10+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/28/2000004451"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-12",
+      "title": "フィギュア指導者タラソワさん死去79歳浅田真央さん振り付けも",
+      "publishedAt": "2026-12-28T08:41:59+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDW7TRYVDWUTQP01YM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-12",
+      "title": "最終話漫画1週間後に生成aiで恥をかく新入社員",
+      "publishedAt": "2026-12-28T08:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/28/2000004315"
+      ]
     }
   ],
-  "updatedAt": "2026-12-28T09:22:23.656034+09:00"
+  "updatedAt": "2026-12-28T19:40:07.198095+09:00"
 }
