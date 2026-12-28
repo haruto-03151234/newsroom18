@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-28T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-28-12",
+  "lastCompletedEnd": "2026-12-28T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-28-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -38457,7 +38457,107 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/28/2000004315"
       ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "火山名桜島火山の状況に関する解説情報",
+      "publishedAt": "2026-12-28T16:00:42+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261228070042_0_VFVO51_400000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "石川県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-12-28T16:00:02+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261228070003_0_VPCJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261228073023_0_VPFJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261228073222_0_VPFJ50_180000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261228073632_0_VPFJ50_170000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261228074010_0_VPFJ50_160000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "その困ったに188番消費者ホットライン",
+      "publishedAt": "2026-12-28T11:00:00+09:00",
+      "urls": [
+        "https://www.gov-online.go.jp/article/202612/radio-3875.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "ai台頭加速で将来仕事を奪われる不安20代4割離職には繋がらず民間調査",
+      "publishedAt": "2026-12-28T17:45:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/28/2000004458"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "ミンカブに不正アクセス法人向けサービスで個人情報が漏えい",
+      "publishedAt": "2026-12-28T17:39:43+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98990"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "snsで在日コリアンの名誉を毀損市議への賠償命令が確定最高裁",
+      "publishedAt": "2026-12-28T17:36:46+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDX2QV6VDXUTIL01SM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "バスケ全国高校選手権女子決勝激戦制し東海大福岡が初優勝",
+      "publishedAt": "2026-12-28T17:35:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98938"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "2026年最後に死刑執行過程や選定はブラックボックス",
+      "publishedAt": "2026-12-28T17:05:26+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDX2H52VDXUTIL00QM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "信長が衣を置いた伝説の巨石落ちる原因は謎大阪・岸和田の山中",
+      "publishedAt": "2026-12-28T17:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDX268NVDXUCVL00YM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "イオンネットスーパーに不正アクセスサービスを一時停止影響範囲は調査中",
+      "publishedAt": "2026-12-28T16:53:46+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/28/2000004466"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "米半導体輸出規制強化法案トランプ大統領の署名なしで成立へ",
+      "publishedAt": "2026-12-28T15:50:23+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de98735"
+      ]
+    },
+    {
+      "editionId": "2026-12-28-18",
+      "title": "海南の家庭用品76社aiで新分野へ国のクラスター計画承認ペット・介護用品に挑む",
+      "publishedAt": "2026-12-28T13:31:46+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/28/2000004457"
+      ]
     }
   ],
-  "updatedAt": "2026-12-28T19:40:07.198095+09:00"
+  "updatedAt": "2026-12-29T04:43:42.349382+09:00"
 }
