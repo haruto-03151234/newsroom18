@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T12:17:44.908304+09:00",
+  "updatedAt": "2026-12-29T19:17:02.504719+09:00",
   "editions": [
+    {
+      "id": "2026-12-29-12",
+      "path": "data/editions/2026-12-29-12.json",
+      "dataUrl": "data/editions/2026-12-29-12.json",
+      "generatedAt": "2026-12-29T19:17:02.504719+09:00",
+      "date": "2026-12-29",
+      "time": "12:00",
+      "label": "昼12時版",
+      "coverageLabel": "12月29日 06:00〜12月29日 12:00",
+      "headline": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "articleCount": 8,
+      "categories": {
+        "テクノロジー": 1,
+        "社会": 1,
+        "エンタメ": 1,
+        "経済": 1,
+        "国内": 1,
+        "海外": 3
+      }
+    },
     {
       "id": "2026-12-29-06",
       "path": "data/editions/2026-12-29-06.json",

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-29T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-29-06",
+  "lastCompletedEnd": "2026-12-29T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-29-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -38642,7 +38642,71 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261228de99000"
       ]
+    },
+    {
+      "editionId": "2026-12-29-12",
+      "title": "claudeアプリに未公表の端末情報収集モジュールanthropicが削除・経緯説明",
+      "publishedAt": "2026-12-29T11:54:02+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/29/2000004472"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-12",
+      "title": "バディ創設者の理事長が語っていたスキー成功体験の重要性",
+      "publishedAt": "2026-12-29T11:50:28+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDY0QHXVDYUTQP014M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-12",
+      "title": "続・リモコンの片隅から",
+      "publishedAt": "2026-12-29T11:01:23+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261229/ddm/018/200/006000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-12",
+      "title": "兄を介護した妹と危篤でも顔見せなかった弟遺産の分け前は平等",
+      "publishedAt": "2026-12-29T11:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDR0SG6VDRULLI006M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-12",
+      "title": "北朝鮮核問題日中が協力模索村山訪中中国は日朝正常化に期待",
+      "publishedAt": "2026-12-29T11:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDP31SRVDPUTFK014M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-12",
+      "title": "ロシアのミサイルが領空侵犯技術的な不具合プーチン大統領",
+      "publishedAt": "2026-12-29T10:29:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99160"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-12",
+      "title": "キューバ滞在の日本人全員の安全を確認茂木外相",
+      "publishedAt": "2026-12-29T09:59:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99175"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-12",
+      "title": "米キューバ攻撃経済への影響限定的見方も金融市場は注視",
+      "publishedAt": "2026-12-29T05:13:40+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de99121"
+      ]
     }
   ],
-  "updatedAt": "2026-12-29T12:17:44.908304+09:00"
+  "updatedAt": "2026-12-29T19:17:02.504719+09:00"
 }

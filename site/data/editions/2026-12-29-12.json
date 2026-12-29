@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 3,
+  "site": {
+    "name": "NEWSROOM 18",
+    "tagline": "事実をつなぎ、背景まで伝える。",
+    "baseUrl": "https://haruto-03151234.github.io/newsroom18/"
+  },
+  "generatedAt": "2026-12-29T19:17:02.504719+09:00",
+  "summary": "対象時間帯の4配信元の主なニュースを8本に整理しました。",
+  "generationMode": "structured",
+  "edition": {
+    "id": "2026-12-29-12",
+    "date": "2026-12-29",
+    "slot": "12:00",
+    "label": "昼12時版"
+  },
+  "coverage": {
+    "from": "2026-12-29T06:00:00+09:00",
+    "to": "2026-12-29T12:00:00+09:00",
+    "start": "2026-12-29T06:00:00+09:00",
+    "end": "2026-12-29T12:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "label": "12月29日 06:00〜12月29日 12:00"
+  },
+  "stats": {
+    "articleCount": 8,
+    "categoryCounts": {
+      "テクノロジー": 1,
+      "社会": 1,
+      "エンタメ": 1,
+      "経済": 1,
+      "国内": 1,
+      "海外": 3
+    },
+    "sourceCount": 8,
+    "publisherCount": 4,
+    "publisherCounts": {
+      "asahi": 3,
+      "itmedia": 1,
+      "mainichi": 1,
+      "nhk": 3
+    },
+    "articleTypeCounts": {
+      "brief": 8
+    },
+    "feedFailureCount": 2
+  },
+  "feedFailures": [
+    "経済産業省 ニュースリリース",
+    "CISA Cybersecurity Advisories"
+  ],
+  "articles": [
+    {
+      "id": "733d0d2ad0358d39",
+      "slug": "2026-12-29-12-733d0d2a",
+      "publishedAt": "2026-12-29T11:54:02+09:00",
+      "updatedAt": "2026-12-29T19:17:02.504719+09:00",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-29T11:54:02+09:00",
+          "text": "ITmedia NEWSの公開情報を確認",
+          "source": "ITmedia NEWS"
+        },
+        {
+          "at": "2026-12-29T19:17:02.504719+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "テクノロジー",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "publisherId": "itmedia",
+          "links": [
+            {
+              "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+              "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472",
+              "publishedAt": "2026-12-29T11:54:02+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-29T11:54:02+09:00",
+          "keyPoints": [
+            "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "57dcb6003f3b00de",
+      "slug": "2026-12-29-12-57dcb600",
+      "publishedAt": "2026-12-29T11:50:28+09:00",
+      "updatedAt": "2026-12-29T19:17:02.504719+09:00",
+      "title": "バディ創設者の理事長が語っていた「スキー成功体験」の重要性",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-29T11:50:28+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-29T19:17:02.504719+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "社会",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "バディ創設者の理事長が語っていた「スキー成功体験」の重要性",
+              "url": "https://www.asahi.com/articles/ASVDY0QHXVDYUTQP014M.html",
+              "publishedAt": "2026-12-29T11:50:28+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-29T11:50:28+09:00",
+          "keyPoints": [
+            "バディ創設者の理事長が語っていた「スキー成功体験」の重要性"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "41a0c1d3f3506d2a",
+      "slug": "2026-12-29-12-41a0c1d3",
+      "publishedAt": "2026-12-29T11:01:23+09:00",
+      "updatedAt": "2026-12-29T19:17:02.504719+09:00",
+      "title": "続・リモコンの片隅から:BS12トゥエルビ 年またぎ、名作映画の「一気見」を",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-29T11:01:23+09:00",
+          "text": "毎日新聞 エンタメの公開情報を確認",
+          "source": "毎日新聞 エンタメ"
+        },
+        {
+          "at": "2026-12-29T19:17:02.504719+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "エンタメ",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "毎日新聞 エンタメ",
+          "publisherId": "mainichi",
+          "links": [
+            {
+              "title": "続・リモコンの片隅から:BS12トゥエルビ 年またぎ、名作映画の「一気見」を",
+              "url": "https://mainichi.jp/articles/20261229/ddm/018/200/006000c",
+              "publishedAt": "2026-12-29T11:01:23+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-29T11:01:23+09:00",
+          "keyPoints": [
+            "続・リモコンの片隅から:BS12トゥエルビ 年またぎ、名作映画の「一気見」を"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "id": "731c8d9e370057f0",
+      "slug": "2026-12-29-12-731c8d9e",
+      "publishedAt": "2026-12-29T11:00:00+09:00",
+      "updatedAt": "2026-12-29T19:17:02.504719+09:00",
+      "title": "兄を介護した妹と、危篤でも顔見せなかった弟 遺産の分け前は平等?",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-29T11:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-29T19:17:02.504719+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "経済",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "兄を介護した妹と、危篤でも顔見せなかった弟 遺産の分け前は平等?",
+              "url": "https://www.asahi.com/articles/ASVDR0SG6VDRULLI006M.html",
+              "publishedAt": "2026-12-29T11:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-29T11:00:00+09:00",
+          "keyPoints": [
+            "兄を介護した妹と、危篤でも顔見せなかった弟 遺産の分け前は平等?"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "経済"
+      ]
+    },
+    {
+      "id": "a7af1f8cb0fd50c4",
+      "slug": "2026-12-29-12-a7af1f8c",
+      "publishedAt": "2026-12-29T11:00:00+09:00",
+      "updatedAt": "2026-12-29T19:17:02.504719+09:00",
+      "title": "北朝鮮核問題、日中が協力模索 村山訪中、中国は日朝正常化に期待",
+      "dek": "",
+      "summary": "",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [],
+      "sections": [],
+      "updates": [
+        {
+          "at": "2026-12-29T11:00:00+09:00",
+          "text": "朝日新聞 最新ニュースの公開情報を確認",
+          "source": "朝日新聞 最新ニュース"
+        },
+        {
+          "at": "2026-12-29T19:17:02.504719+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "国内",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "朝日新聞 最新ニュース",
+          "publisherId": "asahi",
+          "links": [
+            {
+              "title": "北朝鮮核問題、日中が協力模索 村山訪中、中国は日朝正常化に期待",
+              "url": "https://www.asahi.com/articles/ASVDP31SRVDPUTFK014M.html",
+              "publishedAt": "2026-12-29T11:00:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-29T11:00:00+09:00",
+          "keyPoints": [
+            "北朝鮮核問題、日中が協力模索 村山訪中、中国は日朝正常化に期待"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "国内"
+      ]
+    },
+    {
+      "id": "e75f267de82e5dae",
+      "slug": "2026-12-29-12-e75f267d",
+      "publishedAt": "2026-12-29T10:29:00+09:00",
+      "updatedAt": "2026-12-29T19:17:02.504719+09:00",
+      "title": "ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領",
+      "dek": "フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…。",
+      "summary": "フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-29T10:29:00+09:00",
+          "text": "NHK ONE 主要ニュースの公開情報を確認",
+          "source": "NHK ONE 主要ニュース"
+        },
+        {
+          "at": "2026-12-29T19:17:02.504719+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 主要ニュース",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99160",
+              "publishedAt": "2026-12-29T10:29:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-29T10:29:00+09:00",
+          "keyPoints": [
+            "フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "dd20b675033da825",
+      "slug": "2026-12-29-12-dd20b675",
+      "publishedAt": "2026-12-29T09:59:00+09:00",
+      "updatedAt": "2026-12-29T19:17:02.504719+09:00",
+      "title": "キューバ滞在の日本人全員の安全を確認 茂木外相",
+      "dek": "茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。",
+      "summary": "茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [
+        "茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。"
+      ],
+      "impactPoints": [],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。"
+      ],
+      "sections": [
+        {
+          "heading": "確認できた事実",
+          "paragraphs": [
+            "茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-29T09:59:00+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-29T19:17:02.504719+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "キューバ滞在の日本人全員の安全を確認 茂木外相",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99175",
+              "publishedAt": "2026-12-29T09:59:00+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-29T09:59:00+09:00",
+          "keyPoints": [
+            "茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    },
+    {
+      "id": "f153837ddb23ee0f",
+      "slug": "2026-12-29-12-f153837d",
+      "publishedAt": "2026-12-29T05:13:40+09:00",
+      "updatedAt": "2026-12-29T19:17:02.504719+09:00",
+      "title": "米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視",
+      "dek": "アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。",
+      "summary": "アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。",
+      "whyItMatters": "",
+      "articleType": "brief",
+      "deskLens": "",
+      "eventKeys": [],
+      "facts": [],
+      "impactPoints": [
+        "アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。"
+      ],
+      "background": "",
+      "watchPoints": [],
+      "body": [
+        "アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。"
+      ],
+      "sections": [
+        {
+          "heading": "影響・対象地域",
+          "paragraphs": [
+            "アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。"
+          ]
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-29T05:13:40+09:00",
+          "text": "NHK ONE 国際の公開情報を確認",
+          "source": "NHK ONE 国際"
+        },
+        {
+          "at": "2026-12-29T19:17:02.504719+09:00",
+          "text": "要約・出典情報を更新",
+          "source": "NEWSROOM 18"
+        }
+      ],
+      "category": "海外",
+      "importance": 3,
+      "sources": [
+        {
+          "name": "NHK ONE 国際",
+          "publisherId": "nhk",
+          "links": [
+            {
+              "title": "米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261228de99121",
+              "publishedAt": "2026-12-29T05:13:40+09:00",
+              "isContinuation": false,
+              "originEditionId": ""
+            }
+          ],
+          "publishedAt": "2026-12-29T05:13:40+09:00",
+          "keyPoints": [
+            "アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。"
+          ],
+          "type": "報道",
+          "isPrimary": false
+        }
+      ],
+      "sourceCount": 1,
+      "freshSourceCount": 1,
+      "continuationSourceCount": 0,
+      "continuationOrigins": [],
+      "publisherCount": 1,
+      "tags": [
+        "海外"
+      ]
+    }
+  ]
+}
