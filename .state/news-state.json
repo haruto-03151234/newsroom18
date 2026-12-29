@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-28T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-28-18",
+  "lastCompletedEnd": "2026-12-29T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-29-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -38557,7 +38557,92 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/28/2000004457"
       ]
+    },
+    {
+      "editionId": "2026-12-29-06",
+      "title": "石川県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-12-29T04:40:28+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261228194029_0_VPCJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261228202024_0_VPFJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261228202107_0_VPFJ50_180000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261228203020_0_VPFJ50_170000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261228203045_0_VPFJ50_160000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261228204041_0_VPFJ50_080000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-06",
+      "title": "キューバ情勢の急激な変化に関する注意喚起12月28日",
+      "publishedAt": "2026-12-28T23:01:54+09:00",
+      "urls": [
+        "https://www.anzen.mofa.go.jp/info/pcspotinfo_2026C058.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-06",
+      "title": "ウクライナの危険情報継続",
+      "publishedAt": "2026-12-28T20:33:47+09:00",
+      "urls": [
+        "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T108.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-06",
+      "title": "ロシア大統領がスロバキア首相と会談欧州の結束にくさびか",
+      "publishedAt": "2026-12-29T05:28:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99154"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-06",
+      "title": "佳子さま32歳の誕生日",
+      "publishedAt": "2026-12-29T05:15:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99144"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-06",
+      "title": "音楽雑誌cdジャーナルが休刊へ来年3月発売の春号で",
+      "publishedAt": "2026-12-28T23:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDX4PSRVDXUCVL02SM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-06",
+      "title": "再選挙となった福岡市長選県選管に審査申し立て日程は後ろ倒しに",
+      "publishedAt": "2026-12-28T21:15:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDX3GD3VDXTIPE01FM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-06",
+      "title": "jamstecの研究船に不正アクセス未公開含むデータ漏洩を確認",
+      "publishedAt": "2026-12-28T21:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDX3ST7VDXUTFL016M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-06",
+      "title": "広告を見ただけでiphoneを乗っ取られる古いios狙う攻撃なぜ急増専門家に聞く",
+      "publishedAt": "2026-12-28T19:04:15+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/28/2000004469"
+      ]
+    },
+    {
+      "editionId": "2026-12-29-06",
+      "title": "全国高校サッカー選手権が開幕決勝は来月11日に",
+      "publishedAt": "2026-12-28T18:08:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261228de99000"
+      ]
     }
   ],
-  "updatedAt": "2026-12-29T04:43:42.349382+09:00"
+  "updatedAt": "2026-12-29T12:17:44.908304+09:00"
 }
