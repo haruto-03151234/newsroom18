@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-29T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-29-18",
+  "lastCompletedEnd": "2026-12-30T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-30-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -38814,7 +38814,83 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/29/2000004459"
       ]
+    },
+    {
+      "editionId": "2026-12-30-06",
+      "title": "新潟県気象解説情報落雷・突風・降ひょう",
+      "publishedAt": "2026-12-30T05:39:35+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261229203936_0_VPFJ50_150000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-06",
+      "title": "沖縄本島地方気象解説情報落雷・突風",
+      "publishedAt": "2026-12-30T04:18:22+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261229191822_0_VPFJ50_472000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261229191925_0_VPFJ50_474000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261229192024_0_VPFJ50_471000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261229192210_0_VPCJ50_471000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261229192210_0_VPFJ50_473000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-06",
+      "title": "日本の新駐ロシア大使北海道新聞記者の即時解放を求める",
+      "publishedAt": "2026-12-30T05:53:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261229de99322"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-06",
+      "title": "ラウル・カストロ氏米軍に生け捕りにされないよう指示",
+      "publishedAt": "2026-12-30T05:36:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99339"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-06",
+      "title": "陸自隊員死亡元隊員医師資格持つ自衛隊関係者に相談",
+      "publishedAt": "2026-12-30T05:21:17+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99338"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-06",
+      "title": "再審請求証拠開示はどう進める最高裁の研究会で裁判官が議論へ",
+      "publishedAt": "2026-12-30T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDL0S4WVDLUTIL01PM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-06",
+      "title": "視聴室",
+      "publishedAt": "2026-12-30T02:00:25+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261230/ddm/018/200/015000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-06",
+      "title": "男女2人はねられ死亡別の事故で路上にいたか大分・宇佐市の国道",
+      "publishedAt": "2026-12-30T01:50:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDY5GG8VDYTIPE00ZM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-06",
+      "title": "みずほ三が日はネットバンキング休止サイバー攻撃への予防的措置",
+      "publishedAt": "2026-12-29T18:13:01+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDY2VKSVDYULFA002M.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-30T01:56:19.137053+09:00"
+  "updatedAt": "2026-12-30T10:42:59.098099+09:00"
 }
