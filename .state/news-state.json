@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-30T06:00:00+09:00",
-  "lastCompletedEdition": "2026-12-30-06",
+  "lastCompletedEnd": "2026-12-30T12:00:00+09:00",
+  "lastCompletedEdition": "2026-12-30-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -38890,7 +38890,88 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDY2VKSVDYULFA002M.html"
       ]
+    },
+    {
+      "editionId": "2026-12-30-12",
+      "title": "青森県津軽北部で地震m49最大震度4",
+      "publishedAt": "2026-12-30T11:22:57+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261230022258_0_VXSE62_010000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-12",
+      "title": "北海道地方気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2026-12-30T11:00:04+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261230020006_0_VPCJ50_016000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261230024641_0_VPFJ50_011000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-12",
+      "title": "北朝鮮キム総書記キューバ攻撃非難も米大統領によい感情",
+      "publishedAt": "2026-12-30T11:40:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99404"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-12",
+      "title": "ウクライナ軍2027年はクリミアのロシア軍を徹底的に弱体化",
+      "publishedAt": "2026-12-30T10:13:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99398"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-12",
+      "title": "aiが進化しても残る難題リアルタイム翻訳は会話に合う訳し方を選べるか",
+      "publishedAt": "2026-12-30T10:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/30/2000004456"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-12",
+      "title": "じいじはロッテの元首位打者亡き妻の後押し63歳で保育士に",
+      "publishedAt": "2026-12-30T10:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDK00WKVDKOXIE01GM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-12",
+      "title": "高校バスケで珍しい風景他競技にならってこれならいけると解禁",
+      "publishedAt": "2026-12-30T10:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDY31D6VDYPTQP00MM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-12",
+      "title": "ガザ地区の死者7万5000人超冬の雨期で人道状況が悪化",
+      "publishedAt": "2026-12-30T09:51:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99381"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-12",
+      "title": "googleにサイバー攻撃主力aiモデルgemini42種のコードが流出",
+      "publishedAt": "2026-12-30T07:29:31+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/30/2000004477"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-12",
+      "title": "サイバー攻撃に備えよ狙われる年末年始24時間眠らぬ監視の現場",
+      "publishedAt": "2026-12-30T06:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDX1QY3VDXUTIL02GM.html"
+      ]
     }
   ],
-  "updatedAt": "2026-12-30T10:42:59.098099+09:00"
+  "updatedAt": "2026-12-30T19:08:58.059300+09:00"
 }
