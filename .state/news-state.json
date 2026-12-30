@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-30T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-30-12",
+  "lastCompletedEnd": "2026-12-30T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-30-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -38971,7 +38971,114 @@
       "urls": [
         "https://www.asahi.com/articles/ASVDX1QY3VDXUTIL02GM.html"
       ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "胆振・日高地方気象解説情報暴風雪・高波",
+      "publishedAt": "2026-12-30T17:06:23+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261230080624_0_VPFJ50_015000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "長崎県気象解説情報暴風雪",
+      "publishedAt": "2026-12-30T16:54:37+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261230075437_0_VPFJ50_420000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261230080655_0_VPFJ50_430000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "山形県気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2026-12-30T16:54:29+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261230075430_0_VPFJ50_050000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261230081842_0_VPFJ50_060000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261230082028_0_VPFJ50_440000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "年の瀬ににぎわう上野・アメ横29日時点で100万人の人出",
+      "publishedAt": "2026-12-30T17:45:17+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261230/k00/00m/040/195000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "姉は日本代表桐蔭学園・香川アコナ勇ハビリ3トライデビュー",
+      "publishedAt": "2026-12-30T17:36:56+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261230/k00/00m/050/193000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "米のキューバ攻撃に首相投稿国際法の原則尊重も攻撃の評価せず",
+      "publishedAt": "2026-12-30T17:33:33+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDZ2R4MVDZUTFK008M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "声なき思いを小説に作家の津島祐子さんどんな人なの",
+      "publishedAt": "2026-12-30T17:00:11+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261230/k00/00m/200/109000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "地震前の風景戻ってきた被災から立ち上がる能登の中小企業",
+      "publishedAt": "2026-12-30T16:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDT33LNVDTPLFA00KM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "秋葉原駅の名物ミルクスタンド営業終了社長が事前告知しなかった訳",
+      "publishedAt": "2026-12-30T15:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDY245QVDYUTFL00CM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "海賊版より厄介ファンがaiで先に作るアニメの続きに業界はどう向き合うか",
+      "publishedAt": "2026-12-30T14:12:48+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/30/2000004475"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "北朝鮮キム総書記日本は地域の最も重大な安全保障上の脅威",
+      "publishedAt": "2026-12-30T14:07:41+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99452"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "中国軍台湾上陸作戦能力大幅向上させる可能性米国防総省",
+      "publishedAt": "2026-12-30T14:02:35+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99451"
+      ]
+    },
+    {
+      "editionId": "2026-12-30-18",
+      "title": "パスキー対応103サイトを検証安全基準を全て満たしたサイトはゼロ原因はサイト側の実装独大学が調査",
+      "publishedAt": "2026-12-30T12:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/30/2000004460"
+      ]
     }
   ],
-  "updatedAt": "2026-12-30T19:08:58.059300+09:00"
+  "updatedAt": "2026-12-31T01:48:10.092825+09:00"
 }
