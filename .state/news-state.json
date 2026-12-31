@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-31T12:00:00+09:00",
-  "lastCompletedEdition": "2026-12-31-12",
+  "lastCompletedEnd": "2026-12-31T18:00:00+09:00",
+  "lastCompletedEdition": "2026-12-31-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -39254,7 +39254,90 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20261231de99594"
       ]
+    },
+    {
+      "editionId": "2026-12-31-18",
+      "title": "秋田県気象解説情報暴風雪・高波",
+      "publishedAt": "2026-12-31T16:44:32+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261231074432_0_VPFJ50_050000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-18",
+      "title": "胆振・日高地方気象解説情報暴風雪・高波",
+      "publishedAt": "2026-12-31T16:40:13+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261231074014_0_VPFJ50_015000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-18",
+      "title": "全般気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2026-12-31T16:40:07+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261231074007_0_VPFJ50_011000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261231074249_0_VPZJ50_010000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261231075330_0_VPFJ50_012000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261231075930_0_VPFJ50_150000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-18",
+      "title": "外出控えて北海道で元日から暴風雪の恐れ気象台が注意喚起",
+      "publishedAt": "2026-12-31T17:22:56+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD02Q6RVD0IIPE005M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-18",
+      "title": "未年生まれは987万人干支別で9番目の多さ新成人は110万人",
+      "publishedAt": "2026-12-31T17:01:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDT2RYRVDTULFA02KM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-18",
+      "title": "緊急発表詳しく大雪や猛吹雪交通に大きな影響のおそれ",
+      "publishedAt": "2026-12-31T16:28:38+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99699"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-18",
+      "title": "トランプ大統領がキューバ攻撃を議会に通知米ロが電話会談も",
+      "publishedAt": "2026-12-31T16:28:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99636"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-18",
+      "title": "vivant演出に含み新星モナキも注目紅白鑑賞ポイントは",
+      "publishedAt": "2026-12-31T15:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDZ44BXVDZUCVL003M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-18",
+      "title": "中国反スパイ法新たな実施条例aiやドローン利用が対象に",
+      "publishedAt": "2026-12-31T13:45:31+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99683"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-18",
+      "title": "chatgptvsgoogle検索どっちで調べるのが学習効果が高い8日間の実験で検証した研究",
+      "publishedAt": "2026-12-31T12:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/31/2000004461"
+      ]
     }
   ],
-  "updatedAt": "2026-12-31T18:59:38.227410+09:00"
+  "updatedAt": "2027-01-01T01:57:40.896294+09:00"
 }
