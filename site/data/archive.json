@@ -1,7 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T10:23:43.701675+09:00",
+  "updatedAt": "2026-12-31T18:59:38.227410+09:00",
   "editions": [
+    {
+      "id": "2026-12-31-12",
+      "path": "data/editions/2026-12-31-12.json",
+      "dataUrl": "data/editions/2026-12-31-12.json",
+      "generatedAt": "2026-12-31T18:59:38.227410+09:00",
+      "date": "2026-12-31",
+      "time": "12:00",
+      "label": "昼12時版",
+      "coverageLabel": "12月31日 06:00〜12月31日 12:00",
+      "headline": "大東島地方気象解説情報（落雷・突風）",
+      "articleCount": 9,
+      "categories": {
+        "国内": 2,
+        "社会": 2,
+        "海外": 4,
+        "テクノロジー": 1
+      }
+    },
     {
       "id": "2026-12-31-06",
       "path": "data/editions/2026-12-31-06.json",
