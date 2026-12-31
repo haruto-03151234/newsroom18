@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-30T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-30-18",
+  "lastCompletedEnd": "2026-12-31T06:00:00+09:00",
+  "lastCompletedEdition": "2026-12-31-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -39078,7 +39078,107 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/30/2000004460"
       ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "火山名草津白根山本白根山噴火警報火口周辺",
+      "publishedAt": "2026-12-31T05:40:53+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261230204053_0_VFVO50_010000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "秋田県気象解説情報暴風雪・高波",
+      "publishedAt": "2026-12-31T05:05:32+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261230200533_0_VPFJ50_400000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261230200636_0_VPFJ50_440000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261230200638_0_VPFJ50_430000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261230200734_0_VPFJ50_350000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261230205529_0_VPFJ50_050000.xml"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "ロシアフィギュアスケート指導者タラソワさんのお別れ会",
+      "publishedAt": "2026-12-31T05:41:58+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99564"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "教育医療遊び場の不足能登から子育て世代が流出する背景",
+      "publishedAt": "2026-12-31T05:02:13+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261229/k00/00m/040/068000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "4歳の女児含む3人が死亡新潟市で車3台が絡む事故現場はカーブ",
+      "publishedAt": "2026-12-31T05:02:12+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDZ6JDJVDZUTPB006M.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "あけおめが言えない元日その理由生まれた息子に伝える日は",
+      "publishedAt": "2026-12-31T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDS2JZJVDSPJLB00JM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "nhk紅白歌合戦",
+      "publishedAt": "2026-12-31T02:30:13+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261231/ddm/041/200/066000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "日本レコード大賞",
+      "publishedAt": "2026-12-31T02:01:45+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261231/ddm/041/200/064000c"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "米大統領キューバと日協議詳細明らかにせず情勢不透明",
+      "publishedAt": "2026-12-30T21:02:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99423"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "バドミントン全日本総合選手権宮崎友花が2年ぶり2回目の優勝",
+      "publishedAt": "2026-12-30T20:06:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261230de99485"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "三井住友fgインドのイエス銀買収を発表総投資額は1兆3千億円",
+      "publishedAt": "2026-12-30T20:01:42+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDZ3JGVVDZULFA00CM.html"
+      ]
+    },
+    {
+      "editionId": "2026-12-31-06",
+      "title": "evで長距離帰省普段は意識しない帰省先の充電横浜岡山の往復で実感した自宅充電の価値",
+      "publishedAt": "2026-12-30T18:06:58+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/30/2000004476"
+      ]
     }
   ],
-  "updatedAt": "2026-12-31T01:48:10.092825+09:00"
+  "updatedAt": "2026-12-31T10:23:43.701675+09:00"
 }
