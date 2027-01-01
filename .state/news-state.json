@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2027-01-01T12:00:00+09:00",
-  "lastCompletedEdition": "2027-01-01-12",
+  "lastCompletedEnd": "2027-01-01T18:00:00+09:00",
+  "lastCompletedEdition": "2027-01-01-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -39504,7 +39504,67 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20270101de99872"
       ]
+    },
+    {
+      "editionId": "2027-01-01-18",
+      "title": "新潟県気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2027-01-01T16:29:19+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20270101072920_0_VPFJ50_060000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270101074013_0_VPFJ50_012000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270101074113_0_VPFJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270101074330_0_VPFJ50_070000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270101080708_0_VPZJ50_010000.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-18",
+      "title": "次は衝撃と畏怖攻撃だがキューバ打倒は無理元cia上級分析官",
+      "publishedAt": "2027-01-01T17:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD00664VD0UHBI00LM.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-18",
+      "title": "元日から関東各地で強風相次ぐ明治神宮では倒木で複数のけが人",
+      "publishedAt": "2027-01-01T16:33:05+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASW1124MWW11OXIE00CM.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-18",
+      "title": "全日本実業団駅伝gmoインターネットグループが2連覇",
+      "publishedAt": "2027-01-01T15:59:55+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de00069"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-18",
+      "title": "台湾総統台湾は台湾中国は中国混同してはならないと強調",
+      "publishedAt": "2027-01-01T15:18:49+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de00055"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-18",
+      "title": "東山紀之さんstarto社とエージェント契約スマイル社前社長",
+      "publishedAt": "2027-01-01T15:07:20+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASW110H7PW11UCVL005M.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-18",
+      "title": "サッカー女子皇后杯マイナビ仙台が初優勝",
+      "publishedAt": "2027-01-01T13:46:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de99972"
+      ]
     }
   ],
-  "updatedAt": "2027-01-01T19:30:09.128710+09:00"
+  "updatedAt": "2027-01-02T02:04:51.286143+09:00"
 }
