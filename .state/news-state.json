@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2027-01-01T06:00:00+09:00",
-  "lastCompletedEdition": "2027-01-01-06",
+  "lastCompletedEnd": "2027-01-01T12:00:00+09:00",
+  "lastCompletedEdition": "2027-01-01-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -39429,7 +39429,82 @@
       "urls": [
         "https://www.asahi.com/articles/ASVD03JQNVD0ULFA00GM.html"
       ]
+    },
+    {
+      "editionId": "2027-01-01-12",
+      "title": "長崎県気象解説情報暴風雪",
+      "publishedAt": "2027-01-01T10:36:40+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20270101013640_0_VPFJ50_420000.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-12",
+      "title": "網走・北見・紋別地方気象解説情報暴風雪・高波",
+      "publishedAt": "2027-01-01T07:55:12+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261231225512_0_VPFJ50_013000.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-12",
+      "title": "宗谷地方気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2027-01-01T07:45:07+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261231224508_0_VPFJ50_015000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261231224705_0_VPFJ50_011000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270101020141_0_VPFJ50_150000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270101022905_0_VPFJ50_014100.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-12",
+      "title": "粉っぽいもの吸った徳島でボウリング客12人搬送いずれも軽症",
+      "publishedAt": "2027-01-01T11:53:55+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASW110RZQW11PLXB001M.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-12",
+      "title": "プーチン大統領ゼレンスキー大統領軍事侵攻めぐり新年演説",
+      "publishedAt": "2027-01-01T11:26:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de99823"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-12",
+      "title": "財界3団体トップいずれも変革意識投資と賃上げも年頭所感",
+      "publishedAt": "2027-01-01T09:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDX215RVDXULFA002M.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-12",
+      "title": "euロシア産lngの輸入を1月1日から全面的に禁止",
+      "publishedAt": "2027-01-01T09:10:16+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de99853"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-12",
+      "title": "aiが広げた未来と暴走と担当デスクが選ぶ2026年の記事10本",
+      "publishedAt": "2027-01-01T09:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDX2JDTVDXULZU00CM.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-12",
+      "title": "仏マクロン大統領ウクライナ支援の継続を後任選挙控え",
+      "publishedAt": "2027-01-01T08:59:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de99872"
+      ]
     }
   ],
-  "updatedAt": "2027-01-01T10:43:18.486823+09:00"
+  "updatedAt": "2027-01-01T19:30:09.128710+09:00"
 }
