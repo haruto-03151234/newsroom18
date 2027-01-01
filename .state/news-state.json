@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2026-12-31T18:00:00+09:00",
-  "lastCompletedEdition": "2026-12-31-18",
+  "lastCompletedEnd": "2027-01-01T06:00:00+09:00",
+  "lastCompletedEdition": "2027-01-01-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -39337,7 +39337,99 @@
       "urls": [
         "https://www.itmedia.co.jp/news/article/2612/31/2000004461"
       ]
+    },
+    {
+      "editionId": "2027-01-01-06",
+      "title": "福岡県気象解説情報暴風雪",
+      "publishedAt": "2027-01-01T05:07:59+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261231200759_0_VPFJ50_430000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261231200930_0_VPFJ50_400000.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-06",
+      "title": "山形県気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2027-01-01T05:06:18+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20261231200618_0_VPFJ50_440000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261231201111_0_VPFJ50_350000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261231203055_0_VPCJ50_040000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20261231205913_0_VPFJ50_060000.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-06",
+      "title": "ロシア・ウクライナ年末年始の停戦続く双方が違反行為を主張",
+      "publishedAt": "2027-01-01T05:34:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de99829"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-06",
+      "title": "能登半島地震3年死者770人に人口減少で生活再建課題",
+      "publishedAt": "2027-01-01T05:25:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99720"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-06",
+      "title": "藤井聡太名人の2027年は二十世名人資格懸かる大一番も",
+      "publishedAt": "2027-01-01T05:00:43+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261230/k00/00m/200/199000c"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-06",
+      "title": "命の最前線で考えた趣里さんと杉野遥亮さんのヒーロー像",
+      "publishedAt": "2027-01-01T05:00:42+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261227/k00/00m/200/172000c"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-06",
+      "title": "東海道新幹線の半個室席12月に運用開始へ昨年は個室が復活",
+      "publishedAt": "2027-01-01T05:00:16+09:00",
+      "urls": [
+        "https://mainichi.jp/articles/20261231/k00/00m/310/045000c"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-06",
+      "title": "藤井聡太名人先手有利の現状に私論将来的には持ち時間を調整",
+      "publishedAt": "2027-01-01T05:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDY5H4KVDYUCVL00PM.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-06",
+      "title": "ボクシング世界4階級制覇の井岡一翔現役引退を表明",
+      "publishedAt": "2027-01-01T00:16:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99814"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-06",
+      "title": "スバルインプレッサ日本仕様の生産終了へ2027年夏ごろに",
+      "publishedAt": "2027-01-01T00:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDX2G8QVDXULFA00BM.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-01-06",
+      "title": "高市首相の名をかたる偽メッセージが外国首脳に首相が注意呼びかけ",
+      "publishedAt": "2026-12-31T20:18:51+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVD03JQNVD0ULFA00GM.html"
+      ]
     }
   ],
-  "updatedAt": "2027-01-01T01:57:40.896294+09:00"
+  "updatedAt": "2027-01-01T10:43:18.486823+09:00"
 }
