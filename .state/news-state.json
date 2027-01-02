@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2027-01-02T06:00:00+09:00",
-  "lastCompletedEdition": "2027-01-02-06",
+  "lastCompletedEnd": "2027-01-02T12:00:00+09:00",
+  "lastCompletedEdition": "2027-01-02-12",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -39638,7 +39638,75 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20270101de00070"
       ]
+    },
+    {
+      "editionId": "2027-01-02-12",
+      "title": "新潟県気象解説情報高波・大雪・暴風雪",
+      "publishedAt": "2027-01-02T11:07:45+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20270102020745_0_VPFJ50_150000.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-12",
+      "title": "東北地方気象解説情報大雪・暴風雪・高波",
+      "publishedAt": "2027-01-02T06:10:28+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20270101211029_0_VPFJ50_011000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270101213008_0_VPFJ50_013000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270101220310_0_VPFJ50_017000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270101222107_0_VPFJ50_015000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270102023021_0_VPCJ50_040000.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-12",
+      "title": "キューバアメリカが攻撃の施設を公開製造無人機は防衛用",
+      "publishedAt": "2027-01-02T11:42:19+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00259"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-12",
+      "title": "愛子さまを見たい一般参賀ツアーも正月に皇居へ今どきの事情",
+      "publishedAt": "2027-01-02T11:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASW120400W12UTIL02CM.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-12",
+      "title": "こどもnisaが親ガチャ化する親なら投資は当たり前なのか",
+      "publishedAt": "2027-01-02T09:00:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASVDX12J1VDXULFA014M.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-12",
+      "title": "交際女性の髪つかみ引き倒したか大阪府警の警察官を傷害容疑で逮捕",
+      "publishedAt": "2027-01-02T08:35:36+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASW117SKLW11PTIL001M.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-12",
+      "title": "プログラミングも野球も未経験それでもaiで戦略を立案東大野球部学生アナリスト組織運営の工夫",
+      "publishedAt": "2027-01-02T08:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2701/02/2000004289"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-12",
+      "title": "ロシアとウクライナ年末年始の停戦双方が違反主張して終了",
+      "publishedAt": "2027-01-02T06:34:39+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00205"
+      ]
     }
   ],
-  "updatedAt": "2027-01-02T10:44:33.088949+09:00"
+  "updatedAt": "2027-01-02T18:46:36.861504+09:00"
 }
