@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2027-01-02T12:00:00+09:00",
-  "lastCompletedEdition": "2027-01-02-12",
+  "lastCompletedEnd": "2027-01-02T18:00:00+09:00",
+  "lastCompletedEdition": "2027-01-02-18",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -39706,7 +39706,90 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20270102de00205"
       ]
+    },
+    {
+      "editionId": "2027-01-02-18",
+      "title": "全般気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2027-01-02T16:55:03+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20270102075503_0_VPZJ50_010000.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-18",
+      "title": "上川・留萌地方気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2027-01-02T16:37:33+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20270102073734_0_VPFJ50_060000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270102073820_0_VPFJ50_012000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270102080613_0_VPFJ50_017000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270102081616_0_VPFJ50_011000.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-18",
+      "title": "イランへの攻撃に伴う注意喚起",
+      "publishedAt": "2027-01-02T13:41:17+09:00",
+      "urls": [
+        "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2027C001.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-18",
+      "title": "青森県における高病原性鳥インフルエンザの疑似患畜の確認国内8例目及び農林水産省鳥インフルエンザ防疫対策本部の持ち回り開催について",
+      "publishedAt": "2027-01-02T12:00:00+09:00",
+      "urls": [
+        "https://www.maff.go.jp/j/press/syouan/douei/270102.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-18",
+      "title": "イラン首都で聞こえた爆発音米国の3度目の裏切りに徹底抗戦か",
+      "publishedAt": "2027-01-02T17:11:32+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASW122HJMW12UHBI01XM.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-18",
+      "title": "nhk紅白歌合戦の視聴率上昇第2部は6年ぶりに40台回復",
+      "publishedAt": "2027-01-02T16:35:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASW122CL9W12UCVL02QM.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-18",
+      "title": "準決勝敗退の早稲田悔やまれる前半の逸機ラグビー大学選手権",
+      "publishedAt": "2027-01-02T15:26:57+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASW122240W12UTQP00VM.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-18",
+      "title": "綾瀬はるかさんとジェシーさんが結婚発表",
+      "publishedAt": "2027-01-02T15:06:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00408"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-18",
+      "title": "デスク解説アメリカとイスラエルイランに大規模攻撃",
+      "publishedAt": "2027-01-02T14:08:26+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00308"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-18",
+      "title": "米中央軍イラン攻撃ですべての爆弾の母使用と発表",
+      "publishedAt": "2027-01-02T13:44:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270102de00394"
+      ]
     }
   ],
-  "updatedAt": "2027-01-02T18:46:36.861504+09:00"
+  "updatedAt": "2027-01-03T00:58:11.674043+09:00"
 }
