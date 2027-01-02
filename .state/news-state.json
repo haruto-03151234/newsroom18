@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastCompletedEnd": "2027-01-01T18:00:00+09:00",
-  "lastCompletedEdition": "2027-01-01-18",
+  "lastCompletedEnd": "2027-01-02T06:00:00+09:00",
+  "lastCompletedEdition": "2027-01-02-06",
   "stories": [
     {
       "editionId": "2026-08-15-12",
@@ -39564,7 +39564,81 @@
       "urls": [
         "https://news.web.nhk/newsweb/na/nd-20270101de99972"
       ]
+    },
+    {
+      "editionId": "2027-01-02-06",
+      "title": "新潟県気象解説情報高波・大雪・暴風雪",
+      "publishedAt": "2027-01-02T05:47:53+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20270101204753_0_VPFJ50_150000.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-06",
+      "title": "山形県気象解説情報暴風雪・高波・大雪",
+      "publishedAt": "2027-01-02T05:29:28+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20270101202928_0_VPFJ50_060000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270101205639_0_VPFJ50_014100.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-06",
+      "title": "秋田県気象解説情報暴風雪・高波",
+      "publishedAt": "2027-01-02T05:22:13+09:00",
+      "urls": [
+        "https://www.data.jma.go.jp/developer/xml/data/20270101202213_0_VPFJ50_030000.xml",
+        "https://www.data.jma.go.jp/developer/xml/data/20270101204405_0_VPFJ50_050000.xml"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-06",
+      "title": "海底に20m段差能登半島地震や過去地震の活断層か富山大",
+      "publishedAt": "2027-01-02T05:53:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de00180"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-06",
+      "title": "詳細ロシアウクライナに軍事侵攻1月1日の動き",
+      "publishedAt": "2027-01-02T05:23:57+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261125de81129"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-06",
+      "title": "渋谷センター街の貴金属店でネックレスなど強盗2人組が逃走か",
+      "publishedAt": "2027-01-02T01:30:00+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASW1156FPW11OXIE00QM.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-06",
+      "title": "仲良し家族襲った火の手新聞販売所火災5人身元判明北海道",
+      "publishedAt": "2027-01-01T18:44:21+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASW112R26W11IIPE001M.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-06",
+      "title": "はがき120円封書140円に郵便料金10月に値上げへ",
+      "publishedAt": "2027-01-01T18:36:22+09:00",
+      "urls": [
+        "https://www.asahi.com/articles/ASW1131X9W11ULFA004M.html"
+      ]
+    },
+    {
+      "editionId": "2027-01-02-06",
+      "title": "サッカー天皇杯鹿島アントラーズがpk戦制し6回目の優勝",
+      "publishedAt": "2027-01-01T18:27:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20270101de00070"
+      ]
     }
   ],
-  "updatedAt": "2027-01-02T02:04:51.286143+09:00"
+  "updatedAt": "2027-01-02T10:44:33.088949+09:00"
 }
